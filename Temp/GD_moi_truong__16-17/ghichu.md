@@ -1,17 +1,5 @@
-# Nhật ký LaTeX hoá: GD_moi_truong__16-17
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 16-17.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (1 trang)
+# GD_moi_truong__16-17
+Ảnh trang_01 -> toàn bộ đề (1 trang). Không có \kiemtra.
+Ghi chú: Ngày thi viết tay, để trống; bỏ dòng 'Ngày' viết tay
+Ký hiệu trang trí quanh chữ Hết thay bằng ~. Bỏ chữ viết tay/gạch chân/khoanh tròn.
+Soát lại: đã đối chiếu preview với ảnh, sửa chữ Hết bị dính dòng và độ dài dotfill.

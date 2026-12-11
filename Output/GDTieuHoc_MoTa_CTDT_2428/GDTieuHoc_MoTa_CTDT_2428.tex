@@ -1,0 +1,2282 @@
+% !TEX program = xelatex
+% ---------------------------------------------------------------------
+%  Tài liệu: GDTieuHoc_MoTa_CTDT_2428
+%  Nguồn: Input/GDTieuHoc_MoTa_CTDT_2428.pdf (80 trang)
+%  Biên dịch: scripts/build.sh GDTieuHoc_MoTa_CTDT_2428
+% ---------------------------------------------------------------------
+\documentclass[12pt,a4paper]{article}
+\usepackage{dethi}
+
+% Ghi đè khổ lề và các gói mở rộng cho tài liệu dài nhiều bảng
+\geometry{a4paper,top=2.0cm,bottom=2.0cm,left=2.5cm,right=1.8cm}
+\usepackage{longtable,colortbl,pdflscape,setspace,titlesec,tocloft}
+\usepackage[hidelinks,bookmarksnumbered=true,unicode]{hyperref}
+
+% Chân trang: chỉ đánh số trang góc dưới bên phải giống bản gốc
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{\thepage}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+  \fancyfoot[R]{\thepage}%
+}
+
+% Định dạng Mục lục: chỉ hiện 19 mục lớn (depth=1), có chấm dẫn, tiêu đề căn giữa
+\addto\captionsvietnamese{\renewcommand{\contentsname}{MỤC LỤC}}
+\renewcommand{\cfttoctitlefont}{\hspace*{\fill}\bfseries\large}
+\renewcommand{\cftaftertoctitle}{\hspace*{\fill}\par\medskip}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecaftersnum}{.}
+\setlength{\cftsecnumwidth}{2.2em}
+\setlength{\cftbeforesecskip}{5pt}
+\setcounter{tocdepth}{1}
+
+% Định dạng tiêu đề mục 1..19
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+% Kiểu cột cố định bề rộng cho longtable (vùng in rộng 16.7cm)
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{M}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{N}[1]{>{\raggedleft\arraybackslash}p{#1}}
+
+\begin{document}
+
+% ===== TRANG BÌA =====
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=1.8pt]
+    ([xshift=2.0cm,yshift=-1.6cm]current page.north west)
+    rectangle
+    ([xshift=-1.6cm,yshift=1.8cm]current page.south east);
+  \draw[line width=0.5pt]
+    ([xshift=2.12cm,yshift=-1.72cm]current page.north west)
+    rectangle
+    ([xshift=-1.72cm,yshift=1.92cm]current page.south east);
+\end{tikzpicture}
+
+\begin{center}
+  \vspace*{0.6cm}
+  {\fontsize{13}{18}\selectfont
+    ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH\\[3pt]
+    \textbf{TRƯỜNG ĐẠI HỌC SÀI GÒN}\\[3pt]
+    \textbf{KHOA GIÁO DỤC TIỂU HỌC}\par}
+
+  \vspace{5.0cm}
+  {\fontsize{18}{25}\selectfont
+    \textbf{MÔ TẢ}\\[4pt]
+    \textbf{CHƯƠNG TRÌNH ĐÀO TẠO}\par}
+
+  \vspace{1.3cm}
+  {\fontsize{13}{20}\selectfont
+    \textbf{NGÀNH:} GIÁO DỤC TIỂU HỌC\\[4pt]
+    \textbf{TRÌNH ĐỘ:} ĐẠI HỌC\\[4pt]
+    \textbf{MÃ NGÀNH:} 7150202\par}
+
+  \vfill
+  {\fontsize{13}{18}\selectfont
+    \textbf{THÀNH PHỐ HỒ CHÍ MINH, 08/2024}\par}
+  \vspace*{0.8cm}
+\end{center}
+\clearpage
+
+% ===== MỤC LỤC (trang 2) =====
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+
+% Thiết lập định dạng văn xuôi cho nội dung chính (bắt đầu từ trang 3)
+\setlength{\parindent}{1.0cm}
+\setlength{\parskip}{3pt}
+\linespread{1.15}\selectfont
+\section[Giới thiệu chương trình đào tạo (CTĐT) ngành]{Giới thiệu chương trình đào tạo (CTĐT) ngành Giáo dục Tiểu học}
+
+Chương trình đào tạo ngành Giáo dục Tiểu học được chính thức ban hành từ năm 2024 với mục tiêu đào tạo ra các cử nhân Giáo dục Tiểu học có kiến thức vững vàng về khoa học cơ bản và khoa học giáo dục; có phẩm chất chính trị, đạo đức; có năng lực thực hành nghề nghiệp đáp ứng các chuẩn về nghề nghiệp dạy học Tiểu học phù hợp với nội dung đổi mới phương pháp dạy học ở trường Tiểu học hiện nay. Với đầy đủ kiến thức, kỹ năng và thái độ cần thiết, cử nhân Giáo dục Tiểu học có thể trở thành những nhân tố chất lượng tham gia vào các vị trí công tác giảng dạy trong trường Tiểu học. Ngoài ra, sinh viên tốt nghiệp ngành Giáo dục Tiểu học còn có thể làm công tác văn phòng tại khoa Giáo dục Tiểu học thuộc các trường đại học sư phạm; làm chuyên viên, nhân viên văn phòng phòng giáo dục Tiểu học thuộc các Sở, Phòng Giáo dục và Đào tạo; giảng dạy hoặc làm chuyên viên, nhân viên văn phòng các trung tâm đào tạo, bồi dưỡng; trung tâm văn hóa; nhà văn hóa.
+
+Chương trình đào tạo được phát triển theo tiêu chuẩn phù hợp với nhu cầu của xã hội và các đơn vị công tác. Nội dung chương trình được thiết kế trên cơ sở có tham chiếu với chương trình đào tạo của các đơn vị có đào tạo cử nhân Giáo dục Tiểu học có uy tín trong nước: Trường Đại học Sư phạm Hà Nội, Trường Đại học Sư phạm Huế, Trường Đại học Sư phạm Vinh, Trường Đại học Sư phạm Thành phố Hồ Chí Minh.
+
+Hệ thống đào tạo tín chỉ bao gồm đa dạng các kiến thức nhằm trang bị hệ thống kiến thức về Giáo dục Tiểu học và khối kiến thức chuyên ngành đào tạo giáo viên, hình thành cho người học phương pháp tiếp cận những vấn đề thực tiễn của dạy học Tiểu học một cách khoa học, có khả năng tự nghiên cứu và ứng dụng, xử lí những vấn đề liên quan đến dạy học Tiểu học trong thực tiễn chuyên môn công tác. Hệ thống tài liệu giảng dạy được cập nhật hằng năm và các phương pháp giảng dạy tích cực được áp dụng để thúc đẩy người học phát triển năng lực học tập suốt đời.
+
+Chương trình đào tạo Giáo dục Tiểu học được thiết kế dựa trên hệ thống tín chỉ với 125 tín chỉ, trong đó:
+\begin{itemize}[label=-, leftmargin=1.6cm, itemsep=2pt, topsep=2pt, parsep=0pt]
+  \item Khối kiến thức giáo dục đại cương: \textbf{22} tín chỉ bắt buộc
+  \item Khối kiến thức giáo dục chuyên nghiệp: \textbf{103} tín chỉ, trong đó:
+  \begin{itemize}[label=+, leftmargin=0.8cm, itemsep=2pt, topsep=2pt, parsep=0pt]
+    \item Khối kiến thức cơ sở ngành: \textbf{26} tín chỉ (bắt buộc: 18 tín chỉ; tự chọn: 08 tín chỉ);
+    \item Khối kiến thức ngành: \textbf{77} tín chỉ (bắt buộc: 73 tín chỉ; tự chọn: 04 tín chỉ);
+  \end{itemize}
+\end{itemize}
+
+Chương trình đào tạo ngành Giáo dục Tiểu học là chương trình đáp ứng yêu cầu đào tạo giáo viên dạy nhiều môn ở các trường Tiểu học, được cập nhật theo chương trình giáo dục phổ thông tổng thể đang được triển khai nhằm kịp thời đáp ứng nguồn nhân lực đủ chuẩn cho ngành giáo dục.
+
+\needspace{12\baselineskip}
+\section[Thông tin chung về CTĐT ngành]{Thông tin chung về CTĐT ngành Giáo dục Tiểu học}
+
+\needspace{5\baselineskip}
+\textit{Bảng 1. Thông tin chung về CTĐT ngành GDTH}\par\smallskip
+
+{\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{0.9cm}|P{3.8cm}|P{10.4cm}|}
+\hline
+1 & Tên gọi & GIÁO DỤC TIỂU HỌC \\
+\hline
+2 & Bậc & Đại học, Bậc 6/8 \\
+\hline
+3 & Loại bằng & Cử nhân \\
+\hline
+4 & Loại hình đào tạo & Chính quy \\
+\hline
+5 & Thời gian & 4,0 năm \\
+\hline
+6 & Số tín chỉ tối thiểu phải tích lũy & 125 \\
+\hline
+7 & Khoa quản lý & Khoa Giáo dục Tiểu học \\
+\hline
+8 & Ngôn ngữ & Tiếng Việt \\
+\hline
+9 & Website & http://giaoductieuhoc.sgu.edu.vn/ \\
+\hline
+10 & Ban hành & Theo Quyết định số \kiemtra{1842}/QĐ-ĐHSG ngày \kiemtra{12} tháng \kiemtra{8} năm 2024 của Hiệu trưởng Trường Đại học Sài Gòn \\
+\hline
+\end{longtable}}
+
+\section{Triết lý giáo dục của Trường Đại học Sài Gòn}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{A. Rèn đức}\par\smallskip
+
+Việc rèn đạo đức cho thế hệ trẻ trong đó có người học được đào tạo tại trường Đại học Sài Gòn là vấn đề mà Nhà trường luôn quan tâm, giúp bản thân người học nhận ra giá trị đích thực của cuộc sống. Rèn đức -- được hiểu là luôn có khát vọng hành động vì lợi ích của mọi người. Rèn luyện đức với cái tâm trong sáng, với lòng nhiệt thành kết hợp và chỉ dẫn bởi cái tài, bởi năng lực thông tuệ.
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{B. Luyện tài}\par\smallskip
+
+Trong thời đại ngày nay, sự nghiệp công nghiệp hóa đất nước đòi hỏi những con người, những thế hệ trẻ phát huy tài năng trên tất cả các lĩnh vực, trở thành những con người có tri thức và phẩm chất đạo đức cao đẹp. Do vậy, việc luyện tài thông qua việc học trên lớp, học từ môi trường xung quanh và tự học phải luôn được đẩy mạnh và khơi dậy tinh thần hăng say miệt mài học tập với động cơ và thái độ đúng đắn, với tinh thần kiên trì và tích cực nhất để có được tay nghề cao trong công việc của mình để vươn lên làm chủ khoa học, làm chủ công nghệ là một phần trách nhiệm của ngành giáo dục nói riêng và xã hội nói chung.
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{C. Vững bước}\par\smallskip
+
+Đó là sự phát triển bền vững có thể đáp ứng được nhu cầu của các bên liên quan không những ở thời điểm hiện tại mà còn trong tương lai, gắn với nghề nghiệp và đáp ứng nhu cầu xã hội. Phát triển bền vững liên quan đến sứ mạng và tầm nhìn của Nhà trường trong việc đào tạo người học có năng lực, phẩm chất cần thiết trong quá trình học tập, làm việc trước và sau khi tốt nghiệp.
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{D. Hội nhập}\par\smallskip
+
+Giáo dục người học có khả năng tiếp nhận kiến thức mới, tinh hoa văn hóa trên thế giới nhằm thúc đẩy sự phát triển, tiến bộ quốc gia. Sinh viên trường Đại học Sài Gòn phải được đào tạo theo xu hướng hội nhập quốc tế là khả năng học tập và làm việc theo xu thế của lực lượng lao động hiện nay và được đánh giá theo tiêu chuẩn của khu vực và quốc tế.
+
+Triết lý giáo dục trên đây của Trường Đại học Sài Gòn được chuyển tải cụ thể vào CTĐT ngành GDTH thể hiện ở Bảng 2.
+
+\needspace{5\baselineskip}
+\textit{Bảng 2. Triết lý giáo dục của Trường Đại học Sài Gòn được chuyển tải cụ thể vào CTĐT ngành GDTH}\par\smallskip
+
+{\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{3.0cm}|P{6.1cm}|M{1.15cm}|M{1.15cm}|M{1.15cm}|M{1.15cm}|}
+\hline
+\multicolumn{2}{|M{\dimexpr 9.1cm + 2\tabcolsep + 0.4pt\relax}|}{\multirow{2}{*}{\textbf{CTĐT ngành GDTH}}} &
+\multicolumn{4}{M{\dimexpr 4.6cm + 6\tabcolsep + 1.2pt\relax}|}{\textbf{Triết lý giáo dục của Trường Đại học Sài Gòn}} \\
+\cline{3-6}
+\multicolumn{2}{|M{\dimexpr 9.1cm + 2\tabcolsep + 0.4pt\relax}|}{} & A & B & C & D \\
+\hline
+\endfirsthead
+\hline
+\multicolumn{2}{|M{\dimexpr 9.1cm + 2\tabcolsep + 0.4pt\relax}|}{\multirow{2}{*}{\textbf{CTĐT ngành GDTH}}} &
+\multicolumn{4}{M{\dimexpr 4.6cm + 6\tabcolsep + 1.2pt\relax}|}{\textbf{Triết lý giáo dục của Trường Đại học Sài Gòn}} \\
+\cline{3-6}
+\multicolumn{2}{|M{\dimexpr 9.1cm + 2\tabcolsep + 0.4pt\relax}|}{} & A & B & C & D \\
+\hline
+\endhead
+\multirow{4}{3.0cm}{\centering\textbf{Khối kiến thức giáo dục đại cương}}
+ & Kiến thức Giáo dục thể chất, Giáo dục Quốc phòng - An ninh & X & X & X & X \\
+\cline{2-6}
+ & Kiến thức Ngoại ngữ &   & X & X & X \\
+\cline{2-6}
+ & Kiến thức Lý luận chính trị & X &   & X & X \\
+\cline{2-6}
+ & Kiến thức giáo dục đại cương khác & X &   & X & X \\
+\hline
+\multirow{2}{3.0cm}{\centering\textbf{Khối kiến thức giáo dục chuyên nghiệp}}
+ & Kiến thức cơ sở của ngành\rule[-0.85em]{0pt}{2.3em} & X & X & X & X \\
+\cline{2-6}
+ & Kiến thức ngành\rule[-0.85em]{0pt}{2.3em} & X & X & X & X \\
+\hline
+\end{longtable}}
+
+\section[Tầm nhìn và sứ mạng của Khoa]{Tầm nhìn và sứ mạng của Khoa Giáo dục Tiểu học}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{4.1. Tầm nhìn}\par\smallskip
+
+Khoa Giáo dục Tiểu học - Trường Đại học Sài Gòn tích cực hướng tới, truyền cảm hứng trong công cuộc thực hiện đổi mới giáo dục - đào tạo, góp phần nâng cao, phát triển giáo dục của nhà trường; phấn đấu đến năm 2025, Khoa đạt kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn AUN.
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{4.2. Sứ mạng}\par\smallskip
+
+Khoa Giáo dục Tiểu học - Trường Đại học Sài Gòn là cơ sở giáo dục có nhiệm vụ đào tạo giáo viên tiểu học đạt chất lượng, đáp ứng yêu cầu trong tiến trình đổi mới căn bản, toàn diện giáo dục - đào tạo và yêu cầu phát triển kinh tế - xã hội của Thành phố Hồ Chí Minh và cả nước.
+
+\section{Mục tiêu của CTĐT (POs)}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{5.1. Mục tiêu chung}\par\smallskip
+
+Đào tạo người học có đủ kiến thức, kĩ năng, phẩm chất và năng lực nghề nghiệp đạt trình độ đại học về giáo dục Tiểu học, nhằm thực hiện những nhiệm vụ thực tiễn liên quan đến lĩnh vực được đào tạo. Chương trình góp phần tạo nguồn nhân lực cho việc phát triển giáo dục cấp Tiểu học chuyên nghiệp, hiện đại, đáp ứng yêu cầu đổi mới giáo dục và quản lí giáo dục.
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{5.2. Mục tiêu cụ thể}\par\smallskip
+
+PO 1: Hình thành nền tảng vững chắc về kiến thức cơ sở ngành và chuyên ngành Giáo dục Tiểu học.
+
+PO 2: Sử dụng thành thạo các kĩ năng tự học, kĩ năng phát hiện và giải quyết các vấn đề thuộc lĩnh vực Giáo dục Tiểu học; kĩ năng định hướng, tổ chức các hoạt động dạy học và giáo dục; kỹ năng quản lí, đánh giá học sinh Tiểu học.
+
+PO 3: Phát triển năng lực giao tiếp và hợp tác; năng lực tự chủ và thích ứng; năng lực tổ chức, lãnh đạo và làm việc nhóm; năng lực dạy học; năng lực giáo dục; năng lực nghiên cứu khoa học; năng lực sử dụng ngoại ngữ và công nghệ thông tin trong hoạt động chuyên môn; năng lực phát triển nghề nghiệp.
+
+PO 4: Có năng lực hình thành ý tưởng và sáng tạo trong hoạt động nghề nghiệp; có khả năng lập kế hoạch, xây dựng dự án dạy học, giáo dục, đề xuất sáng kiến kinh nghiệm.
+
+PO 5: Hình thành năng lực hoạt động xã hội và phục vụ cộng đồng; yêu nghề, trách nhiệm, trung thực và tận tâm, tuân thủ đạo đức nghề nghiệp.
+
+\section{Chuẩn đầu ra của CTĐT (PLOs)}
+
+Ngoài các yêu cầu chung về đạo đức nghề nghiệp, thái độ tuân thủ các nguyên tắc an toàn nghề nghiệp, trình độ lý luận chính trị, kiến thức quốc phòng - an ninh theo quy định hiện hành và đạt chuẩn về Ngoại ngữ (tiếng Anh) và Tin học theo quy định tại Phụ lục Chuẩn đầu ra Ngoại ngữ (tiếng Anh) và Tin học cho các ngành đào tạo (đính kèm Quyết định), người học sau khi tốt nghiệp CTĐT ngành Giáo dục Tiểu học phải đạt được các yêu cầu tối thiểu về kiến thức, kĩ năng, mức tự chủ và trách nhiệm, được cụ thể hóa thành các chuẩn đầu ra cấp CTĐT (viết tắt là \textit{PLOs}) và các chỉ số đo lường (viết tắt là \textit{PIs}).
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{A. KIẾN THỨC}\par\smallskip
+
+\par\needspace{3\baselineskip}\smallskip
+\textbf{1. Kiến thức chung}\par\smallskip
+
+\textbf{PLO 1:} Áp dụng được các kiến thức cơ bản về chính trị, pháp luật, khoa học tự nhiên, khoa học xã hội và nhân văn, khoa học giáo dục vào hoạt động nghề nghiệp Giáo dục Tiểu học.
+
+\textit{PI 1.1: Áp dụng được các kiến thức cơ bản về chính trị, pháp luật vào dạy học, giáo dục học sinh Tiểu học.}
+
+\textit{PI 1.2: Áp dụng được các kiến thức cơ bản về khoa học tự nhiên, xã hội và nhân văn vào hoạt động dạy học, giáo dục và phát triển nghề nghiệp giáo viên Tiểu học.}
+
+\textit{PI 1.3: Vận dụng được các kiến thức cơ bản về khoa học giáo dục giải quyết các vấn đề trong hoạt động dạy học, giáo dục học sinh Tiểu học.}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{2. Kiến thức nghề nghiệp}\par\smallskip
+
+\textbf{PLO 2:} Áp dụng được những kiến thức cơ bản thuộc cơ sở ngành và chuyên ngành vào dạy học, giáo dục học sinh Tiểu học.
+
+\textit{PI 2.1: Phát triển được những kiến thức cơ bản về Tiếng Việt, Toán trong dạy học, giáo dục học sinh Tiểu học.}
+
+\textit{PI 2.2: Áp dụng được những kiến thức cơ bản về Cơ sở tự nhiên - xã hội, Đạo đức, Lịch sử và Địa lý vào dạy học, giáo dục học sinh tiểu học.}
+
+\textit{PI 2.3: Khai thác được những kiến thức cơ bản về Nghệ thuật (Âm nhạc, Mĩ thuật), Giáo dục thể chất, Tin học và Công nghệ, Công tác Đội trong dạy học, giáo dục học sinh tiểu học.}
+
+\textit{PI 2.4: Áp dụng được những kiến thức cơ bản về Hoạt động trải nghiệm, Giáo dục kĩ năng sống, Giáo dục giới tính, Giáo dục hòa nhập vào dạy học, giáo dục học sinh tiểu học.}
+
+\textbf{PLO 3:} Áp dụng được các kiến thức về lí luận và phương pháp dạy học, nghiệp vụ sư phạm trong các hoạt động nghề nghiệp thuộc lĩnh vực Giáo dục Tiểu học.
+
+\textit{PI 3.1: Áp dụng được các kiến thức về tâm lí học lứa tuổi tiểu học và tâm lí học sư phạm, giáo dục học tiểu học trong dạy học, giáo dục học sinh Tiểu học.}
+
+\textit{PI 3.2: Khai thác các kiến thức về phương pháp giáo dục và quản lí học sinh tiểu học trong hoạt động quản lí, giáo dục học sinh Tiểu học.}
+
+\textit{PI 3.3: Áp dụng một cách linh hoạt các kiến thức về phương pháp, kĩ thuật dạy học các môn học ở tiểu học, kiến thức về giáo dục STEM vào thiết kế, xây dựng kế hoạch và tổ chức hoạt động dạy học ở trường Tiểu học.}
+
+\textit{PI 3.4: Áp dụng được các kiến thức về phương pháp kiểm tra đánh giá học sinh trong các hoạt động kiểm tra, đánh giá kết quả học tập và giáo dục của học sinh Tiểu học.}
+
+\textbf{PLO 4:} Áp dụng được một số kiến thức nâng cao về khoa học cơ bản và nghiệp vụ sư phạm vào các hoạt động chuyên môn, nghiên cứu khoa học và phát triển nghề nghiệp Giáo dục Tiểu học.
+
+\textit{PI 4.1: Đưa các vấn đề chuyên sâu về Tiếng Việt, Toán vào hoạt động dạy học, bồi dưỡng học sinh giỏi, báo cáo chuyên đề, nghiên cứu khoa học, phát triển chuyên môn của giáo viên Tiểu học.}
+
+\textit{PI 4.2: Áp dụng lí luận đổi mới giáo dục, đổi mới phương pháp dạy học trong nước và thế giới vào dạy học và giáo dục học sinh Tiểu học.}
+
+\textit{PL 4.3: Vận dụng phương pháp nghiên cứu khoa học ngành giáo dục Tiểu học để hướng dẫn học sinh Tiểu học làm quen với nghiên cứu khoa học, thực hiện các đề tài nghiên cứu khoa học sư phạm ứng dụng;}
+
+\textit{PL 4.4: Ứng dụng công nghệ thông tin trong dạy học và giáo dục, quản lí học sinh, quản lí chuyên môn.}
+
+\textit{PL 4.5: Vận dụng các kiến thức về phát triển chương trình giáo dục tiểu học, quản lí giáo dục vào các hoạt động chuyên môn và phát triển nghề nghiệp giáo viên Tiểu học.}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{B. KỸ NĂNG}\par\smallskip
+
+\par\needspace{3\baselineskip}\smallskip
+\textbf{1. Kỹ năng chung}\par\smallskip
+
+\textbf{PLO 5:} Rèn luyện kĩ năng vận dụng những kiến thức cơ bản về chính trị, pháp luật, khoa học tự nhiên, khoa học xã hội và nhân văn, khoa học giáo dục vào lĩnh vực Giáo dục Tiểu học.
+
+\textit{PI 5.1: Hình thành kĩ năng vận dụng những kiến thức cơ bản về chính trị, pháp luật vào lĩnh vực Giáo dục Tiểu học.}
+
+\textit{PI 5.2: Rèn luyện kĩ năng vận dụng những kiến thức cơ bản về khoa học tự nhiên, khoa học xã hội và nhân văn, khoa học giáo dục vào dạy học và giáo dục học sinh Tiểu học.}
+
+\textbf{PLO 6:} Phát triển kĩ năng giải quyết vấn đề; kĩ năng hình thành ý tưởng và sáng tạo; kĩ năng làm việc nhóm, giao tiếp và hợp tác; kĩ năng tự chủ, thích ứng.
+
+\textit{PI 6.1: Rèn luyện kĩ năng giải quyết vấn đề; kĩ năng hình thành ý tưởng và sáng tạo trong hoạt động dạy học, giáo dục, nghiên cứu khoa học ở trường Tiểu học.}
+
+\textit{PI 6.2: Phát triển kĩ năng làm việc nhóm, giao tiếp và hợp tác; kĩ năng tự chủ, thích ứng trong các hoạt động nghề nghiệp ở trường Tiểu học.}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{2. Kỹ năng nghề nghiệp}\par\smallskip
+
+\textbf{PLO 7:} Phát triển các kĩ năng cần thiết để thực hiện công tác dạy học, giáo dục Tiểu học.
+
+\textit{PI 7.1: Xây dựng được kế hoạch dạy học, giáo dục và tổ chức hoạt động dạy học, giáo dục học sinh Tiểu học.}
+
+\textit{PI 7.2: Hình thành kĩ năng vận dụng kiến thức và phương pháp, kĩ thuật hiện đại của khoa học giáo dục vào dạy học và giáo dục học sinh Tiểu học.}
+
+\textit{PI 7.3: Hỗ trợ, quản lí, giám sát hoạt động nghề nghiệp của đồng nghiệp cũng như hỗ trợ và quản lí hoạt động học tập của học sinh sâu sát, hiệu quả.}
+
+\textit{PI 7.4: Đánh giá đúng phẩm chất, năng lực, kết quả hoạt động chuyên môn của bản thân và đồng nghiệp; đánh giá đúng kết quả học tập và giáo dục học sinh.}
+
+\textit{PI 7.5: Có kĩ năng hợp tác, giao tiếp hiệu quả với đồng nghiệp, học sinh, phụ huynh, khách liên hệ công tác.}
+
+\textit{PI 7.6: Ứng dụng công nghệ thông tin linh hoạt và hiệu quả trong dạy học và quản lí học sinh, quản lí chuyên môn.}
+
+\textbf{PLO 8:} Rèn luyện các kĩ năng cần thiết để nghiên cứu khoa học, phát triển nghề nghiệp của giáo viên Tiểu học.
+
+\textit{PI 8.1: Hình thành kĩ năng vận dụng kiến thức, phương pháp hiện đại, chuyên sâu vào hoạt động nghiên cứu khoa học.}
+
+\textit{PI 8.2: Đề xuất, triển khai, đánh giá được đề tài nghiên cứu khoa học sư phạm ứng dụng.}
+
+\textit{PI 8.3: Có khả năng tự nghiên cứu, bồi dưỡng nâng cao trình độ chuyên môn, nghiệp vụ và hỗ trợ đồng nghiệp phát triển nghề nghiệp.}
+
+\textit{PI 8.4: Có kĩ năng thuyết trình, tranh luận, phản biện, lắng nghe tích cực trong trao đổi chuyên môn, học thuật.}
+
+\textbf{PLO 9:} Hình thành các kĩ năng cần thiết để thực hiện những công việc quản lí giáo dục ở trường Tiểu học.
+
+\textit{PI 9.1: Soạn thảo và xử lí được các loại văn bản về quản lí chuyên môn, quản lí hồ sơ học sinh.}
+
+\textit{PI 9.2: Xây dựng kế hoạch và tổ chức thực hiện được các công việc quản lí giáo dục ở trường Tiểu học.}
+
+\textit{PI 9.3: Có kĩ năng tổng hợp, thống kê số liệu, phân tích, đánh giá và báo cáo kết quả hoạt động dạy học, giáo dục của giáo viên Tiểu học.}
+
+\textit{PI 9.4: Hợp tác hiệu quả với đồng nghiệp thực hiện công việc theo thẩm quyền và trách nhiệm được giao.}
+
+\par\needspace{3\baselineskip}\medskip
+\textbf{C. MỨC TỰ CHỦ VÀ TRÁCH NHIỆM}\par\smallskip
+
+\textbf{PLO 10:} Phát triển năng lực tự chủ và thích ứng trong hoạt động nghề nghiệp.
+
+\textit{PI 10.1: Thể hiện năng lực tự học, tự nghiên cứu, tự định hướng và thích ứng với mọi môi trường và điều kiện làm việc.}
+
+\textit{PI 10.2: Hình thành ý thức chấp nhận thử thách, rèn luyện và phát triển nghề nghiệp.}
+
+\textit{PL 10.3: Làm việc nhóm và làm việc độc lập hiệu quả trong từng điều kiện và yêu cầu riêng; chủ động, sáng tạo trong các hoạt động chuyên môn, nghiệp vụ.}
+
+\textit{PI 10.4: Bảo vệ được quan điểm chuyên môn và sáng kiến, kinh nghiệm của bản thân.}
+
+\textbf{PLO 11:} Xây dựng tinh thần trách nhiệm trong hoạt động nghề nghiệp và phục vụ cộng đồng.
+
+\textit{PI 11.1: Có tinh thần kỉ luật và trách nhiệm cao trong công việc.}
+
+\textit{PI 11.2: Tôn trọng, có trách nhiệm với bản thân, tự xây dựng và bảo vệ hình ảnh, uy tín của nhà giáo; chấp hành các quy định về chuẩn mực đạo đức nghề nghiệp và pháp luật của Nhà nước.}
+
+\textit{PI 11.3: Thể hiện được ý thức trách nhiệm công dân, ý thức phục vụ cộng đồng.}
+
+\textit{PI 11.4: Có năng lực tự chịu trách nhiệm cá nhân, chịu trách nhiệm đối với nhóm, tập thể, đơn vị công tác và cộng đồng, xã hội.}
+
+Sự tương quan nhất quán giữa mục tiêu đào tạo (POs) và chuẩn đầu ra (PLOs) thể hiện ở Bảng 3.
+
+\needspace{5\baselineskip}
+\textit{Bảng 3. Sự tương quan nhất quán giữa mục tiêu đào tạo (POs) và chuẩn đầu ra (PLOs)}\par\smallskip
+
+{\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{1.2cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|M{1.05cm}|}
+\hline
+\multirow{2}{*}{\textbf{POs}} &
+\multicolumn{11}{M{\dimexpr 11.55cm + 20\tabcolsep + 4.0pt\relax}|}{\textbf{PLOs}} \\
+\cline{2-12}
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{*}{\textbf{POs}} &
+\multicolumn{11}{M{\dimexpr 11.55cm + 20\tabcolsep + 4.0pt\relax}|}{\textbf{PLOs}} \\
+\cline{2-12}
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\
+\hline
+\endhead
+\textbf{1} & x & x & x & x &   &   &   &   &   &   &   \\
+\hline
+\textbf{2} &   &   &   &   & x & x & x & x & x &   &   \\
+\hline
+\textbf{3} & x & x & x & x & x & x & x & x & x & x & x \\
+\hline
+\textbf{4} &   & x & x & x & x & x & x & x &   &   &   \\
+\hline
+\textbf{5} &   &   &   &   &   &   &   &   &   & x & x \\
+\hline
+\end{longtable}}
+
+\textit{POs: Mục tiêu cụ thể của CTĐT, PLOs: CĐR cấp CTĐT}
+\section{Cơ hội việc làm và học tập nâng cao trình độ sau khi tốt nghiệp}
+
+\par\smallskip\textbf{7.1. Cơ hội việc làm sau tốt nghiệp}\par\smallskip
+
+CTĐT ngành Giáo dục Tiểu học trang bị cho SV những kiến thức, kĩ năng đáp ứng nhu cầu của thị trường lao động ở các vị trí công việc sau:
+
+- Giảng dạy tại các trường Tiểu học;
+
+- Có thể học nâng cao trình độ chuyên môn để giảng dạy tại khoa Giáo dục Tiểu học của các trường đại học sư phạm; làm việc tại các Viện nghiên cứu;
+
+- Làm nhân viên văn phòng của khoa Giáo dục Tiểu học thuộc các trường đại học sư phạm;
+
+- Làm chuyên viên, nhân viên phòng giáo dục Tiểu học thuộc các Sở, Phòng Giáo dục và Đào tạo;
+
+- Làm giáo viên, chuyên viên, nhân viên văn phòng các trung tâm đào tạo, bồi dưỡng, trung tâm văn hóa, nhà văn hóa có dạy học, bồi dưỡng cấp tiểu học;
+
+- Phụ trách Công tác Đội tại các trường Tiểu học;
+
+- Có thể học thêm để chuyển đổi hoặc kết hợp làm các công việc khác như: làm việc ở thư viện, chăm sóc tâm lí học sinh tiểu học, tư vấn giáo dục...
+
+\par\smallskip\textbf{7.2. Cơ hội học tập, nâng cao trình độ sau tốt nghiệp}\par\smallskip
+
+Sau khi tốt nghiệp CTĐT, người học có thể học lên các chương trình sau đại học trong nước và nước ngoài chuyên ngành Giáo dục Tiểu học hoặc học các chuyên ngành gần như: Quản lý giáo dục, Tâm lý học, Phương pháp giảng dạy bộ môn...; đủ năng lực tự học, nghiên cứu khoa học giáo dục và quản lí giáo dục.
+
+\section{Chuẩn đầu vào, quá trình đào tạo và điều kiện tốt nghiệp ngành}
+
+\par\smallskip\textbf{8.1. Chuẩn đầu vào}\par\smallskip
+
+\textbf{+ Đối tượng, điều kiện tuyển sinh}
+
+a) Người đã được công nhận tốt nghiệp trung học phổ thông của Việt Nam hoặc có bằng tốt nghiệp của nước ngoài được công nhận trình độ tương đương.
+
+b) Người đã có bằng tốt nghiệp trung cấp ngành nghề thuộc cùng nhóm ngành dự tuyển và đã hoàn thành đủ yêu cầu khối lượng kiến thức văn hóa cấp trung học phổ thông theo quy định của pháp luật.
+
+c) Có đủ sức khỏe để học tập theo quy định hiện hành.
+
+\textbf{+ Phạm vi tuyển sinh:} Tuyển sinh trong cả nước.
+
+\textbf{+ Phương thức tuyển sinh (thi tuyển, xét tuyển hoặc kết hợp thi tuyển và xét tuyển):} xét tuyển sử dụng kết quả kỳ thi tốt nghiệp trung học phổ thông,
+
+\par\smallskip\textbf{8.2. Quá trình đào tạo}\par\smallskip
+
+CTĐT ngành GDTH được cấu trúc theo hệ thống tín chỉ, thực hiện tuân theo Luật Giáo dục đại học, các quy định hiện hành của Bộ Giáo dục và Đào tạo và của Trường Đại học Sài Gòn; thời gian đào tạo trong 04 năm, mỗi năm học gồm 03 học kỳ chính.
+
+\par\smallskip\textbf{8.3. Điều kiện tốt nghiệp}\par\smallskip
+
+Người học được công nhận tốt nghiệp nếu đáp ứng các điều kiện dưới đây:
+
+- Tích lũy đủ số tín chỉ, số học phần của chương trình đào tạo và đạt điểm trung bình chung tích lũy từ 2,00 trở lên;
+
+- Có chứng chỉ Giáo dục quốc phòng -- An ninh và hoàn thành chương trình Giáo dục thể chất, đạt các chuẩn đầu ra về ngoại ngữ và ứng dụng công nghệ thông tin theo quy định của Trường Đại học Sài Gòn.
+
+\section{Chiến lược và phương pháp dạy học}
+
+CTĐT ngành GDTH sử dụng các chiến lược và phương pháp dạy học dưới đây:
+
+\par\smallskip\textbf{9.1. Dạy học trực tiếp}\par\smallskip
+
+Đây là chiến lược dạy học cho phép thông tin được chuyển tải đến người học một cách trực tiếp, giảng viên trình bày và người học lắng nghe, thường được áp dụng ở các lớp học truyền thống và tỏ ra có hiệu quả khi muốn truyền đạt những thông tin cơ bản hay giải thích một kỹ năng mới. Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành GDTH thường dùng các phương pháp như \textit{Giải thích cụ thể} (Explicit Teaching), \textit{Thuyết giảng} (Lecture) và \textit{Tham luận} (Guest Lecture).
+
+\textbf{\textit{1, Giải thích cụ thể:}} giảng viên hướng dẫn, giải thích chi tiết cụ thể các nội dung liên quan đến bài học, giúp người học đạt được mục tiêu học tập về kiến thức và kỹ năng.
+
+\textbf{\textit{2, Thuyết giảng:}} giảng viên thuyết giảng để trình bày và giải thích nội dung bài học, người học nghe giảng để tiếp nhận, tích lũy và thỉnh thoảng ghi chú để lưu giữ kiến thức.
+
+\textbf{\textit{3, Tham luận:}} nhà quản lý hoặc chuyên gia đến từ cơ quan, doanh nghiệp bên ngoài (không phải là giảng viên) truyền đạt hiểu biết, kinh nghiệm của mình dạng tham luận giúp người học hình thành kiến thức tổng quan hay cụ thể về chuyên ngành đào tạo.
+
+\par\smallskip\textbf{9.2. Dạy học gián tiếp}\par\smallskip
+
+Đây là chiến lược dạy học theo quan điểm lấy người học làm trung tâm, giảng viên không trực tiếp truyền đạt nội dung bài học mà thay vào đó, người học tích cực tham gia vào tiến trình học tập, tìm kiếm và sử dụng kỹ năng tư duy phản biện để giải quyết các vấn đề được nêu trong bài học. Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành GDTH thường dùng các phương pháp như \textit{Câu hỏi gợi mở} (Inquiry), \textit{Giải quyết vấn đề} (Problem Solving), \textit{Học theo tình huống} (Case Study).
+
+\textbf{\textit{4, Câu hỏi gợi mở:}} giảng viên sử dụng các câu hỏi gợi mở vấn đề, hướng dẫn người học từng bước trả lời nhằm làm rõ và giải quyết vấn đề; bên cạnh đó, người học còn tham gia thảo luận theo nhóm để cùng nhau giải quyết vấn đề.
+
+\textbf{\textit{5, Giải quyết vấn đề:}} người học tiếp nhận và đạt được kiến thức, kỹ năng theo yêu cầu của môn học khi đối mặt với việc làm sáng tỏ và tìm giải pháp cho vấn đề được đặt ra.
+
+\textbf{\textit{6, Học theo tình huống:}} giảng viên nêu trường hợp có thách thức đang xảy ra trong thực tế (tình huống) và yêu cầu người học (thường theo nhóm) tìm cách xử lý, qua đó họ từng bước hình thành kỹ năng giải quyết vấn đề, kỹ năng ra quyết định, kỹ năng nghiên cứu.
+
+\par\smallskip\textbf{9.3. Dạy học trải nghiệm}\par\smallskip
+
+Đây là chiến lược dạy học mà người học tiếp nhận được kiến thức và kỹ năng qua thực hành, làm việc trên thực tế rồi quan sát, cảm nhận và thấu hiểu. Áp dụng cho chiến lược dạy học này, thường có các phương pháp như \textit{Mô hình} (Models), \textit{Thực tập, thực tế} (Field Trip), \textit{Thí nghiệm} (Experiment) và \textit{Nhóm nghiên cứu giảng dạy} (Teaching Research Team).
+
+\textbf{\textit{7, Mô hình:}} người học quan sát, tìm hiểu quá trình tự mình xây dựng hay tự thiết kế mô hình theo yêu cầu của giảng viên nhằm tiếp nhận nội dung kiến thức và kỹ năng đặt ra.
+
+\textbf{\textit{8, Thực tập, thực tế:}} hoạt động tham quan, thực tập, đi thực tế giúp người học tìm hiểu môi trường làm việc, các công nghệ đang áp dụng trong lĩnh vực ngành, nghề được đào tạo, góp phần hình thành kỹ năng nghề, văn hóa làm việc và tạo cơ hội việc làm sau tốt nghiệp.
+
+\textbf{\textit{9, Thí nghiệm:}} giảng viên thực hiện các thao tác thí nghiệm; người học quan sát và thực hành thí nghiệm đó theo hướng dẫn của giảng viên nhằm hướng tới mục tiêu kiến thức, kỹ năng của môn học.
+
+\textbf{\textit{10, Nhóm nghiên cứu - giảng dạy:}} người học được tham gia vào các dự án của nhóm nghiên cứu - giảng dạy của giảng viên nhằm hình thành các năng lực nghiên cứu sáng tạo, tạo điều kiện chuyển tiếp lên bậc học cao hơn.
+
+\par\smallskip\textbf{9.4. Dạy học tương tác}\par\smallskip
+
+Đây là chiến lược dạy học mà giảng viên kết hợp sử dụng nhiều hoạt động trong lớp học như đặt vấn đề, nêu câu hỏi gợi mở và yêu cầu người học cùng thảo luận, tranh luận để làm rõ và tìm ra phương án giải quyết, qua đó phát triển các kỹ năng xã hội, tư duy phản biện, giao tiếp, đàm phán, đưa ra quyết định. Áp dụng cho chiến lược dạy học này trong chương trình đào tạo ngành GDTH thường dùng các phương pháp như \textit{Tranh luận} (Debate), \textit{Thảo luận} (Discussions), \textit{Học nhóm} (Pear Learning).
+
+\textbf{\textit{11, Tranh luận:}} giảng viên nêu vấn đề của bài học, người học tranh luận với nhau; mỗi người học phân tích, lý giải và thuyết phục người khác ủng hộ quan điểm của mình, qua đó hình thành các kỹ năng như tư duy phản biện, thương lượng và đưa ra quyết định hay kỹ năng nói trước đám đông.
+
+\textbf{\textit{12, Thảo luận:}} người học được chia thành các nhóm để bàn luận, trao đổi, bổ sung và thống nhất quan điểm với nhau về vấn đề được giảng viên đặt ra; khác với tranh luận, trong thảo luận, người học có cùng quan điểm và mục tiêu chung thường tìm cách bổ sung để hoàn thiện quan điểm, giải pháp của mình.
+
+\textbf{\textit{13, Học nhóm:}} người học được tổ chức thành nhóm nhỏ để cùng nhau giải quyết các vấn đề của bài học và trình bày kết quả hoạt động của nhóm thông qua báo cáo hay thuyết trình với sự đánh giá, góp ý, bổ sung của các nhóm khác và giảng viên.
+
+\par\smallskip\textbf{9.5. Tự học}\par\smallskip
+
+Đây là chiến lược mà người học tiến hành hoạt động học tập của mình với rất ít hoặc không có sự hướng dẫn của giảng viên, nhưng qua đó họ tự định hướng việc học theo kinh nghiệm của bản thân, có quyền tự chủ và tự điều khiển hoạt động học của mình qua các bài tập hay vấn đề mà giảng viên đã gợi ý, hướng dẫn khi ở lớp. Áp dụng cho chiến lược này trong CTĐT ngành GDTH thường dùng phương pháp \textit{Bài tập ở nhà} (Work Assigment).
+
+\textbf{\textit{14, Bài tập ở nhà:}} người học được giảng viên giao thực hiện và hoàn thành nhiệm vụ làm việc ở nhà, qua đó hình thành năng lực và phương pháp tự học, tiếp nhận kiến thức và kỹ năng theo yêu cầu môn học. Các chiến lược và phương pháp dạy học trên đây giúp người học đạt Chuẩn đầu ra của CTĐT ngành GDTH thể hiện ở Bảng 4.
+
+Các chiến lược và phương pháp dạy học trên đây giúp người học đạt Chuẩn đầu ra của CTĐT ngành GDTH thể hiện ở Bảng 4.
+
+\needspace{5\baselineskip}
+\par\medskip
+\textit{Bảng 4. Ma trận đáp ứng giữa chiến lược, phương pháp dạy học và chuẩn đầu ra (PLOs) của CTĐT ngành GDTH}\par\smallskip
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|P{8.6cm}|*{11}{M{0.52cm}|}}
+\hline
+\multirow{2}{8.6cm}{\centering{\bfseries Chiến lược\newline và phương pháp dạy học}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\ \cline{2-12}
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{8.6cm}{\centering{\bfseries Chiến lược\newline và phương pháp dạy học}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\ \cline{2-12}
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\ \hline
+\endhead
+\textbf{Dạy học trực tiếp} & & & & & & & & & & & \\* \hline
+\textit{1, Giải thích cụ thể} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{2, Thuyết giảng.} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{3, Tham luận} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textbf{Dạy học gián tiếp} & & & & & & & & & & & \\* \hline
+\textit{4, Câu hỏi gợi mở} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{5, Giải quyết vấn đề} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{6, Học theo tình huống} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textbf{Dạy học trải nghiệm} & & & & & & & & & & & \\* \hline
+\textit{7, Mô hình} & & & & & & & & & & & \\ \hline
+\textit{8, Thực tập, thực tế} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{9, Thí nghiệm} & & & & & & & & & & & \\ \hline
+\textit{10, Nhóm nghiên cứu giảng dạy} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textbf{Dạy học tương tác} & & & & & & & & & & & \\* \hline
+\textit{11, Tranh luận} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{12, Thảo luận} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textit{13, Học nhóm} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textbf{Tự học} & & & & & & & & & & & \\* \hline
+\textit{Bài tập ở nhà} & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\end{longtable}}
+
+\section{Phương pháp, công cụ và tiêu chí đánh giá}
+
+\par\smallskip\textbf{10.1. Các phương pháp đánh giá}\par\smallskip
+
+Đánh giá kết quả học tập là quá trình ghi chép, lưu giữ và cung cấp thông tin về sự tiến bộ của người học trong quá trình dạy học, theo nguyên tắc rõ ràng, chính xác, khách quan, có tính phân hóa, thường xuyên và định kỳ.
+
+Chính sách và tiêu chí đánh giá được Khoa GDTH thiết kế và công bố từ đầu mỗi khóa học. Thông tin về đánh giá được cung cấp và chia sẻ kịp thời cho các bên liên quan gồm người dạy, người học, phụ huynh và nhà quản lý; từ đó kịp thời có những điều chỉnh về hoạt động dạy học, đảm bảo định hướng và đạt được mục tiêu dạy học.
+
+Khoa GDTH đã xây dựng và áp dụng nhiều phương pháp đánh giá khác nhau. Tùy thuộc vào chiến lược, phương pháp dạy học và yêu cầu đáp ứng chuẩn đầu ra của từng môn học để lựa chọn các phương pháp đánh giá phù hợp, đảm bảo cung cấp đầy đủ thông tin để đánh giá mức độ tiến bộ của người học cùng như mức độ hiệu quả đạt được của tiến trình dạy học.
+
+Các phương pháp đánh giá được sử dụng trong CTĐT ngành GDTH được chia thành 2 nhóm chính: Đánh giá tiến trình (On-going/\allowbreak Formative Assessment) và Đánh giá tổng kết/ định kỳ (Summative Assessment).
+
+\par\smallskip\textbf{10.1.1. Đánh giá theo tiến trình}\par\smallskip
+
+Đánh giá theo tiến trình nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học. Các phương pháp đánh giá cụ thể của nhóm này gồm: \textit{Đánh giá chuyên cần} (Attendance Check), \textit{Đánh giá bài tập} (Work Assigment) và \textit{Đánh giá thuyết trình} (Oral Presentation).
+
+\textbf{1, Đánh giá chuyên cần}
+
+Ngoài thời gian tự học, sự tham gia thường xuyên cùng những đóng góp của người học trong khóa học cũng phản ánh thái độ học tập của họ đối với học phần. Đánh giá chuyên cần được thực hiện theo Rubric 1 hoặc Rubric 2 tùy thuộc vào học phần lý thuyết hay đồ án.
+
+\textbf{2, Đánh giá bài tập}
+
+Người học được yêu cầu thực hiện một số bài tập liên quan đến bài học trong hoặc sau giờ học trên lớp. Các bài tập được thực hiện bởi cá nhân hoặc nhóm và được đánh giá theo các tiêu chí trong Rubric 3.
+
+\textbf{3, Đánh giá thuyết trình}
+
+Ở một số học phần trong CTĐT ngành GDTH, người học được yêu cầu làm việc theo nhóm để giải quyết một số vấn đề hay tình huống liên quan đến bài học và trình bày kết quả làm việc của nhóm mình trước các nhóm khác. Hoạt động này giúp người học vừa tiếp nhận kiến thức chuyên môn vừa phát triển các kỹ năng như kỹ năng giao tiếp, thương lượng, làm việc nhóm. Để đánh giá mức độ đạt được các kỹ năng này của người học cần sử dụng các tiêu chí đánh giá trong Rubric 4.
+
+\par\smallskip\textbf{10.1.2. Đánh giá tổng kết/ định kỳ}\par\smallskip
+
+Đánh giá tổng kết/ định kỳ nhằm đưa ra những kết luận, phân hạng về mức độ đạt được mục tiêu và chất lượng đầu ra, sự tiến bộ của người học tại thời điểm ấn định trong quá trình dạy học gồm đánh giá cuối chương trình học, đánh giá giữa kỳ học và đánh giá cuối kỳ học. Các phương pháp đánh giá cụ thể của nhóm này gồm có: \textit{Kiểm tra viết} (Written Exam), \textit{Kiểm tra trắc nghiệm} (Multiple choice Exam), \textit{Bảo vệ và thi vấn đáp} (Oral Exam), \textit{Đánh giá báo cáo} (Written Report), \textit{Đánh giá thuyết trình} (Oral Presentation), \textit{Đánh giá làm việc nhóm} (Teamwork Assesment).
+
+\textbf{4, Đánh giá kiểm tra viết}
+
+Người học được yêu cầu trả lời một số câu hỏi, làm bài tập hay trình bày ý kiến cá nhân về những vấn đề liên quan đến yêu cầu của chuẩn đầu ra về kiến thức của học phần và được đánh giá theo thang điểm 10 với đáp án đã được thiết kế. Số lượng câu hỏi cho bài kiểm tra viết tùy thuộc vào yêu cầu về nội dung kiến thức của học phần.
+
+\textbf{5, Đánh giá kiểm tra trắc nghiệm}
+
+Người học được yêu cầu lựa chọn câu trả lời đúng cho câu hỏi liên quan dựa trên các phương án đã được thiết kế và in sẵn trong đề kiểm tra. Số lượng câu hỏi và các phương án trả lời trong đề kiểm tra cũng tùy thuộc vào yêu cầu về nội dung kiến thức của học phần.
+
+\textbf{6, Đánh giá bảo vệ và thi vấn đáp}
+
+Người học được đánh giá thông qua phỏng vấn, hỏi đáp trực tiếp về những vấn đề chủ yếu liên quan đến mục tiêu kiến thức và kỹ năng của học phần. Các tiêu chí đánh giá cụ thể cho phương pháp đánh giá này được thể hiện trong Rubric 5.
+
+\textbf{7, Đánh giá báo cáo}
+
+Người học được đánh giá thông qua sản phẩm là báo cáo của họ, bao gồm nội dung và cách thức trình bày, bản vẽ/ hình ảnh trong báo cáo. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 6.
+
+\textbf{8, Đánh giá thuyết trình}
+
+Giống hoàn toàn với đánh giá thuyết trình trong nhóm đánh giá theo tiến trình. Đánh giá thuyết trình cũng được thực hiện định kỳ (giữa kỳ, cuối kỳ, cuối khóa) và tiêu chí đánh giá cũng theo Rubric 4.
+
+\textbf{9, Đánh giá làm việc nhóm}
+
+Đây là phương pháp được áp dụng khi triển khai hoạt động dạy học theo nhóm và chủ yếu dùng để đánh giá kỹ năng làm việc nhóm của người học. Tiêu chí đánh giá cụ thể cho phương pháp này theo Rubric 7.
+
+Ma trận đáp ứng giữa các phương pháp đánh giá với chuẩn đầu ra của CTĐT ngành GDTH được thể hiện ở Bảng 5.
+
+\needspace{5\baselineskip}
+\par\medskip
+\textit{Bảng 5. Ma trận đáp ứng giữa các phương pháp đánh giá và chuẩn đầu ra của CTĐT ngành GDTH}\par\smallskip
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{0.55cm}|P{7.9cm}|*{11}{M{0.52cm}|}}
+\hline
+\multicolumn{2}{|c|}{\multirow{2}{*}{\textbf{Phương pháp đánh giá}}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\ \cline{3-13}
+\multicolumn{2}{|c|}{} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\ \hline
+\endfirsthead
+\hline
+\multicolumn{2}{|c|}{\multirow{2}{*}{\textbf{Phương pháp đánh giá}}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\ \cline{3-13}
+\multicolumn{2}{|c|}{} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\ \hline
+\endhead
+\textbf{I} & \textbf{Đánh giá tiến trình} & & & & & & & & & & & \\ \hline
+1 & Đánh giá chuyên cần & x & x & x & x & x & x & x & & x & & x \\ \hline
+2 & Đánh giá bài tập & x & x & x & x & x & x & x & x & & x & x \\ \hline
+3 & Đánh giá thuyết trình & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\textbf{II} & \textbf{Đánh giá tổng kết/ định kỳ} & & & & & & & & & & & \\ \hline
+4 & Đánh giá kiểm tra viết & x & x & x & x & x & x & x & x & & & x \\ \hline
+5 & Đánh giá kiểm tra trắc nghiệm & x & x & x & x & x & x & x & & & & x \\ \hline
+6 & Đánh giá bảo vệ và thi vấn đáp & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+7 & Đánh giá báo cáo & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+8 & Đánh giá thuyết trình & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+9 & Đánh giá làm việc nhóm & x & x & x & x & x & x & x & x & x & x & x \\ \hline
+\end{longtable}}
+
+\par\smallskip\textbf{10.2. Công cụ, tiêu chí đánh giá (Rubrics)}\par\smallskip
+
+Căn cứ vào các phương pháp đánh giá trên, Khoa GDTH đã xây dựng bộ công cụ và tiêu chí đánh giá (Rubrics) dưới đây của CTĐT ngành GDTH
+
+\needspace{5\baselineskip}
+\par\medskip
+\textbf{\textit{Rubric 1: Chuyên cần}}\par\smallskip
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.4cm}|P{4.4cm}|P{8.8cm}|}
+\hline
+\multirow{2}{2.4cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{2}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-3}
+ & \multicolumn{1}{M{4.4cm}|}{{\bfseries Dự học trên lớp\newline (50\%)}} & \multicolumn{1}{M{8.8cm}|}{{\bfseries Đóng góp tại lớp\newline (50\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.4cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{2}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-3}
+ & \multicolumn{1}{M{4.4cm}|}{{\bfseries Dự học trên lớp\newline (50\%)}} & \multicolumn{1}{M{8.8cm}|}{{\bfseries Đóng góp tại lớp\newline (50\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Dự học trên lớp rất đầy đủ: 90-100(\%) & Tham gia tích cực các hoạt động trên lớp, các đóng góp liên quan đến bài học rất hiệu quả. \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Dự học trên lớp đầy đủ: 75-$<$90(\%) & Tham gia đầy đủ các hoạt động trên lớp, các đóng góp liên quan đến bài học là hiệu quả \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Dự học trên lớp khá đầy đủ: 55-$<$75(\%) & Tham gia khá đầy đủ các hoạt động trên lớp, một số đóng góp liên quan đến bài học có hiệu quả \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Dự học trên lớp chưa đầy đủ: 40-$<$55(\%) & Có tham gia các hoạt động trên lớp, một số ít đóng góp liên quan đến bài học có hiệu quả \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Dự học trên lớp quá ít: $<$40(\%) & Không tham gia các hoạt động trên lớp, không có đóng góp tại lớp \\ \hline
+\end{longtable}}
+
+\needspace{14\baselineskip}
+\par\medskip
+\textbf{\textit{Rubric 2: Tham gia các buổi hướng dẫn đồ án của giảng viên}}\par\nobreak\smallskip
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{1.7cm}|P{2.3cm}|P{1.4cm}|P{2.1cm}|P{2.5cm}|P{2.5cm}|P{2.4cm}|}
+\hline
+\multirow{2}{1.7cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{6}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-7}
+ & \multicolumn{1}{M{2.3cm}|}{{\bfseries Tổ chức\newline nhóm\newline (20\%)}} & \multicolumn{1}{M{1.4cm}|}{{\bfseries Chuyên\newline cần\newline (10\%)}} & \multicolumn{1}{M{2.1cm}|}{{\bfseries Thảo\newline luận\newline (20\%)}} & \multicolumn{1}{M{2.5cm}|}{{\bfseries Nội dung\newline theo quy định\newline (20\%)}} & \multicolumn{1}{M{2.5cm}|}{{\bfseries Trình bày\newline thuyết minh\newline (15\%)}} & \multicolumn{1}{M{2.4cm}|}{{\bfseries Bản vẽ\newline kỹ thuật\newline (15\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{1.7cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{6}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-7}
+ & \multicolumn{1}{M{2.3cm}|}{{\bfseries Tổ chức\newline nhóm\newline (20\%)}} & \multicolumn{1}{M{1.4cm}|}{{\bfseries Chuyên\newline cần\newline (10\%)}} & \multicolumn{1}{M{2.1cm}|}{{\bfseries Thảo\newline luận\newline (20\%)}} & \multicolumn{1}{M{2.5cm}|}{{\bfseries Nội dung\newline theo quy định\newline (20\%)}} & \multicolumn{1}{M{2.5cm}|}{{\bfseries Trình bày\newline thuyết minh\newline (15\%)}} & \multicolumn{1}{M{2.4cm}|}{{\bfseries Bản vẽ\newline kỹ thuật\newline (15\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Nhiệm vụ của các thành viên trong nhóm rất rõ ràng, phù hợp với năng lực từng người; sự phối hợp làm việc của nhóm rất tốt & 90-100 (\%) & Tích cực tham gia thảo luận nhóm, đóng góp ý kiến rất hiệu quả cho hoạt động của nhóm & Đầy đủ 100\% nội dung tính toán theo quy định; trình tự tính toán hợp lý; kết quả tính toán đúng; sử dụng phần mềm tính toán hợp lý & Nội dung rất phù hợp; cấu trúc hợp lý; hình vẽ, bảng biểu, chú thích được trình bày khoa học; sử dụng phần mềm trong thuyết minh hiệu quả & Thể hiện đầy đủ, rất chi tiết và khoa học; sắp xếp, trình bày hợp lý, sáng tạo; có thể ứng dụng ngay vào công trình thực tế \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Nhiệm vụ của các thành viên trong nhóm rõ ràng, phù hợp với năng lực từng người; sự phối hợp làm việc của nhóm tốt & 75-$<$90 (\%) & Thường xuyên tham gia thảo luận nhóm, đóng góp ý kiến có hiệu quả cho hoạt của nhóm & Đầy đủ 100\% nội dung tính toán theo quy định; trình tự tính toán hợp lý; kết quả tính toán đúng; có sử dụng phần mềm tính toán nhưng chưa thật hợp lý & Nội dung phù hợp; cấu trúc thuyết minh rõ ràng; ghi chú, giải thích, hình vẽ, bảng biểu đầy đủ, ít sai sót & Thể hiện đầy đủ; kích thước rõ ràng; nội dung thể hiện đúng theo yêu cầu; sắp xếp, trình bày bản vẽ hợp lý; ghi chú rõ ràng, chi tiết \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Mỗi thành viên trong nhóm có nhiệm vụ riêng những chưa rõ ràng, chưa thật phù hợp với khả năng của mỗi người; sự phối hợp làm việc chưa thật sự tốt & 55-$<$75 (\%) & Có tham gia thảo luận nhóm; một số ý kiến đóng góp có hiệu quả cho hoạt động của nhóm & Nội dung tính toán đầy đủ theo tiến độ quy định; trình tự tính toán hợp lý; một số kết quả tính toán có sai sót, nhầm lẫn & Nội dung trình bày trong thuyết minh phù hợp; tuy nhiên còn một số lỗi chính tả, một số nhầm lẫn về kích thước, ghi chú, giải thích các thông số, bảng biểu & Thể hiện đầy đủ các hình ảnh theo yêu cầu song sắp xếp chưa phù hợp, còn một số lỗi nhỏ về trình bày; nội dung bản vẽ đúng yêu cầu, ghi chú đầy đủ \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Trách nhiệm và việc làm của mỗi thành viên trong nhóm không rõ ràng; không phù hợp với khả năng của mỗi người; chưa có sự phối hợp làm việc giữa các thành viên & 40-$<$55 (\%) & Hiếm khi tham gia thảo luận nhóm; ít có ý kiến đóng góp trong nhóm & Nội dung tính toán không đầy đủ ($<$50\%); kết quả tính toán có nhiều sai sót, nhầm lẫn; trình tự các bước tính toán không hợp lý & Trình bày thuyết minh lộn xộn, không đúng trình tự, hình vẽ, bảng biểu; ký hiệu được sử dụng trong thuyết minh không phù hợp & Thể hiện không đầy đủ, không rõ ràng, thiếu kích thước; cấu tạo chi tiết các bộ phận, nội dung trên hình vẽ đúng yêu cầu song có nhiều sai sót; ghi chú không phù hợp \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Nhóm bị phá vỡ; các thành viên không được phân công nhiệm vụ; không có liên kết, phối hợp nhóm & $<$40(\%) & Không tham gia và không thực hiện thảo luận nhóm & Không có nội dung tính toán & Không có thuyết minh hoặc thuyết minh sơ sài và quá nhiều sai sót & Không có bản vẽ hoặc bản vẽ quá sơ sài; hình ảnh theo yêu cầu nội dung không đúng \\ \hline
+\end{longtable}}
+
+\needspace{5\baselineskip}
+\needspace{16\baselineskip}
+\par\medskip
+\textbf{\textit{Rubric 3: Đánh giá bài tập}}\par\nobreak\smallskip
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.0cm}|P{3.2cm}|P{5.0cm}|P{5.0cm}|}
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{3.2cm}|}{{\bfseries Nộp bài tập\newline (20\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Trình bày bài tập\newline (20\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Nội dung bài tập\newline (60\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{3.2cm}|}{{\bfseries Nộp bài tập\newline (20\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Trình bày bài tập\newline (20\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Nội dung bài tập\newline (60\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Nộp bài đầy đủ (100\%); đúng thời gian quy định & Trình bày đẹp, đầy đủ, đúng quy cách, logic chặt chẽ; hình vẽ, bảng biểu sử dụng khoa học; ghi chú, giải thích cụ thể, hợp lý; có tài liệu tham khảo & Nội dung bài tập chính xác, đầy đủ, đúng theo yêu cầu; tính toán logic, chi tiết và rõ ràng, hoàn toàn hợp lý \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Nộp bài đầy đủ (100\%); hầu hết đúng thời gian quy định & Trình bày đẹp, đầy đủ, đúng quy cách; hình vẽ, bảng biểu sử dụng rõ ràng, phù hợp; ghi chú, giải thích đầy đủ & Nội dung bài tập đầy đủ, hợp lý, đúng theo yêu cầu; tính toán đúng, rõ ràng \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Nộp bài đầy đủ (100\%); một số nhất định chưa đúng thời gian quy định & Trình bày đúng quy cách; hình vẽ, bảng biểu sử dụng rõ ràng, phù hợp; còn một số lỗi nhỏ về trình bày (chính tả, ghi chú, kích cỡ) & Nội dung bài tập đầy đủ, đúng với yêu cầu nhiệm vụ, nhưng chưa thật hợp lý; còn một số sai sót trong tính toán \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Nộp bài tập khá đủ (70\%); nhiều bài tập chưa đúng thời gian quy định & Trình bày lộn xộn, không đúng quy cách; hình vẽ, bảng biểu sử dụng không phù hợp & Nội dung bài tập còn thiếu khá nhiều; một số không đúng theo yêu cầu và thiếu chính xác \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Không nộp bài tập & Không có bài tập & Không có bài tập \\ \hline
+\end{longtable}}
+
+\needspace{22\baselineskip}
+\par\smallskip\textbf{10.2.3. Đánh giá thuyết trình}\par\nobreak\smallskip
+
+\textbf{\textit{Rubric 4: Đánh giá thuyết trình}}\par\nobreak\smallskip
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.0cm}|P{4.0cm}|P{4.2cm}|P{5.0cm}|}
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{4.0cm}|}{{\bfseries Nội dung báo cáo\newline (50\%)}} & \multicolumn{1}{M{4.2cm}|}{{\bfseries Trình bày slide\newline (25\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Thuyết trình\newline (25\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{4.0cm}|}{{\bfseries Nội dung báo cáo\newline (50\%)}} & \multicolumn{1}{M{4.2cm}|}{{\bfseries Trình bày slide\newline (25\%)}} & \multicolumn{1}{M{5.0cm}|}{{\bfseries Thuyết trình\newline (25\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Hoàn toàn phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng, phong phú; có sử dụng video và giải thích cụ thể kiến thức trên video & Slide trình bày có bố cục 3 phần (giới thiệu, phần chính, kết luận) rõ ràng, hợp logic; thuật ngữ được sử dụng đơn giản, dễ hiểu; thể hiện được sự thuần thục trong trình bày và sử dụng ngôn ngữ & Phần trình bày rất súc tích, có bố cục rõ ràng; âm giọng rõ ràng, lưu loát, cuốn hút và tương tác tốt với người nghe; người nghe có thể hiểu và bắt kịp tất cả nội dung được trình bày; thời gian trình bày đúng quy định. Trả lời phản biện đúng nội dung. \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng, phong phú; có sử dụng video & Slide trình bày có bố cục 3 phần rõ ràng, hợp logic; thể hiện được sự thuần thục trong trình bày & Phần trình bày khá súc tích; sử dụng từ đơn giản, dễ hiểu; âm giọng rõ ràng, lưu loát; tương tác tốt với người nghe; người nghe có thể hiểu nội dung trình bày; thời gian trình bày đúng quy định. Trả lời phản biện đúng nội dung. \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Phù hợp với yêu cầu; sử dụng thuật ngữ đơn giản, dễ hiểu; hình ảnh minh họa đẹp, rõ ràng & Slide trình bày có bố cục 3 phần rõ ràng, hợp logic & Phần trình bày theo bố cục rõ ràng; âm giọng vừa phải, dễ nghe; đôi lúc tương tác và người nghe có thể hiểu nội dung trình bày; thời gian trình bày đúng quy định. Trả lời phản biện có ý đúng. \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Phù hợp cơ bản với yêu cầu; hình ảnh minh họa và giải thích chưa rõ ràng & Slide trình bày có số lượng thích hợp; sử dụng từ và hình ảnh tương đối rõ ràng & Phần trình bày đầy đủ; âm giọng thấp, một số từ không rõ; sử dụng từ còn phức tạp; chưa có tương tác; thời gian trình bày chưa đúng quy định. Trả lời phản biện chưa đúng nội dung. \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Không có nội dung hoặc nội dung không phù hợp với yêu cầu & Slide trình bày quá sơ sài, không đủ số lượng theo quy định & Phần trình bày không logic; sử dụng từ không đúng, âm giọng thấp, không rõ; người nghe không hiểu; vượt quá thời gian quy định. Trả lời phản biện chưa đúng nội dung. \\ \hline
+\end{longtable}}
+
+\textbf{10.2.4. Đánh giá kiểm tra viết:} thang điểm 10; theo đáp án đã được thiết kế.
+
+\textbf{10.2.5. Đánh giá kiểm tra trắc nghiệm:} thang điểm 10; theo đáp án đã được thiết kế.
+
+\needspace{22\baselineskip}
+\par\smallskip\textbf{10.2.6. Đánh giá bảo vệ và thi vấn đáp}\par\nobreak\smallskip
+
+\textbf{\textit{Rubric 5: Đánh giá bảo vệ và thi vấn đáp}}\par\nobreak\smallskip
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.4cm}|P{6.4cm}|P{6.8cm}|}
+\hline
+\multirow{2}{2.4cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{2}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-3}
+ & \multicolumn{1}{M{6.4cm}|}{{\bfseries Thái độ trả lời và bảo vệ\newline (20\%)}} & \multicolumn{1}{M{6.8cm}|}{{\bfseries Nội dung trả lời và bảo vệ\newline (80\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.4cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{2}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-3}
+ & \multicolumn{1}{M{6.4cm}|}{{\bfseries Thái độ trả lời và bảo vệ\newline (20\%)}} & \multicolumn{1}{M{6.8cm}|}{{\bfseries Nội dung trả lời và bảo vệ\newline (80\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Giao tiếp và trả lời rất tự tin; âm giọng rõ ràng, lưu loát, cuốn hút; tương tác tốt với người nghe & Đầy đủ, súc tích, rõ ràng và chính xác; liên quan trực tiếp đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích rất thuyết phục \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Giao tiếp và trả lời tự tin; âm giọng rõ ràng, lưu loát; tương tác khá tốt với người nghe & Đầy đủ, ngắn gọn, rõ ràng; liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích khá thuyết phục \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Giao tiếp và trả lời tương đối tự tin; âm giọng vừa phải, dễ nghe; có chủ động tương tác với người nghe & Khá đầy đủ, đúng trọng tâm nhưng có phần chưa ngắn gọn; liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích có phần không thuyết phục \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Giao tiếp và trả lời có phần thiếu tự tin; âm giọng thấp, hơi khó nghe; chưa chủ động tương tác với người nghe & Chưa đầy đủ, thiếu trọng tâm, dài dòng; ít liên quan đến câu hỏi hay yêu cầu bảo vệ; lập luận, phân tích không thuyết phục \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Giao tiếp và trả lời khá thô lỗ; thiếu hợp tác và không tôn trọng người nghe; âm giọng khó nghe và dùng nhiều từ không thích hợp & Hoàn toàn không liên quan đến câu hỏi và yêu cầu bảo vệ; lập luận, phân tích không hợp lý, phi logic \\ \hline
+\end{longtable}}
+
+\needspace{22\baselineskip}
+\par\smallskip\textbf{10.2.7. Đánh giá báo cáo}\par\nobreak\smallskip
+
+\textbf{\textit{Rubric 6: Đánh giá báo cáo}}\par\nobreak\smallskip
+{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.0cm}|P{4.4cm}|P{4.2cm}|P{4.6cm}|}
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{4.4cm}|}{{\bfseries Nội dung báo cáo\newline (60\%)}} & \multicolumn{1}{M{4.2cm}|}{{\bfseries Thuyết minh báo\newline cáo\newline (20\%)}} & \multicolumn{1}{M{4.6cm}|}{{\bfseries Bản vẽ và hình ảnh\newline (20\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{3}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-4}
+ & \multicolumn{1}{M{4.4cm}|}{{\bfseries Nội dung báo cáo\newline (60\%)}} & \multicolumn{1}{M{4.2cm}|}{{\bfseries Thuyết minh báo\newline cáo\newline (20\%)}} & \multicolumn{1}{M{4.6cm}|}{{\bfseries Bản vẽ và hình ảnh\newline (20\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Đầy đủ nội dung theo yêu cầu; tính toán chi tiết, rõ ràng, hợp lý, có logic chặt chẽ; kết quả tính toán chính xác, được phân tích, giải thích hoàn toàn thuyết phục & Có nội dung hoàn toàn phù hợp; cấu trúc logic chặt chẽ; hình ảnh, bảng biểu và các ghi chú hợp lý; sử dụng rất thành thạo máy tính khi trình bày thuyết minh & Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ và hình ảnh rất hợp lý; thể hiện việc sử dụng thành thạo công cụ vẽ trên máy tính; có thể ứng dụng vào công trình thực tế \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Đầy đủ nội dung theo yêu cầu; trình tự tính toán hợp lý; kết quả tính toán chính xác nhưng giải thích thiếu cụ thể, ít thuyết phục & Có nội dung khá phù hợp; cấu trúc logic khá chặt chẽ; hình ảnh, bảng biểu và các ghi chú hợp lý; sử dụng khá thành thạo máy tính khi trình bày thuyết minh & Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ và hình ảnh hợp lý; thể hiện việc sử dụng khá thành thạo công cụ vẽ trên máy tính; \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Đầy đủ nội dung theo yêu cầu, nhưng có phần chưa hợp lý; kết quả tính toán có chỗ chưa chính xác, giải thích không thuyết phục & Có nội dung và trình tự trình bày phù hợp; hình ảnh, bảng biểu và các ghi chú chưa đầy đủ; còn một số lỗi về trình bày và chính tả; sử dụng được máy tính khi trình bày & Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ rõ ràng; sử dụng được công cụ vẽ trên máy tính; có một số lỗi về chính tả, nét vẽ \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Đầy đủ nội dung theo yêu cầu, nhưng có phần không hợp lý; kết quả tính toán không cụ thể, nhiều chỗ sai, giải thích không thuyết phục & Có nội dung phù hợp nhưng trình tự trình bày không hợp lý; hình ảnh, bảng biểu còn nhiều mâu thuẫn với nội dung; nhiều hạn chế trong việc sử dụng được máy tính & Số lượng, nội dung bản vẽ, hình ảnh đáp ứng đủ yêu cầu theo quy định; kích thước, bố cục, ghi chú trên các bản vẽ không rõ ràng, có chỗ bị thiếu; sử dụng công cụ vẽ trên máy tính còn nhiều hạn chế \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Không có nội dung hoặc nội dung được trình bày trong báo cáo không đúng yêu cầu & Không có thuyết minh hoặc thuyết minh không đáp ứng yêu cầu hay không đúng với nội dung báo cáo & Không có bản vẽ, hình ảnh hoặc bản vẽ, hình ảnh không đáp ứng yêu cầu hay không đúng với nội dung báo cáo \\ \hline
+\end{longtable}}
+
+\needspace{22\baselineskip}
+\par\smallskip\textbf{10.2.8. Đánh giá làm việc nhóm}\par\nobreak\smallskip
+
+\textbf{\textit{Rubric 7: Đánh giá làm việc nhóm}}\par\nobreak\smallskip
+{\small\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{|M{2.0cm}|P{3.9cm}|P{1.9cm}|P{3.6cm}|P{3.8cm}|}
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{4}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-5}
+ & \multicolumn{1}{M{3.9cm}|}{{\bfseries Tô chức\newline nhóm\newline (30\%)}} & \multicolumn{1}{M{1.9cm}|}{{\bfseries Chuyên\newline cần\newline (20\%)}} & \multicolumn{1}{M{3.6cm}|}{{\bfseries Thảo luận\newline nhóm\newline (30\%)}} & \multicolumn{1}{M{3.8cm}|}{{\bfseries Phối hợp\newline nhóm\newline (20\%)}} \\ \hline
+\endfirsthead
+\hline
+\multirow{2}{2.0cm}{\centering{\bfseries Mức độ\newline đạt chuẩn\newline quy định}} & \multicolumn{4}{c|}{\textbf{Tiêu chí đánh giá (trọng số)}} \\ \cline{2-5}
+ & \multicolumn{1}{M{3.9cm}|}{{\bfseries Tô chức\newline nhóm\newline (30\%)}} & \multicolumn{1}{M{1.9cm}|}{{\bfseries Chuyên\newline cần\newline (20\%)}} & \multicolumn{1}{M{3.6cm}|}{{\bfseries Thảo luận\newline nhóm\newline (30\%)}} & \multicolumn{1}{M{3.8cm}|}{{\bfseries Phối hợp\newline nhóm\newline (20\%)}} \\ \hline
+\endhead
+{\bfseries Mức A\newline (8.5-10)} & Nhiệm vụ công việc rõ ràng, cụ thể, phù hợp với khả năng của từng thành viên; phát huy được thế mạnh của thành viên & Tham gia 90-100 (\%) & Luôn tham gia thảo luận nhóm; có đóng góp tích cực và hiệu quả cho các cuộc thảo luận nhóm & Tích cực hợp tác, phối hợp với các thành viên và với nhóm; luôn tôn trọng và chia sẻ kinh nghiệm với thành viên khác \\ \hline
+{\bfseries Mức B\newline (7.0-8.4)} & Nhiệm vụ công việc rõ ràng, phù hợp với khả năng của từng thành viên & Tham gia 75-$<$90 (\%) & Luôn tham gia và có đóng góp tích cực cho các cuộc thảo luận của nhóm & Luôn hợp tác, phối hợp với thành viên khác và với nhóm; luôn tôn trong và chia sẻ kinh nghiệm với thành viên khác \\ \hline
+{\bfseries Mức C\newline (5.5-6.9)} & Nhiệm vụ công việc rõ ràng, nhưng có phần chưa phù hợp với khả năng của từng thành viên & Tham gia 55-$<$75 (\%) & Có tham gia và có đóng góp cho các cuộc thảo luận của nhóm & Có hợp tác, phối hợp với thành viên khác và với nhóm; có chia sẻ kinh nghiệm với thành viên khác \\ \hline
+{\bfseries Mức D\newline (4.0-5.4)} & Nhiệm vụ công việc của mỗi thành viên không cụ thể & Tham gia 40-$<$55 (\%) & Thỉnh thoảng có tham gia và ít đóng góp cho thảo luận nhóm & Thỉnh thoảng có hợp tác, phối hợp nhóm; ít chia sẽ kinh nghiệm với thành viên khác \\ \hline
+{\bfseries Mức F\newline (0.0-3.9)} & Không có nhóm hoặc không làm việc nhóm & $<$40 (\%) & Không tham gia thảo luận nhóm & Không hợp tác và phối hợp nhóm \\ \hline
+\end{longtable}}
+\section{Hệ thống tính điểm của Trường Đại học Sài Gòn}
+
+Trường Đại học Sài Gòn sử dụng hệ thống tính điểm để đánh giá kết quả học học tập của người học như sau:
+
+Thang điểm 10 được dùng để đánh giá học phần bao gồm điểm bộ phận, điểm thi kết thúc học phần, điểm học phần (được làm tròn đến một chữ số thập phân); điểm học phần bằng tổng các điểm bộ phận nhân với trọng số tương ứng.
+
+Thang điểm chữ dùng để xếp loại kết quả học tập của người học đối với học phần.
+
+Thang điểm 4 được dùng để tính điểm trung bình chung học kỳ, điểm trung bình chung tích lũy nhằm đánh giá kết quả học tập và xếp loại học tập đối với người học sau mỗi học kỳ hoặc cả khóa học.
+
+Hệ thống tính điểm của Trường Đại học Sài Gòn được thể hiện ở Bảng 6.
+
+\par\needspace{5\baselineskip}
+\textit{Bảng 6. Hệ thống tính điểm của Trường Đại học Sài Gòn}\par\nopagebreak
+{\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{3.5cm}|M{3.5cm}|M{3.5cm}|M{4.3cm}|}
+\hline
+\multicolumn{3}{|c|}{\textbf{Thang điểm}} & \multirow{2}{*}{\textbf{Phân loại}} \\
+\cline{1-3}
+\textbf{Điểm 10} & \textbf{Điểm chữ} & \textbf{Điểm 4} & \\
+\hline
+\endfirsthead
+\hline
+\multicolumn{3}{|c|}{\textbf{Thang điểm}} & \multirow{2}{*}{\textbf{Phân loại}} \\
+\cline{1-3}
+\textbf{Điểm 10} & \textbf{Điểm chữ} & \textbf{Điểm 4} & \\
+\hline
+\endhead
+8.5 -- 10 & A & 4 & \multirow{4}{*}{Đạt} \\
+\cline{1-3}
+7.0 -- 8.4 & B & 3 & \\
+\cline{1-3}
+5.5 -- 6.9 & C & 2 & \\
+\cline{1-3}
+4.0 -- 5.4 & D & 1 & \\
+\hline
+$< 4.0$ & F & 0 & Không đạt \\
+\hline
+\end{longtable}}
+
+\section{Khối lượng học tập và Cấu trúc chương trình đào tạo}
+
+Chương trình dạy học (CTDH) của ngành Giáo dục Tiểu học được chia thành 3 khối kiến thức, trong đó các học phần bắt buộc và các học phần tự chọn ở mỗi khối được thiết kế như Bảng 7.
+
+\par\needspace{5\baselineskip}
+\textit{Bảng 7. Các khối kiến thức và số tín chỉ trong chương trình giảng dạy ngành GDTH}\par\nopagebreak
+{\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{0.9cm}|P{9.3cm}|M{2.3cm}|M{2.3cm}|}
+\hline
+\multicolumn{2}{|c|}{\multirow{2}{*}{\textbf{Các khối kiến thức}}} & \multicolumn{2}{c|}{\textbf{Số tín chỉ}} \\
+\cline{3-4}
+\multicolumn{2}{|c|}{} & \textbf{Bắt buộc} & \textbf{Tự chọn} \\
+\hline
+\endfirsthead
+\hline
+\multicolumn{2}{|c|}{\multirow{2}{*}{\textbf{Các khối kiến thức}}} & \multicolumn{2}{c|}{\textbf{Số tín chỉ}} \\
+\cline{3-4}
+\multicolumn{2}{|c|}{} & \textbf{Bắt buộc} & \textbf{Tự chọn} \\
+\hline
+\endhead
+\textbf{I} & \textbf{Khối kiến thức giáo dục đại cương} & \textbf{34} & \textbf{2} \\
+\hline
+ & \textit{Kiến thức Giáo dục thể chất, Giáo dục quốc phòng và an ninh} & 12 & 2 \\
+\hline
+ & \textit{Kiến thức Ngoại ngữ} & 9 & 0 \\
+\hline
+ & \textit{Kiến thức Lý luận chính trị} & 11 & 0 \\
+\hline
+ & \textit{Kiến thức giáo dục đại cương khác} & 2 & 0 \\
+\hline
+\textbf{II} & \textbf{Khối kiến thức giáo dục chuyên nghiệp} & \textbf{91} & \textbf{12} \\
+\hline
+ & \textit{Kiến thức cơ sở của ngành} & 18 & 8 \\
+\hline
+ & \textit{Kiến thức ngành} & 73 & 4 \\
+\hline
+\multicolumn{2}{|r|}{\textbf{Tổng}} & \textbf{113} & \textbf{14} \\
+\hline
+\multicolumn{2}{|M{10.48cm}|}{\textbf{Số tín chỉ tối thiểu phải tích lũy}\newline\textbf{(không kể số tín chỉ của khối kiến thức Giáo dục thể chất, Giáo dục quốc phòng và an ninh)}} & \multicolumn{2}{c|}{\textbf{125}} \\
+\hline
+\end{longtable}}
+
+Các khối kiến thức trên đây được thiết kế nhằm đáp ứng chuẩn đầu ra của CTĐT ngành GDTH thể hiện ở Bảng 8.
+
+\par\needspace{16\baselineskip}
+\textit{Bảng 8. Ma trận đáp ứng giữa các khối kiến thức và chuẩn đầu ra của CTĐT ngành GDTH}\par\nopagebreak
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.2}%
+\begin{longtable}{|M{0.55cm}|P{5.65cm}|M{1.15cm}|M{0.95cm}|*{11}{M{0.52cm}|}}
+\hline
+\multicolumn{2}{|M{\dimexpr0.55cm+5.65cm+2\tabcolsep+\arrayrulewidth\relax}|}{\multirow{2}{*}{\textbf{Các khối kiến thức}}} & \multirow{2}{1.15cm}{\centering\textbf{Số tín chỉ}} & \multirow{2}{0.95cm}{\centering\textbf{Tỉ lệ \%}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\
+\cline{5-15}
+\multicolumn{2}{|c|}{} & & & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 \\
+\hline
+\endfirsthead
+\hline
+\multicolumn{2}{|M{\dimexpr0.55cm+5.65cm+2\tabcolsep+\arrayrulewidth\relax}|}{\multirow{2}{*}{\textbf{Các khối kiến thức}}} & \multirow{2}{1.15cm}{\centering\textbf{Số tín chỉ}} & \multirow{2}{0.95cm}{\centering\textbf{Tỉ lệ \%}} & \multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\
+\cline{5-15}
+\multicolumn{2}{|c|}{} & & & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 \\
+\hline
+\endhead
+\textbf{I} & \textbf{Khối kiến thức giáo dục đại cương (không tính các học phần GDTC và GDQPAN)} & \textbf{22} & \textbf{17,6} & & & & & & & & & & & \\
+\hline
+ & \textit{Kiến thức Giáo dục thể chất và Giáo dục quốc phòng và an ninh} & 14 & & x & x & x & x & x & x & x & x & x & x & x \\
+\hline
+ & \textit{Kiến thức Ngoại ngữ} & 9 & 7,2 & x & x & x & x & x & x & x & x & x & x & x \\
+\hline
+ & \textit{Kiến thức Lý luận chính trị} & 11 & 8,8 & x & x & x & x & x & x & x & x & x & x & x \\
+\hline
+ & \textit{Kiến thức giáo dục đại cương khác} & 2 & 1,6 & x & x & x & x & x & x & x & x & x & x & x \\
+\hline
+\textbf{II} & \textbf{Khối kiến thức giáo dục chuyên nghiệp} & \textbf{103} & \textbf{82,4} & & & & & & & & & & & \\
+\hline
+ & \textit{Kiến thức cơ sở của ngành} & 26 & 20,8 & x & x & x & x & x & x & x & x & x & x & H \\
+\hline
+ & \textit{Kiến thức ngành} & 77 & 61.6 & x & x & H & H & H & H & H & H & H & H & H \\
+\hline
+\multicolumn{2}{|r|}{\textbf{Tổng}} & \textbf{125} & \textbf{100} & \multicolumn{11}{c|}{} \\
+\hline
+\end{longtable}}
+\noindent X (đáp ứng nói chung), H (đáp ứng cao), M (đáp ứng trung bình), L (đáp ứng thấp)\par
+\section{Nội dung chương trình dạy học}
+
+\needspace{5\baselineskip}
+\textit{Bảng 9. Danh sách học phần trong chương trình giảng dạy ngành GDTH}\par\smallskip
+
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|M{0.6cm}|M{1.5cm}|P{5.75cm}|M{1.2cm}|M{1.2cm}|M{1.0cm}|M{0.95cm}|M{0.95cm}|M{1.15cm}|}
+\hline
+\multirow{2}{*}{\textbf{TT}} &
+\multirow{2}{*}{\makecell{\textbf{Mã}\\\textbf{học phần}}} &
+\multirow{2}{*}{\textbf{Tên học phần}} &
+\multirow{2}{*}{\makecell{\textbf{Số tín}\\\textbf{chỉ}}} &
+\multicolumn{4}{c|}{\textbf{Số tiết dạy học}} &
+\multirow{2}{*}{\makecell{\textbf{Hệ số}\\\textbf{học}\\\textbf{phần}}} \\
+\cline{5-8}
+& & & & \makecell{\textbf{Lý}\\\textbf{thuyết}} & \makecell{\textbf{Thực}\\\textbf{hành}} & \makecell{\textbf{Thực}\\\textbf{tập}} & \textbf{Cộng} & \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{*}{\textbf{TT}} &
+\multirow{2}{*}{\makecell{\textbf{Mã}\\\textbf{học phần}}} &
+\multirow{2}{*}{\textbf{Tên học phần}} &
+\multirow{2}{*}{\makecell{\textbf{Số tín}\\\textbf{chỉ}}} &
+\multicolumn{4}{c|}{\textbf{Số tiết dạy học}} &
+\multirow{2}{*}{\makecell{\textbf{Hệ số}\\\textbf{học}\\\textbf{phần}}} \\
+\cline{5-8}
+& & & & \makecell{\textbf{Lý}\\\textbf{thuyết}} & \makecell{\textbf{Thực}\\\textbf{hành}} & \makecell{\textbf{Thực}\\\textbf{tập}} & \textbf{Cộng} & \\
+\hline
+\endhead
+\endfoot
+\endlastfoot
+\multicolumn{3}{|P{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{I. Khối kiến thức giáo dục đại cương}\newline\textbf{(không tính GDTC và GDQP-AN)}} & \textbf{22/22} & \multicolumn{5}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{34/34}} & \multicolumn{5}{c|}{} \\* \hline
+1 & 861301 & Triết học Mác -- Lênin & 3 & 45 & & & 45 & 1 \\ \hline
+2 & 861302 & Kinh tế chính trị Mác -- Lênin & 2 & 30 & & & 30 & 1 \\ \hline
+3 & 861303 & Chủ nghĩa xã hội khoa học & 2 & 30 & & & 30 & 1 \\ \hline
+4 & 861304 & Tư tưởng Hồ Chí Minh & 2 & 30 & & & 30 & 1 \\ \hline
+5 & 861305 & Lịch sử Đảng Cộng sản Việt Nam & 2 & 30 & & & 30 & 1 \\ \hline
+6 & 865006 & Pháp luật đại cương & 2 & 30 & & & 30 & 1 \\ \hline
+7 & 866401 & Tiếng Anh 1 & 3 & 45 & & & 45 & 1 \\ \hline
+8 & 866402 & Tiếng Anh 2 & 3 & 45 & & & 45 & 1 \\ \hline
+9 & 866403 & Tiếng Anh 3 & 3 & 45 & & & 45 & 1 \\ \hline
+10 & 862101 & Giáo dục thể chất 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+11 & 862406 & Giáo dục quốc phòng và an ninh I & 3 & 37 & 8 & & 45 & 1 \\ \hline
+12 & 862407 & Giáo dục quốc phòng và an ninh II & 2 & 22 & 8 & & 30 & 1 \\ \hline
+13 & 862408 & Giáo dục quốc phòng và an ninh III & 2 & 14 & 16 & & 30 & 1 \\ \hline
+14 & 862409 & Giáo dục quốc phòng và an ninh IV & 4 & 4 & 56 & & 60 & 1 \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{2/10}} & \multicolumn{5}{c|}{} \\* \hline
+15 & BOBA11 & Bóng bàn 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+16 & BODA11 & Bóng đá 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+17 & BOCH11 & Bóng chuyền 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+18 & BORO11 & Bóng rổ 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+19 & CALO11 & Cầu lông 1 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+20 & BOBA12 & Bóng bàn 2 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+21 & BODA12 & Bóng đá 2 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+22 & BOCH12 & Bóng chuyền 2 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+23 & BORO12 & Bóng rổ 2 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+24 & CALO12 & Cầu lông 2 & 1 & 2 & 28 & & 30 & 1 \\ \hline
+\multicolumn{3}{|P{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{II. Khối kiến thức giáo dục chuyên nghiệp}} & \textbf{105/175} & \multicolumn{5}{c|}{} \\* \hline
+\multicolumn{3}{|P{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{Kiến thức cơ sở của ngành}} & \textbf{26/32} & \multicolumn{5}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{18/18}} & \multicolumn{5}{c|}{} \\* \hline
+25 & 815412 & Phương pháp nghiên cứu khoa học ngành Giáo dục Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+26 & 863005 & Giáo dục học đại cương & 2 & 30 & & & 30 & 1 \\ \hline
+27 & 815502 & Giáo dục văn hóa trong dạy học Tiếng Việt ở trường Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+28 & 815501 & Tâm lí học Tiểu học & 3 & 45 & & & 45 & 1 \\ \hline
+29 & 863013 & Công tác đội TNTP HCM & 1 & 10 & 10 & & 20 & 0.75 \\ \hline
+30 & 815022 & Sinh lí trẻ em lứa tuổi Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+31 & 815512 & Quản lí hành chính nhà nước và quản lý ngành GD -- ĐT(TH) & 2 & 30 & & & 30 & 1 \\ \hline
+32 & 815059 & Đại cương văn học Việt Nam & 2 & 30 & & & 30 & 1 \\ \hline
+33 & 815103 & Ứng dụng xác suất thống kê ở trường Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{8/14}} & \multicolumn{5}{c|}{} \\* \hline
+34 & 815021 & Giáo dục môi trường & 2 & 30 & & & 30 & 1 \\ \hline
+35 & 815302 & Giáo dục kĩ năng sống cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+36 & 815086 & Giáo dục hòa nhập cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+37 & 815322 & Ứng dụng CNTT trong dạy học ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+38 & 815058 & Lí luận văn học & 2 & 30 & & & 30 & 1 \\ \hline
+39 & 815107 & Phát triển ngôn ngữ cho học sinh Tiểu học trên bình diện trường từ vựng ngữ nghĩa & 2 & 30 & & & 30 & 1 \\ \hline
+40 & 815305 & Phát triển năng lực viết câu cho học sinh Tiểu học bằng phép cải biến & 2 & 30 & & & 30 & 1 \\ \hline
+\multicolumn{3}{|P{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{Kiến thức ngành}} & \textbf{77/145} & \multicolumn{5}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{73/77}} & \multicolumn{5}{c|}{} \\* \hline
+41 & 815020 & Cơ sở Toán Tiểu học 1 & 2 & 30 & & & 30 & 1 \\ \hline
+42 & 815053 & Cơ sở Toán Tiểu học 2 & 2 & 30 & & & 30 & 1 \\ \hline
+43 & 815054 & Cơ sở Toán Tiểu học 3 & 3 & 45 & & & 45 & 1 \\ \hline
+44 & 815050 & Tiếng Việt 1 & 3 & 45 & & & 45 & 1 \\ \hline
+45 & 815506 & Tiếng Việt 2 & 3 & 45 & & & 45 & 1 \\ \hline
+46 & 815119 & Văn học thiếu nhi & 3 & 45 & & & 45 & 1 \\ \hline
+47 & 815023 & Kiểm tra đánh giá kết quả giáo dục ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+48 & 815065 & Cơ sở Khoa học Xã hội & 2 & 30 & & & 30 & 1 \\ \hline
+49 & 815066 & Cơ sở Khoa học Tự nhiên & 2 & 30 & & & 30 & 1 \\ \hline
+50 & 815410 & Hoạt động Trải nghiệm & 2 & 30 & & & 30 & 1 \\ \hline
+51 & 815405 & Tổ chức hoạt động dạy học và giáo dục ở trường Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+52 & 815108 & Thực tế bộ môn & 1 & 15 & & & 15 & 0.5 \\ \hline
+53 & 815055 & Phương pháp dạy học Toán 1 & 2 & 30 & & & 30 & 1 \\ \hline
+54 & 815315 & Phương pháp dạy học Toán 2 & 3 & 45 & & & 45 & 1 \\ \hline
+55 & 815402 & Phương pháp dạy học Toán 3 & 3 & 45 & & & 45 & 1 \\ \hline
+56 & 815095 & Rèn kĩ năng sử dụng Tiếng Việt & 2 & 30 & & & 30 & 1 \\ \hline
+57 & 815403 & Phương pháp dạy học Tiếng Việt 1 & 3 & 45 & & & 45 & 1 \\ \hline
+58 & 815404 & Phương pháp dạy học Tiếng Việt 2 & 4 & 60 & & & 60 & 1 \\ \hline
+59 & 815411 & Phương pháp dạy học Tự nhiên-Xã hội & 3 & 45 & & & 45 & 1 \\ \hline
+60 & 815507 & Công nghệ và Phương pháp dạy học Công nghệ & 2 & 30 & & & 30 & 1 \\ \hline
+61 & 815104 & Đạo đức và Phương pháp giáo dục Đạo đức & 3 & 45 & & & 45 & 1 \\ \hline
+62 & 815504 & Rèn luyện nghiệp vụ sư phạm & 3 & 0 & 90 & & 45 & 1 \\ \hline
+63 & 863115 & Thực tập sư phạm 1 & 3 & & & 90 & 90 & 0.5 \\ \hline
+64 & 863598 & Thực tập sư phạm 2 & 5 & & & 150 & 150 & 0.5 \\ \hline
+65 & 815599 & Khóa luận tốt nghiệp/Các học phần thay thế Khóa luận tốt nghiệp & 10 & 150 & & & 150 & 1 \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần thay thế KLTN}}} & \textbf{\textit{10/31}} & \multicolumn{5}{c|}{} \\* \hline
+66 & 815115 & Phát triển khả năng tư duy toán học cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+67 & 815503 & Cơ sở Đại số - Hình học ở Tiểu học & 3 & 45 & & & 45 & 1 \\ \hline
+68 & 815406 & Phát triển năng lực toán học cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+69 & 815111 & Phương pháp bồi dưỡng học sinh có năng khiếu Toán & 2 & 30 & & & 30 & 1 \\ \hline
+70 & 815109 & Thi pháp trong văn học thiếu nhi & 2 & 30 & & & 30 & 1 \\ \hline
+71 & 815110 & Phương pháp bồi dưỡng học sinh có năng khiếu Tiếng Việt & 2 & 30 & & & 30 & 1 \\ \hline
+72 & 815114 & Vận dụng ngữ pháp văn bản vào dạy học Tập làm văn cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+73 & 815087 & Bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+74 & 815510 & Phát triển năng lực dạy học môn Tiếng Việt ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+75 & 815079 & Từ Hán Việt & 2 & 30 & & & 30 & 1 \\ \hline
+76 & 815314 & Dạy từ Hán Việt cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+77 & 815409 & Dạy thành ngữ, tục ngữ cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+78 & 815408 & Giáo dục giới tính cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+79 & 815326 & Dạy học tích hợp trong các môn Tự nhiên Xã hội & 2 & 30 & & & 30 & 1 \\ \hline
+80 & 815112 & Cơ sở Đại số ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{4/14}} & \multicolumn{5}{c|}{} \\* \hline
+81 & 815505 & Giáo dục STEM ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+82 & 815511 & Phát triển năng lực dạy học môn Toán ở Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+83 & 815116 & Ngôn ngữ của giáo viên trong tình huống giao tiếp ở trường Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+84 & 815311 & Dạy truyện dân gian cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+85 & 815312 & Ứng dụng sơ đồ tư duy vào dạy học Tập đọc cho học sinh Tiểu học & 2 & 30 & & & 30 & 1 \\ \hline
+86 & 815508 & Giáo dục nghệ thuật 1 (Âm nhạc) & 2 & 30 & & & 30 & 1 \\ \hline
+87 & 815509 & Giáo dục nghệ thuật 2 (Mỹ thuật) & 2 & 30 & & & 30 & 1 \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.85cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{Tổng cộng}\newline\textbf{(không tính môn học Giáo dục thể chất và môn học Giáo dục quốc phòng và an ninh)}} & \textbf{125/197} & \multicolumn{5}{c|}{} \\ \hline
+\end{longtable}}
+
+\section{Ma trận đáp ứng giữa các học phần và chuẩn đầu ra}
+
+\needspace{5\baselineskip}
+\textit{Bảng 10. Ma trận đáp ứng giữa các học phần và chuẩn đầu ra của CTĐT ngành GDTH}\par\smallskip
+
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|M{0.55cm}|M{1.35cm}|P{6.0cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|M{0.52cm}|}
+\hline
+\multirow{2}{*}{\textbf{TT}} &
+\multirow{2}{*}{\makecell{\textbf{Mã}\\\textbf{học phần}}} &
+\multirow{2}{*}{\textbf{Tên học phần}} &
+\multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\
+\cline{4-14}
+& & & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{*}{\textbf{TT}} &
+\multirow{2}{*}{\makecell{\textbf{Mã}\\\textbf{học phần}}} &
+\multirow{2}{*}{\textbf{Tên học phần}} &
+\multicolumn{11}{c|}{\textbf{Chuẩn đầu ra của CTĐT (PLOs)}} \\
+\cline{4-14}
+& & & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} \\
+\hline
+\endhead
+\endfoot
+\endlastfoot
+\multicolumn{3}{|P{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{I. Khối kiến thức giáo dục đại cương}} & \multicolumn{11}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \multicolumn{11}{c|}{} \\* \hline
+1 & 861301 & Triết học Mác -- Lênin & M & & & & L & & & & & & L \\ \hline
+2 & 861302 & Kinh tế chính trị Mác -- Lênin & M & & & & L & M & & & & L & M \\ \hline
+3 & 861303 & Chủ nghĩa xã hội khoa học & M & & & & L & M & & & & & \\ \hline
+4 & 861304 & Tư tưởng Hồ Chí Minh & M & & & & L & & L & & & M & M \\ \hline
+5 & 861305 & Lịch sử Đảng Cộng sản Việt Nam & M & & & & L & & & & & L & M \\ \hline
+6 & 865006 & Pháp luật đại cương & M & & & & M & M & M & M & M & M & M \\ \hline
+7 & 866401 & Tiếng Anh 1 & M & & & & L & & L & L & & M & \\ \hline
+8 & 866402 & Tiếng Anh 2 & M & & & & L & & L & L & & M & \\ \hline
+9 & 866403 & Tiếng Anh 3 & M & & & & L & & L & L & & M & \\ \hline
+10 & 862101 & Giáo dục thể chất 1 & M & & & & M & & & & & M & M \\ \hline
+11 & 862406 & Giáo dục quốc phòng và an ninh I & M & & & & M & & & & & & M \\ \hline
+12 & 862407 & Giáo dục quốc phòng và an ninh II & M & & & & M & & & & & & M \\ \hline
+13 & 862408 & Giáo dục quốc phòng và an ninh III & M & & & & M & & & & & & M \\ \hline
+14 & 862409 & Giáo dục quốc phòng và an ninh IV & M & & & & M & & & & & & M \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \multicolumn{11}{c|}{} \\* \hline
+15 & BOBA11 & Bóng bàn 1 & M & & & & M & & & & & M & \\ \hline
+16 & BODA11 & Bóng đá 1 & M & & & & M & & & & & M & \\ \hline
+17 & BOCH11 & Bóng chuyền 1 & M & & & & M & & & & & M & \\ \hline
+18 & BORO11 & Bóng rổ 1 & M & & & & M & & & & & M & \\ \hline
+19 & CALO11 & Cầu lông 1 & M & & & & M & & & & & M & \\ \hline
+20 & BOBA12 & Bóng bàn 2 & M & & & & M & & & & & M & \\ \hline
+21 & BODA12 & Bóng đá 2 & M & & & & M & & & & M & M & \\ \hline
+22 & BOCH12 & Bóng chuyền 2 & M & & & & M & & & & & M & \\ \hline
+23 & BORO12 & Bóng rổ 2 & M & & & & M & & & & & M & \\ \hline
+24 & CALO12 & Cầu lông 2 & M & & & & M & & & & & M & \\ \hline
+\multicolumn{3}{|P{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{II. Khối kiến thức giáo dục chuyên nghiệp}} & \multicolumn{11}{c|}{} \\* \hline
+\multicolumn{3}{|P{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{Kiến thức cơ sở của ngành}} & \multicolumn{11}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \multicolumn{11}{c|}{} \\* \hline
+25 & 815412 & Phương pháp nghiên cứu khoa học ngành Giáo dục Tiểu học & M & H & H & M & M & M & H & M & L & M & M \\ \hline
+26 & 863005 & Giáo dục học đại cương & M & M & M & M & M & M & M & M & M & M & M \\ \hline
+27 & 815502 & Giáo dục văn hóa trong dạy học Tiếng Việt ở trường Tiểu học & M & H & H & M & M & M & H & M & L & M & M \\ \hline
+28 & 815501 & Tâm lí học Tiểu học & M & & & & M & & L & & & L & \\ \hline
+29 & 863013 & Công tác đội TNTP HCM & M & M & M & & M & & & & M & M & M \\ \hline
+30 & 815022 & Sinh lí trẻ em lứa tuổi Tiểu học & M & M & M & M & M & M & M & & M & M & \\ \hline
+31 & 815512 & Quản lí hành chính nhà nước và quản lý ngành GD -- ĐT(TH) & M & M & & M & & M & & M & & & \\ \hline
+32 & 815059 & Đại cương văn học Việt Nam & M & M & M & & L & M & M & & & M & M \\ \hline
+33 & 815103 & Ứng dụng xác suất thống kê ở trường Tiểu học & M & H & & M & M & M & & M & M & M & M \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \multicolumn{11}{c|}{} \\* \hline
+34 & 815021 & Giáo dục môi trường & L & M & M & & L & M & M & & & M & M \\ \hline
+35 & 815302 & Giáo dục kĩ năng sống cho học sinh Tiểu học & M & M & M & M & M & M & M & M & M & H & H \\ \hline
+36 & 815086 & Giáo dục hòa nhập cho học sinh Tiểu học & M & M & M & M & M & M & M & M & M & M & H \\ \hline
+37 & 815322 & Ứng dụng CNTT trong dạy học ở Tiểu học & M & H & & M & M & M & & M & M & M & H \\ \hline
+38 & 815058 & Lí luận văn học & M & M & M & M & L & M & M & M & & M & M \\ \hline
+39 & 815107 & Phát triển ngôn ngữ cho học sinh Tiểu học trên bình diện trường từ vựng ngữ nghĩa & M & M & M & M & M & M & M & M & L & M & M \\ \hline
+40 & 815305 & Phát triển năng lực viết câu cho học sinh Tiểu học bằng phép cải biến & M & M & M & M & M & M & M & M & L & M & M \\ \hline
+\multicolumn{3}{|P{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{Kiến thức ngành}} & \multicolumn{11}{c|}{} \\* \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần bắt buộc}}} & \multicolumn{11}{c|}{} \\* \hline
+41 & 815020 & Cơ sở Toán Tiểu học 1 & M & H & & M & M & M & & M & M & M & M \\ \hline
+42 & 815053 & Cơ sở Toán Tiểu học 2 & M & H & & M & M & M & & M & M & M & M \\ \hline
+43 & 815054 & Cơ sở Toán Tiểu học 3 & M & H & & M & M & M & & M & M & M & M \\ \hline
+44 & 815050 & Tiếng Việt 1 & M & H & M & M & M & M & M & M & L & M & M \\ \hline
+45 & 815506 & Tiếng Việt 2 & M & M & M & M & M & M & M & M & L & M & M \\ \hline
+46 & 815119 & Văn học thiếu nhi & M & H & M & M & M & M & M & M & & M & M \\ \hline
+47 & 815023 & Kiểm tra đánh giá kết quả giáo dục ở Tiểu học & H & H & M & H & & M & H & M & H & M & M \\ \hline
+48 & 815065 & Cơ sở Khoa học Xã hội & M & M & & & L & M & & & & M & M \\ \hline
+49 & 815066 & Cơ sở Khoa học Tự nhiên & H & H & & H & M & M & M & M & & M & M \\ \hline
+50 & 815410 & Hoạt động Trải nghiệm & L & M & M & & & M & L & & & M & M \\ \hline
+51 & 815405 & Tổ chức hoạt động dạy học và giáo dục ở trường Tiểu học & L & M & M & & L & M & M & & M & M & M \\ \hline
+52 & 815108 & Thực tế bộ môn & M & & & & M & & & L & & M & M \\ \hline
+53 & 815055 & Phương pháp dạy học Toán 1 & L & H & H & M & & H & H & M & L & H & H \\ \hline
+54 & 815315 & Phương pháp dạy học Toán 2 & L & H & H & M & M & H & H & M & L & H & H \\ \hline
+55 & 815402 & Phương pháp dạy học Toán 3 & M & H & & M & M & M & & M & M & H & M \\ \hline
+56 & 815095 & Rèn kĩ năng sử dụng Tiếng Việt & & M & M & & L & L & M & & & M & L \\ \hline
+57 & 815403 & Phương pháp dạy học Tiếng Việt 1 & L & M & H & L & M & L & H & L & & M & L \\ \hline
+58 & 815404 & Phương pháp dạy học Tiếng Việt 2 & M & M & H & M & M & H & H & M & L & H & H \\ \hline
+59 & 815411 & Phương pháp dạy học Tự nhiên-Xã hội & M & M & M & M & M & M & L & M & L & H & M \\ \hline
+60 & 815507 & Công nghệ và Phương pháp dạy học Công nghệ & L & M & M & & L & M & M & & & M & M \\ \hline
+61 & 815104 & Đạo đức và Phương pháp giáo dục Đạo đức & M & M & M & M & M & M & M & M & M & H & H \\ \hline
+62 & 815504 & Rèn luyện nghiệp vụ sư phạm & L & M & M & & L & M & H & L & & M & M \\ \hline
+63 & 863115 & Thực tập sư phạm 1 & M & M & M & M & M & M & M & M & M & M & M \\ \hline
+64 & 863598 & Thực tập sư phạm 2 & M & M & M & M & M & M & M & M & M & M & M \\ \hline
+65 & 815599 & Khóa luận tốt nghiệp/Các học phần thay thế Khóa luận tốt nghiệp & M & M & M & M & M & M & M & M & M & M & M \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần thay thế KLTN}}} & \multicolumn{11}{c|}{} \\* \hline
+66 & 815115 & Phát triển khả năng tư duy toán học cho học sinh Tiểu học & M & M & & H & M & H & & M & H & M & M \\ \hline
+67 & 815503 & Cơ sở Đại số - Hình học ở Tiểu học & M & H & & M & M & M & & M & & H & M \\ \hline
+68 & 815406 & Phát triển năng lực toán học cho học sinh Tiểu học & H & M & & M & M & M & & M & M & M & M \\ \hline
+69 & 815111 & Phương pháp bồi dưỡng học sinh có năng khiếu Toán & H & H & & M & M & H & & H & M & M & M \\ \hline
+70 & 815109 & Thi pháp trong văn học thiếu nhi & M & H & H & M & M & M & H & M & & M & M \\ \hline
+71 & 815110 & Phương pháp bồi dưỡng học sinh có năng khiếu Tiếng Việt & M & M & H & M & M & H & H & H & L & H & H \\ \hline
+72 & 815114 & Vận dụng ngữ pháp văn bản vào dạy học Tập làm văn cho học sinh Tiểu học & M & H & M & M & M & M & H & M & L & M & M \\ \hline
+73 & 815087 & Bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học & M & H & H & M & M & M & H & M & L & M & M \\ \hline
+74 & 815510 & Phát triển năng lực dạy học môn Tiếng Việt ở Tiểu học & M & M & H & M & M & H & H & M & L & H & H \\ \hline
+75 & 815079 & Từ Hán Việt & M & M & M & M & L & M & M & M & & M & M \\ \hline
+76 & 815314 & Dạy từ Hán Việt cho học sinh Tiểu học & M & M & M & M & L & M & M & M & & M & M \\ \hline
+77 & 815409 & Dạy thành ngữ, tục ngữ cho học sinh Tiểu học & M & H & M & M & M & M & H & M & L & M & M \\ \hline
+78 & 815408 & Giáo dục giới tính cho học sinh Tiểu học & L & M & M & & L & M & M & & & M & M \\ \hline
+79 & 815326 & Dạy học tích hợp trong các môn Tự nhiên Xã hội & M & L & L & M & M & M & M & M & M & M & H \\ \hline
+80 & 815112 & Cơ sở Đại số ở Tiểu học & M & H & & M & M & M & & M & & H & M \\ \hline
+\multicolumn{3}{|M{\dimexpr 7.90cm + 4\tabcolsep + 0.8pt\relax}|}{\textbf{\textit{Các học phần tự chọn}}} & \multicolumn{11}{c|}{} \\* \hline
+81 & 815505 & Giáo dục STEM ở Tiểu học & M & H & & M & M & M & & M & M & H & M \\ \hline
+82 & 815511 & Phát triển năng lực dạy học môn Toán ở Tiểu học & H & H & & M & M & M & & M & M & M & H \\ \hline
+83 & 815116 & Ngôn ngữ của giáo viên trong tình huống giao tiếp ở trường Tiểu học & & M & M & & M & L & M & & L & M & L \\ \hline
+84 & 815311 & Dạy truyện dân gian cho học sinh Tiểu học & M & H & H & M & M & M & H & M & L & M & M \\ \hline
+85 & 815312 & Ứng dụng sơ đồ tư duy vào dạy học Tập đọc cho học sinh Tiểu học & M & H & M & M & M & M & H & M & L & L & M \\ \hline
+86 & 815508 & Giáo dục nghệ thuật 1 (Âm nhạc) & & M & & & M & & & & & & \\ \hline
+87 & 815509 & Giáo dục nghệ thuật 2 (Mỹ thuật) & & M & & & M & M & & & & M & \\ \hline
+\end{longtable}}
+
+H (đáp ứng cao), M (đáp ứng trung bình), L (đáp ứng thấp)\par
+\section{Kế hoạch dạy học}
+
+\needspace{5\baselineskip}
+\par\smallskip
+\textit{Bảng 11. Kế hoạch giảng dạy ngành GDTH}
+\par\smallskip\nopagebreak
+
+{\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.18}%
+\begin{longtable}{|M{0.55cm}|M{1.45cm}|M{5.65cm}|M{1.05cm}|*{11}{M{0.40cm}|}M{1.50cm}|}
+\hline
+\multirow{2}{0.55cm}{\centering\textbf{TT}} &
+\multirow{2}{1.45cm}{\centering\textbf{Mã học phần}} &
+\multirow{2}{5.65cm}{\centering\textbf{Tên học phần}} &
+\multirow{2}{1.05cm}{\centering\textbf{Số tín chỉ}} &
+\multicolumn{11}{c|}{\textbf{Học kỳ thực hiện}} &
+\multirow{2}{1.50cm}{\centering\textbf{Mã HP học trước}} \\
+\cline{5-15}
+& & & & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{0.55cm}{\centering\textbf{TT}} &
+\multirow{2}{1.45cm}{\centering\textbf{Mã học phần}} &
+\multirow{2}{5.65cm}{\centering\textbf{Tên học phần}} &
+\multirow{2}{1.05cm}{\centering\textbf{Số tín chỉ}} &
+\multicolumn{11}{c|}{\textbf{Học kỳ thực hiện}} &
+\multirow{2}{1.50cm}{\centering\textbf{Mã HP học trước}} \\
+\cline{5-15}
+& & & & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+\multicolumn{3}{|c|}{\textbf{I. Khối kiến thức giáo dục đại cương}} & \textbf{22/22} & \multicolumn{12}{c|}{} \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{34/34}} & \multicolumn{12}{c|}{} \\
+\hline
+1 & 861301 & Triết học Mác -- Lênin & 3 & \textbf{X} & & & & & & & & & & & \\
+\hline
+2 & 861302 & Kinh tế chính trị Mác -- Lênin & 2 & & \textbf{X} & & & & & & & & & & 861301 \\
+\hline
+3 & 861303 & Chủ nghĩa xã hội khoa học & 2 & & & \textbf{X} & & & & & & & & & 861302 \\
+\hline
+4 & 861304 & Tư tưởng Hồ Chí Minh & 2 & & & & \textbf{X} & & & & & & & & 861303 \\
+\hline
+5 & 861305 & Lịch sử Đảng Cộng sản Việt Nam & 2 & & & & & \textbf{X} & & & & & & & 861303 \\
+\hline
+6 & 865006 & Pháp luật đại cương & 2 & & & & & & & \textbf{X} & & & & & \\
+\hline
+7 & 866401 & Tiếng Anh 1 & 3 & & & & & \textbf{X} & & & & & & & \\
+\hline
+8 & 866402 & Tiếng Anh 2 & 3 & & & & & & \textbf{X} & & & & & & 866401 \\
+\hline
+9 & 866403 & Tiếng Anh 3 & 3 & & & & & & & \textbf{X} & & & & & 866402 \\
+\hline
+10 & 862101 & Giáo dục thể chất 1 & 1 & \textbf{X} & & & & & & & & & & & \\
+\hline
+11 & 862406 & Giáo dục quốc phòng và an ninh I & 3 & & \textbf{X} & & & & & & & & & & \\
+\hline
+12 & 862407 & Giáo dục quốc phòng và an ninh II & 2 & & & \textbf{X} & & & & & & & & & 862406 \\
+\hline
+13 & 862408 & Giáo dục quốc phòng và an ninh III & 2 & & & & \textbf{X} & & & & & & & & 862407 \\
+\hline
+14 & 862409 & Giáo dục quốc phòng và an ninh IV & 4 & & & & & \textbf{X} & & & & & & & 862408 \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{2/10}} & \multicolumn{12}{c|}{} \\
+\hline
+15 & BOBA11 & Bóng bàn 1 & 1 & & \textbf{X} & & & & & & & & & & 862101 \\
+\hline
+16 & BODA11 & Bóng đá 1 & 1 & & \textbf{X} & & & & & & & & & & 862101 \\
+\hline
+17 & BOCH11 & Bóng chuyền 1 & 1 & & \textbf{X} & & & & & & & & & & 862101 \\
+\hline
+18 & BORO11 & Bóng rổ 1 & 1 & & \textbf{X} & & & & & & & & & & 862101 \\
+\hline
+19 & CALO11 & Cầu lông 1 & 1 & & \textbf{X} & & & & & & & & & & 862101 \\
+\hline
+20 & BOBA12 & Bóng bàn 2 & 1 & & & \textbf{X} & & & & & & & & & 862101 \\
+\hline
+21 & BODA12 & Bóng đá 2 & 1 & & & \textbf{X} & & & & & & & & & 862101 \\
+\hline
+22 & BOCH12 & Bóng chuyền 2 & 1 & & & \textbf{X} & & & & & & & & & 862101 \\
+\hline
+23 & BORO12 & Bóng rổ 2 & 1 & & & \textbf{X} & & & & & & & & & 862101 \\
+\hline
+24 & CALO12 & Cầu lông 2 & 1 & & & \textbf{X} & & & & & & & & & 862101 \\
+\hline
+\multicolumn{3}{|c|}{\textbf{II. Khối kiến thức giáo dục chuyên nghiệp}} & \makecell{\textbf{105/}\\\textbf{175}} & \multicolumn{12}{c|}{} \\
+\hline
+\multicolumn{3}{|c|}{\textbf{Kiến thức cơ sở của ngành}} & \textbf{26/32} & \multicolumn{12}{c|}{} \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{18/18}} & \multicolumn{12}{c|}{} \\
+\hline
+25 & 815412 & Phương pháp nghiên cứu khoa học ngành Giáo dục Tiểu học & 2 & & & & \textbf{X} & & & & & & & & \\
+\hline
+26 & 863005 & Giáo dục học đại cương & 2 & \textbf{X} & & & & & & & & & & & \\
+\hline
+27 & 815502 & Giáo dục văn hóa trong dạy học Tiếng Việt ở trường Tiểu học & 2 & & & & \textbf{X} & & & & & & & & \\
+\hline
+28 & 815501 & Tâm lí học Tiểu học & 3 & & & \textbf{X} & & & & & & & & & \\
+\hline
+29 & 863013 & Công tác đội TNTP HCM & 1 & & & & & & & & \textbf{X} & & & & \\
+\hline
+30 & 815022 & Sinh lí trẻ em lứa tuổi Tiểu học & 2 & \textbf{X} & & & & & & & & & & & \\
+\hline
+31 & 815512 & Quản lí hành chính nhà nước và quản lý ngành GD-ĐT (Tiểu học) & 2 & & & & & & & & \textbf{X} & & & & \\
+\hline
+32 & 815059 & Đại cương văn học Việt Nam & 2 & & \textbf{X} & & & & & & & & & & \\
+\hline
+33 & 815103 & Ứng dụng xác suất thống kê ở trường Tiểu học & 2 & & \textbf{X} & & & & & & & & & & \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{8/16}} & \multicolumn{12}{c|}{} \\
+\hline
+34 & 815021 & Giáo dục môi trường & 2 & & & & & & & & \textbf{X} & & & & 815411 \\
+\hline
+35 & 815302 & Giáo dục kĩ năng sống cho học sinh Tiểu học & 2 & & & & \textbf{X} & & & & & & & & \\
+\hline
+36 & 815086 & Giáo dục hòa nhập cho học sinh Tiểu học & 2 & & & & & & \textbf{X} & & & & & & \\
+\hline
+37 & 815322 & Ứng dụng CNTT trong dạy học ở Tiểu học & 2 & & & & & & \textbf{X} & & & & & & \\
+\hline
+38 & 815058 & Lí luận văn học & 2 & & & & \textbf{X} & & & & & & & & \\
+\hline
+39 & 815107 & Phát triển ngôn ngữ cho học sinh Tiểu học trên bình diện trường từ vựng ngữ nghĩa & 2 & & & & & & & & \textbf{X} & & & & \\
+\hline
+40 & 815305 & Phát triển năng lực viết câu cho học sinh Tiểu học bằng phép cải biến & 2 & & & & & & & \textbf{X} & & & & & \\
+\hline
+\multicolumn{3}{|c|}{\textbf{Kiến thức ngành}} & \textbf{\textit{77/145}} & & & & & & & & & & & & \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần bắt buộc}}} & \textbf{\textit{73/77}} & \multicolumn{12}{c|}{} \\
+\hline
+41 & 815020 & Cơ sở Toán Tiểu học 1 & 2 & \textbf{X} & & & & & & & & & & & \\
+\hline
+42 & 815053 & Cơ sở Toán Tiểu học 2 & 2 & & \textbf{X} & & & & & & & & & & \\
+\hline
+43 & 815054 & Cơ sở Toán Tiểu học 3 & 3 & & & & \textbf{X} & & & & & & & & \\
+\hline
+44 & 815050 & Tiếng Việt 1 & 3 & \textbf{X} & & & & & & & & & & & \\
+\hline
+45 & 815506 & Tiếng Việt 2 & 3 & & \textbf{X} & & & & & & & & & & 815050 \\
+\hline
+46 & 815119 & Văn học thiếu nhi & 3 & & & & & \textbf{X} & & & & & & & \makecell{815058\\815059} \\
+\hline
+47 & 815023 & Kiểm tra đánh giá kết quả giáo dục ở Tiểu học & 2 & & & & & & \textbf{X} & & & & & & \\
+\hline
+48 & 815065 & Cơ sở Khoa học Xã hội & 2 & \textbf{X} & & & & & & & & & & & \\
+\hline
+49 & 815066 & Cơ sở Khoa học Tự nhiên & 2 & & \textbf{X} & & & & & & & & & & \\
+\hline
+50 & 815410 & Hoạt động Trải nghiệm & 2 & & & & & & & \textbf{X} & & & & & \\
+\hline
+51 & 815405 & Tổ chức hoạt động dạy học và giáo dục ở trường Tiểu học & 2 & & & & \textbf{X} & & & & & & & & 863005 \\
+\hline
+52 & 815108 & Thực tế bộ môn & 1 & & & & & & & \textbf{X} & & & & & \makecell{815065\\815066} \\
+\hline
+53 & 815055 & Phương pháp dạy học Toán 1 & 2 & & & & \textbf{X} & & & & & & & & \\
+\hline
+54 & 815315 & Phương pháp dạy học Toán 2 & 3 & & & & & & \textbf{X} & & & & & & \\
+\hline
+55 & 815402 & Phương pháp dạy học Toán 3 & 3 & & & & & & & & \textbf{X} & & & & 815055 \\
+\hline
+56 & 815095 & Rèn kĩ năng sử dụng Tiếng Việt & 2 & \textbf{X} & & & & & & & & & & & \\
+\hline
+57 & 815403 & Phương pháp dạy học Tiếng Việt 1 & 3 & & & & & \textbf{X} & & & & & & & 815050 \\
+\hline
+58 & 815404 & Phương pháp dạy học Tiếng Việt 2 & 4 & & & & & & & \textbf{X} & & & & & 815403 \\
+\hline
+59 & 815411 & Phương pháp dạy học Tự nhiên-Xã hội & 3 & & & & & \textbf{X} & & & & & & & \makecell{815065\\815066} \\
+\hline
+60 & 815507 & Công nghệ và Phương pháp dạy học Công nghệ & 2 & & & & & & & & \textbf{X} & & & & 815411 \\
+\hline
+61 & 815104 & Đạo đức và Phương pháp giáo dục Đạo đức & 3 & & & & & & & & \textbf{X} & & & & \\
+\hline
+62 & 815504 & Rèn luyện nghiệp vụ sư phạm & 3 & & & & & & & \textbf{X} & & & & & \makecell{815403\\815055\\815411} \\
+\hline
+63 & 863115 & Thực tập sư phạm 1 & 3 & & & & & & & \textbf{X} & \textbf{X} & & & & \makecell{815403\\815055\\815411} \\
+\hline
+64 & 863598 & Thực tập sư phạm 2 & 5 & & & & & & & & & & \textbf{X} & & \makecell{863115\\815315\\815404} \\
+\hline
+65 & 815599 & Khóa luận tốt nghiệp/Các học phần thay thế Khóa luận tốt nghiệp & 10 & & & & & & & & & & & & \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần thay thế KLTN}}} & \textbf{\textit{10/29}} & \multicolumn{12}{c|}{} \\
+\hline
+66 & 815115 & Phát triển khả năng tư duy toán học cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+67 & 815503 & Cơ sở Đại số - Hình học ở Tiểu học & 3 & & & & & & & & & & \textbf{X} & & \\
+\hline
+68 & 815406 & Phát triển năng lực toán học cho học sinh Tiểu học & 2 & & & & & & & & & & \textbf{X} & & \\
+\hline
+69 & 815111 & Phương pháp bồi dưỡng học sinh có năng khiếu Toán & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+70 & 815109 & Thi pháp trong văn học thiếu nhi & 2 & & & & & & & & & \textbf{X} & & & \makecell{815058\\815119} \\
+\hline
+71 & 815110 & Phương pháp bồi dưỡng học sinh có năng khiếu Tiếng Việt & 2 & & & & & & & & & \textbf{X} & & & 815403 \\
+\hline
+72 & 815114 & Vận dụng ngữ pháp văn bản vào dạy học Tập làm văn cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+73 & 815087 & Bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \makecell{815058\\815119} \\
+\hline
+74 & 815510 & Phát triển năng lực dạy học môn Tiếng Việt ở Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \makecell{815403\\815404} \\
+\hline
+75 & 815079 & Từ Hán Việt & 2 & & & & & & & & & \textbf{X} & & & \makecell{815050\\815506} \\
+\hline
+76 & 815314 & Dạy từ Hán Việt cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & 815079 \\
+\hline
+77 & 815409 & Dạy thành ngữ, tục ngữ cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \makecell{815050\\815506} \\
+\hline
+78 & 815408 & Giáo dục giới tính cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & 815022 \\
+\hline
+79 & 815326 & Dạy học tích hợp trong các môn Tự nhiên Xã hội & 2 & & & & & & & & & \textbf{X} & & & 815411 \\
+\hline
+80 & 815112 & Cơ sở Đại số ở Tiểu học & 2 & & & & & & & & & & \textbf{X} & & \\
+\hline
+\multicolumn{3}{|c|}{\textbf{\textit{Các học phần tự chọn}}} & \textbf{\textit{4/14}} & \multicolumn{12}{c|}{} \\
+\hline
+81 & 815505 & Giáo dục STEM ở Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+82 & 815511 & Phát triển năng lực dạy học môn Toán ở Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+83 & 815116 & Ngôn ngữ của giáo viên trong tình huống giao tiếp ở trường Tiểu học & 2 & & & \textbf{X} & & & & & & & & & \\
+\hline
+84 & 815311 & Dạy truyện dân gian cho học sinh Tiểu học & 2 & & & \textbf{X} & & & & & & & & & 815059 \\
+\hline
+85 & 815312 & Ứng dụng sơ đồ tư duy vào dạy học Tập đọc cho học sinh Tiểu học & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+86 & 815508 & Giáo dục nghệ thuật 1 (Âm nhạc) & 2 & & & \textbf{X} & & & & & & & & & \\
+\hline
+87 & 815509 & Giáo dục nghệ thuật 2 (Mỹ thuật) & 2 & & & & & & & & & \textbf{X} & & & \\
+\hline
+\end{longtable}}
+
+\section{Đội ngũ giảng viên và nhân lực hỗ trợ}
+
+{\scriptsize\setlength{\tabcolsep}{1.6pt}\setlength{\parskip}{0pt}\renewcommand{\arraystretch}{1.18}%
+\begin{longtable}{|M{0.42cm}|M{1.85cm}|M{1.85cm}|M{0.85cm}|M{1.00cm}|M{1.55cm}|M{1.30cm}|M{0.75cm}|M{1.55cm}|M{1.10cm}|M{0.48cm}|M{0.55cm}|M{0.62cm}|M{0.70cm}|}
+\hline
+\multirow{2}{0.42cm}{\centering Số TT} &
+\multirow{2}{1.85cm}{\centering Họ và tên, ngày sinh} &
+\multirow{2}{1.85cm}{\centering Số CMND, CCCD hoặc Hộ chiếu;\par Quốc tịch} &
+\multirow{2}{0.85cm}{\centering Chức danh khoa học, năm phong} &
+\multirow{2}{1.00cm}{\centering Trình độ, nước, năm tốt nghiệp} &
+\multirow{2}{1.55cm}{\centering Ngành đào tạo ghi theo văn bằng tốt nghiệp} &
+\multicolumn{2}{M{\dimexpr 2.05cm+2\tabcolsep+0.4pt\relax}|}{Tuyển dụng/hợp đồng từ 12 tháng trở lên làm việc toàn thời gian, hợp đồng thỉnh giảng, ngày ký; thời gian; gồm cả dự kiến} &
+\multirow{2}{1.55cm}{\centering Mã số bảo hiểm} &
+\multirow{2}{1.10cm}{\centering Kinh nghiệm (thời gian) giảng dạy theo trình độ (năm)} &
+\multicolumn{2}{M{\dimexpr 1.03cm+2\tabcolsep+0.4pt\relax}|}{Số công trình khoa học đã công bố: cấp} &
+\multicolumn{2}{M{\dimexpr 1.32cm+2\tabcolsep+0.4pt\relax}|}{Số bài báo khoa học đã công bố} \\
+\cline{7-8}\cline{11-14}
+& & & & & & Tuyển dụng & Hợp đồng & & & Bộ & Cơ sở & Quốc tế & Trong nước \\
+\hline
+\textit{(1)} & \textit{(2)} & \textit{(3)} & \textit{(4)} & \textit{(5)} & \textit{(6)} & \textit{(7)} & \textit{(8)} & \textit{(9)} & \textit{(10)} & \textit{(11)} & \textit{(12)} & \textit{(13)} & \textit{(14)} \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{0.42cm}{\centering Số TT} &
+\multirow{2}{1.85cm}{\centering Họ và tên, ngày sinh} &
+\multirow{2}{1.85cm}{\centering Số CMND, CCCD hoặc Hộ chiếu;\par Quốc tịch} &
+\multirow{2}{0.85cm}{\centering Chức danh khoa học, năm phong} &
+\multirow{2}{1.00cm}{\centering Trình độ, nước, năm tốt nghiệp} &
+\multirow{2}{1.55cm}{\centering Ngành đào tạo ghi theo văn bằng tốt nghiệp} &
+\multicolumn{2}{M{\dimexpr 2.05cm+2\tabcolsep+0.4pt\relax}|}{Tuyển dụng/hợp đồng từ 12 tháng trở lên làm việc toàn thời gian, hợp đồng thỉnh giảng, ngày ký; thời gian; gồm cả dự kiến} &
+\multirow{2}{1.55cm}{\centering Mã số bảo hiểm} &
+\multirow{2}{1.10cm}{\centering Kinh nghiệm (thời gian) giảng dạy theo trình độ (năm)} &
+\multicolumn{2}{M{\dimexpr 1.03cm+2\tabcolsep+0.4pt\relax}|}{Số công trình khoa học đã công bố: cấp} &
+\multicolumn{2}{M{\dimexpr 1.32cm+2\tabcolsep+0.4pt\relax}|}{Số bài báo khoa học đã công bố} \\
+\cline{7-8}\cline{11-14}
+& & & & & & Tuyển dụng & Hợp đồng & & & Bộ & Cơ sở & Quốc tế & Trong nước \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+1 & Đinh Thị Hải Bình\par 19/1/1979 & 042179013538\par Việt Nam & & Thạc sĩ, Việt Nam, 2009 & Lí thuyết Xác suất và thống kê toán học & 03/2019 & & 3002000584 & ThS:2 & & & & 1 \\
+\hline
+2 & Phạm Hùng Dũng\par 3/3/1958 & 080058000122\par Việt Nam & & Tiến sĩ\par 2013 & Ngôn ngữ học & 1/11/2016 & 1/6/\par 2024 & 3790296016\par 156 & TS: 8 & & 5 & & 6 \\
+\hline
+3 & Ngô Thị Ngọc Diệp\par 1/6/1971 & 052171016275\par Việt Nam & Giảng viên chính, 2010 & Tiến sĩ, VN, 2013 & Ngữ văn & 1/9/1995 & & 3896038542 & ThS: 12\par TS: 11 & & 5 & & 10 \\
+\hline
+4 & Nguyễn Thị Hương Giang\par 06/06/1980 & 034180009709\par Việt Nam & & Tiến sĩ, VN, 2020 & Khoa học Giáo dục & 01/06/2021 & & 3408000428 & ThS:12\par TS: 4 & & 1 & & 10 \\
+\hline
+5 & Hồ Văn Hải\par 10/05/1971 & 042071008722\par Việt Nam & Giảng viên chính, 2011 & Tiến sĩ, VN, 2005 & Ngôn ngữ học & 01/7/1996 & & 0496016145 & ĐH:4\par ThS:5\par TS:19 & & 14 & & 29 \\
+\hline
+6 & Nguyễn Thị Hạnh\par 4/6/1986 & 042186002774\par Việt Nam & & Cử nhân, VN, 2015 & Báo chí & 1/4/2011 & & 7509074681 & & & & & \\
+\hline
+7 & Nguyễn Thị Thu Hằng\par 3/9/1972 & 042172000490\par Việt Nam & & Tiến sĩ, VN, 2005 & Ngôn ngữ học & 1/6/2006 & & 0299116360 & ThS: 3\par TS: 11 & & 17 & & 27 \\
+\hline
+8 & Trần Thế Hiển\par 28/8/1985 & 079085000861\par Việt Nam & & Thạc sĩ, VN, 2011 & Lý thuyết xác suất và thống kê toán học & & & 7912191635 & ThS: 12 & & & & \\
+\hline
+9 & Trần Hòa Hiệp\par 18/02/1974 & 075074005519\par Việt Nam & & Thạc sĩ, VN, 2012 & Toán Giải tích & 1/1/1999 & & 0299025394 & ĐH: 13\par ThS:12 & & 1 & & 6 \\
+\hline
+10 & Đỗ Văn Huy\par 10/11/1989 & 035089001317\par Việt Nam & & Thạc sĩ, VN, 2023 & Quản lý Giáo dục & 01/9/2016 & & 7912053248 & & & & & \\
+\hline
+11 & Trần Thị Lợi\par 22/11/1976 & 079176038050\par Việt Nam & & Thạc sĩ, VN, 2005 & Giáo dục Tiểu học & 2/3/2006 & & 0307002640 & ThS:18 & & & & 2 \\
+\hline
+12 & Nguyễn Ngọc Mưu,\par 19/11/1989 & 036089008935\par Việt Nam & & Thạc sĩ, VN, 2015 & Khoa học giáo dục & 8/2016 & & 7911534920 & ThS: 8 & & & 1 & 9 \\
+\hline
+13 & Trần Thị Nhật\par 10/7/1986 & 042186001433\par Việt Nam & & Tiến sĩ, VN, 2021 & Văn học Việt Nam & 1/7/2011 & & 7911427707 & ThS: 6\par TS: 3 & & 13 & & 24 \\
+\hline
+14 & Trần Thị Hồng Nhung,\par 15/8/1981 & 038181012168\par Việt Nam & & Tiến sĩ, VN, 2022 & Văn học Việt Nam & 01/8/2008 & & 7908482718 & ThS:13\par TS: 2 & 01 & 01 & & 15 \\
+\hline
+15 & Nguyễn Thị Minh Nguyệt\par 20/12/1982 & 079182000645\par Việt Nam & & Thạc sĩ, VN, 2013 & Sinh học thực nghiệm & 1/9/2006 & & 0206418572 & ĐH: 7\par ThS:11 & & & & 1 \\
+\hline
+16 & Nguyễn Thị Minh Phương & 079177035551\par Việt Nam & & Thạc sĩ, VN, 2012 & Ngôn ngữ học & & & 0203111120 & ThS:12 & & & & 5 \\
+\hline
+17 & Ngô Tuyết Phượng\par 17/05/1970 & 079170004065\par Việt Nam & & Tiến sĩ , VN, 2017 & Ngôn ngữ học & 02/04/1991 & & 0296201689 & ThS: 11\par TS: 7 & 1 & 1 & 1 & 13 \\
+\hline
+18 & Nguyễn Kiên Quyết\par 14/02/1980 & 040080018044\par Việt Nam & & Thạc sĩ, VN, 2009 & Giáo dục tiểu học & 2009 & & 7910090036 & ThS:15 & & 2 & & \\
+\hline
+19 & Nguyễn Ngọc Toàn & 079064029054\par Việt Nam & & Thạc sĩ, VN, 2012 & Lí luận và PPDH bộ môn Giáo dục chính trị & 1987 & & 0296201666 & ĐH: 25\par ThS: 12 & & & & 2 \\
+\hline
+20 & Nguyễn Quỳnh Trang\par 25/06/1972 & 079172011376\par Việt Nam & & Thạc sĩ, VN, 2001 & Văn học phương Tây & 1/9/1995 & & 0296012091 & ĐH: 6\par ThS: 24 & & & & 2 \\
+\hline
+21 & Hán Thành Trung & 079086014270\par Việt Nam & & Thạc sĩ, VN, 2015 & Thông tin-Thư viện & 01/08/2009 & & 7909366335 & & & 01 & & \\
+\hline
+22 & Phạm Thị Thanh Tú & 042175000654\par Việt Nam & & Tiến sĩ, VN, 2013 & Lý luận và PPDH bộ môn Toán & 1/9/1996 & & 2998006013 & ThS:13\par TS: 11 & & 08 & 1 & 30 \\
+\hline
+23 & Phạm Thị Yến\par 14/07/1989 & 038189020558\par Việt Nam & & Tiến sĩ, VN, 2023 & Lý luận và lịch sử giáo dục & 29/7/2011 & & 791150318 & ThS:9\par TS: 1 & & & & 06 \\
+\hline
+\end{longtable}}
+\needspace{5\baselineskip}
+\section{Cơ sở vật chất, công nghệ và học liệu}
+
+\par\medskip\noindent\needspace{5\baselineskip}\textbf{17.1 Cơ sở vật chất} (thống kê riêng cho CTĐT)\par\smallskip
+
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|M{0.8cm}|P{5.4cm}|M{1.2cm}|M{1.9cm}|M{1.8cm}|M{2.3cm}|M{1.3cm}|}
+\hline
+\textbf{STT} & \centering\textbf{Hạng mục} & \textbf{Số lượng} & \textbf{Diện tích sàn xây dựng (m$^2$)} & \textbf{Học phần /môn học} & \textbf{Thời gian sử dụng (học kỳ, năm học)} & \textbf{Ghi chú} \\
+\hline
+\endfirsthead
+\hline
+\textbf{STT} & \centering\textbf{Hạng mục} & \textbf{Số lượng} & \textbf{Diện tích sàn xây dựng (m$^2$)} & \textbf{Học phần /môn học} & \textbf{Thời gian sử dụng (học kỳ, năm học)} & \textbf{Ghi chú} \\
+\hline
+\endhead
+1 & Hội trường, giảng đường, phòng học các loại, phòng đa năng, phòng làm việc của giáo sư, phó giáo sư, giảng viên cơ hữu & 235 & 29.129 & & Học kỳ 1,2,3 hàng năm & \\
+\hline
+1.1 & Hội trường, phòng học lớn trên 200 chỗ & 6 & 2.156 & Tổ chức sự kiện & Học kỳ 1,2,3 hàng năm & \\
+\hline
+1.2 & Phòng học từ 100 - 200 chỗ & 33 & 6.354 & Các học phần lý thuyết & Học kỳ 1,2,3 hàng năm & \\
+\hline
+1.3 & Phòng học từ 50 - 100 chỗ & 146 & 15.083 & Tất cả các học phần & Học kỳ 1,2,3 hàng năm & \\
+\hline
+1.4 & Số phòng học dưới 50 chỗ & 0 & 0 & 0 & 0 & \\
+\hline
+1.5 & Số phòng học đa phương tiện & 179 & 23.539 & Tất cả các học phần & Học kỳ 1,2,3 hàng năm & \\
+\hline
+1.6 & Phòng làm việc của giáo sư, phó giáo sư, giảng viên toàn thời gian & 40 & 4.950 & & Học kỳ 1,2,3 hàng năm & \\
+\hline
+2 & Thư viện, trung tâm học liệu & 4 & 3.316 & & Học kỳ 1,2,3 hàng năm & \\
+\hline
+3 & Trung tâm nghiên cứu, phòng thí nghiệm, thực nghiệm, cơ sở thực hành, thực tập, luyện tập & 68 & 9.545 & & Học kỳ 1,2,3 hàng năm & \\
+\hline
+\end{longtable}
+\endgroup
+
+\par\medskip\noindent\needspace{5\baselineskip}\textbf{17.2 Học liệu}\par\smallskip
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\urlstyle{same}
+\begin{longtable}{|M{0.75cm}|P{4.15cm}|M{1.05cm}|M{3.0cm}|M{2.4cm}|M{1.65cm}|M{1.9cm}|}
+\hline
+\textbf{STT} & \centering\textbf{Tên giáo trình} & \textbf{Năm xuất bản} & \textbf{Tên tác giả} & \textbf{Tên Nhà xuất bản} & \textbf{Mã học phần sử dụng} & \textbf{Nơi có thể có tài liệu/ trang web} \\
+\hline
+\endfirsthead
+\hline
+\textbf{STT} & \centering\textbf{Tên giáo trình} & \textbf{Năm xuất bản} & \textbf{Tên tác giả} & \textbf{Tên Nhà xuất bản} & \textbf{Mã học phần sử dụng} & \textbf{Nơi có thể có tài liệu/ trang web} \\
+\hline
+\endhead
+1 & Cấu trúc đại số & 1995 & Trần Diễn Hiển & Đại học Sư phạm & 815053 & Thư viện \\
+\hline
+2 & Đại số sơ cấp & 2004 & Đậu Thế Cấp & Giáo dục & 815112 & Thư viện \\
+\hline
+3 & Hình học & 2005 & Đậu Thế Cấp & Giáo dục & 815113 & Thư viện \\
+\hline
+4 & Xây dựng hình học bằng phương pháp tiên đề & 2005 & Nguyễn Mộng Hy & Giáo dục & 815113 & Thư viện \\
+\hline
+5 & Số học & 2003 & Đậu Thế Cấp & Giáo dục & 815054 & Thư viện \\
+\hline
+6 & Các tập hợp số & 2007 & Trần Diêu Hiển,\newline  Bùi Huy Hiền & Giáo dục & 815054 & Thư viện \\
+\hline
+7 & Lý thuyết Tập hợp và Logic & 2004 & Đậu Thế Cấp & Giáo dục & 815020 & Thư viện \\
+\hline
+8 & Cơ sở lý thuyết tập hợp và logic Toán & 2007 & Trần Diêu Hiển,\newline  Nguyễn Xuân Liêm & Giáo dục & 815020 & Thư viện \\
+\hline
+9 & Xác suất thống kê (Giáo trình đào tạo giáo viên THSP và CĐSP tiểu học) & 2001 & Phạm Văn Kiều,\newline  Trần Diên Hiển & Giáo dục & 815103 & Thư viện \\
+\hline
+10 & Introduction to GeoGebra 4.4 & 2013 & Markus Hohenwarter and Judith Hohenwarter & & 815322 & \url{https://www.geogebra.org/m/hncrgruu} \\
+\hline
+11 & Phương pháp dạy học toán ở Tiểu học & 2007 & Vũ Quốc Chung\newline  (chủ biên) & Giáo dục \&\newline  Đại học Sư phạm & 815055,\newline  815315,\newline  815402 & Thư viện \\
+\hline
+12 & Chương trình Giáo dục phổ thông môn toán cấp tiểu học & 2018 & Bộ Giáo Dục và Đào tạo & Bộ Giáo Dục và Đào tạo & 815055,\newline  815315,\newline  815402,\newline  815406 & Thư viện \\
+\hline
+13 & Đổi mới phương pháp dạy học môn toán (Tài liệu đào tạo giáo viên tiểu học trình độ đại học) & 2007 & Đỗ Tiến Đạt,\newline  Đào Thái Lai,\newline  Trần Ngọc Giao,\newline  Trần Luận,\newline  Phạm Thanh Tâm & Giáo dục \&\newline  Đại học Sư phạm & 815118 & Thư viện \\
+\hline
+14 & Rèn luyện tư duy cho học sinh tiểu học trong dạy học Toán bậc tiểu học & & Trần Thị Ngọc Lan (chủ biên) & Trẻ & 815115 & Thư viện \\
+\hline
+15 & Giải một bài toán như thế nào? & 2009 & G. Polya & Giáo dục & 815115 & Thư viện \\
+\hline
+16 & Bồi dưỡng học sinh giỏi toán ở tiểu học, (Tài liệu đào tạo giáo viên tiểu học trình độ đại học) & 2007 & Nguyễn Thị Kim Thoa,\newline  Nguyễn Hoài Anh & Giáo dục \&\newline  Đại học Sư phạm & 815111 & Thư viện \\
+\hline
+17 & Mấy vấn đề phương pháp giảng dạy - nghiên cứu Văn học dân gian & 2007 & Hoàng Tiến Tựu & Giáo dục & 815311 & Thư viện \\
+\hline
+18 & Văn học dân gian Việt Nam & 2000 & Đinh Gia Khánh\newline  Chu Xuân Diên,\newline  Võ Quang Nhơn & Giáo dục & 815059 & Thư viện \\
+\hline
+19 & Giáo trình Phương pháp luận nghiên cứu khoa học & 2015 & Vũ Cao Đàm & Giáo dục & 815412 & Thư viện \\
+\hline
+20 & Bồi dưỡng học sinh giỏi Tiếng Việt ở Tiểu học & 2012 & Lê Phương Nga & Đại học Sư phạm & 815110 & Thư viện \\
+\hline
+21 & Bồi dưỡng năng lực cảm thụ văn chương cho học sinh Tiểu học & 2009 & Lê Thị Lan Anh,\newline  Phạm Minh Diệu,\newline  Nguyễn Đình Mai,\newline  Hoàng Thị Mai & Giáo dục & 815087 & Thư viện \\
+\hline
+22 & Dạy văn cho học sinh Tiểu học & 2002 & Hoàng Hoà Bình & Giáo dục & 815087 & Thư viện \\
+\hline
+23 & Văn học Việt Nam từ thế kỷ X đến thế kỷ XX & 2001 & Nguyễn Phạm Hùng & Đại học quốc gia & 815059 & Thư viện \\
+\hline
+24 & Tục ngữ người Việt & 2014 & Nguyễn Xuân Kính (chủ biên);\newline  Phan Lan Hương (biên soạn) & Khoa học\newline  Xã hội & 815409 & Thư viện \\
+\hline
+25 & Thành ngữ Tiếng Việt & 2002 & Nguyễn Lực & Thanh niên & 815409 & Thư viện \\
+\hline
+26 & Thành ngữ, tục ngữ Việt Nam (quyển 1,2,3,4,5) & 2001 & Bùi Hạnh Cẩn\newline  Bích Hằng\newline  Việt Anh & VHTT & 815409 & Thư viện \\
+\hline
+27 & Giáo trình từ Hán-Việt & 2019 & Hoàng Trọng Canh & Đại học Vinh & 815314\newline  815079 & Thư viện \\
+\hline
+28 & Dạy và học từ Hán Việt ở trường phổ thông & 2002 & Đặng Đức Siêu (chủ biên) & Giáo dục & 815314 & Thư viện \\
+\hline
+29 & Giáo dục văn hóa trong dạy học môn Tiếng Việt ở Tiểu học & 2024 & Bùi Thanh Truyền (chủ biên) & Đại học Sư phạm TP.Hồ Chí Minh & 815502 & Thư viện \\
+\hline
+30 & Giáo trình Lí luận văn học (Tập 1), Bản chất và đặc trưng văn học & 2008 & Trần Đình Sử (Chủ biên),\newline  Phan Huy Dũng,\newline  La Khắc Hòa,\newline  Lê Lưu Oanh & Đại học Sư phạm Hà Nội & 815058 & Thư viện \\
+\hline
+31 & Giáo trình Lí luận văn học (Tập 2), Tác phẩm và thể loại văn học (tái bản lần thứ 9) & 2023 & Trần Đình Sử (Chủ biên),\newline  La Khắc Hòa,\newline  Lê Lưu Oanh,\newline  Phan Huy Dũng,\newline  Phùng Ngọc Kiếm & Đại học Sư phạm Hà Nội & 815058 & Thư viện \\
+\hline
+32 & Lí luận văn học & 1997 & Phương Lựu (Chủ biên),\newline  Nguyễn Xuân Nam,\newline  Trần Đình Sử,\newline  Lê Ngọc Trà & Giáo dục & 815058 & Thư viện \\
+\hline
+33 & Đại cương ngôn ngữ học - tập 2 Ngữ dụng học & 2012 & Đỗ Hữu Châu & Giáo dục & 815116 & Thư viện \\
+\hline
+34 & Giáo trình Giao tiếp sư phạm & 2015 & Nguyễn Văn Lũy,\newline  Lê Quang Sơn & Đại học Sư phạm & 815116 & Thư viện \\
+\hline
+35 & Chương trình Giáo dục phổ thông môn Ngữ văn 2018 & & Bộ Giáo dục và Đào tạo & Bộ Giáo dục và Đào tạo & 815110\newline  815404 & Thư viện \\
+\hline
+36 & Dạy học phát triển năng lực môn Tiếng Việt tiểu học & 2018 & Đỗ Ngọc Thống & Đại học Sư phạm & 815110 & Thư viện \\
+\hline
+37 & Ngữ pháp tiếng Việt & 1975 & Nguyễn Tài Cẩn & Khoa học Xã hội & 815305 & Thư viện \\
+\hline
+38 & Ngữ pháp tạo sinh trong Ngôn ngữ học: khuynh hướng, khái niệm, lĩnh vực & 1984 & Nguyễn Đức Dân & Khoa học\newline  Xã hội & 815305 & Thư viện \\
+\hline
+39 & Giải thích các từ gần âm, gần nghĩa dễ lẫn & 1999 & Trương Chính & Giáo dục & 815107 & Thư viện \\
+\hline
+40 & Rèn luyện ngôn ngữ & 1998 & Phan Thiều & Giáo dục & 815107 & Thư viện \\
+\hline
+41 & Lí luận dạy học Tiếng Việt ở Tiểu học I, II & 2013 & Hoàng Thị Tuyết & Thời Đại & 815404\newline  815403 & Thư viện \\
+\hline
+42 & Phương pháp dạy học Tiếng Việt ở tiểu học I, II & 2012 & Lê Phương Nga (chủ biên),\newline  Lê A,\newline  Đỗ Xuân Thảo,\newline  Đặng Kim Nga & Đại học Sư phạm Hà Nội & 815404 & Thư viện \\
+\hline
+43 & Dạy học môn Tiếng Việt lớp 1 theo chương trình giáo dục phổ thông mới & 2019 & Lê Phương Nga & Đại học Sư phạm Hà Nội & 815403 & Thư viện \\
+\hline
+44 & Rèn kĩ năng sử dụng tiếng Việt & 1996 & Đào Ngọc,\newline  Nguyễn Quang Ninh & Giáo dục & 815095 & Thư viện \\
+\hline
+45 & Chữ viết và dạy chữ viết ở Tiểu học & 2014 & Lê A & Đại học Sư phạm & 815095 & Thư viện \\
+\hline
+46 & Hướng dẫn dạy học môn học Tiếng Việt theo chương trình Giáo dục phổ thông mới & 2012 & Đỗ Ngọc Thống (chủ biên),\newline  Đỗ Xuân Thảo,\newline  Đặng Kim Nga & Đại học Sư phạm Hà Nội & 815506 & Thư viện \\
+\hline
+47 & Chương trình giáo dục phổ thông cấp tiểu học và dạy học phát triển năng lực học sinh tiểu học & 2019 & Đỗ Xuân Thảo,\newline  Nguyễn Hữu Hợp & Đại học Sư phạm Hà Nội & 815510 & Thư viện \\
+\hline
+48 & Dẫn luận Thi pháp học & 2017 & Trần Đình Sử & Đại học Sư phạm Hà Nội & 815109 & Thư viện \\
+\hline
+49 & Nhập môn ngôn ngữ học & 2007 & Mai Ngọc Chừ & Giáo dục & 815050 & Thư viện \\
+\hline
+50 & Ngữ âm tiếng Việt & 1994 & Vương Hữu Lễ,\newline  Hoàng Dùng & Đại học Sư phạm Hà Nội & 815050 & Thư viện \\
+\hline
+51 & Từ vựng ngữ nghĩa tiếng Việt & 1981 & Đỗ Hữu Châu & Giáo dục & 815050 & Thư viện \\
+\hline
+52 & Ngữ pháp tiếng Việt, T 1 & 1999 & Diệp Quang Ban & Giáo dục & 815401 & Thư viện \\
+\hline
+53 & Ngữ pháp tiếng Việt, T 2 & 1999 & Diệp Quang Ban & Giáo dục & 815401 & Thư viện \\
+\hline
+54 & Giáo trình Phong cách học, Ngữ dụng học & 2023 & Trần Thị Lam Thủy (chủ biên),\newline  Nguyễn Thị Thu Hằng,\newline  Trịnh Cam Ly,\newline  Phạm Kim Oanh & Thông tin và truyền thông & 815401 & Thư viện \\
+\hline
+55 & Từ vựng - Ngữ nghĩa tiếng Việt & 2003 & Đỗ Hữu Châu & Giáo dục & 815079 & Thư viện \\
+\hline
+56 & Từ và nhận diện từ tiếng Việt & 1996 & Nguyễn Thiện Giáp & Giáo dục & 815079 & Thư viện \\
+\hline
+57 & Hệ thống liên kết văn bản tiếng Việt & 1999 & Trần Ngọc Thêm & Giáo dục & 815114 & Thư viện \\
+\hline
+58 & Ngữ pháp văn bản và luyện Tập làm văn & 2008 & Nguyễn Thị Ly Kha & Giáo dục & 815114 & Thư viện \\
+\hline
+59 & Văn bản và liên kết văn bản trong tiếng Việt & 1998 & Diệp Quang Ban & Giáo dục & 815114 & Thư viện \\
+\hline
+60 & Sơ đồ tư duy & 2008 & Tony Buzan\newline  (Lê Huy Lâm dịch) & Tổng hợp Tp.Hồ Chí Minh & 815312 & Thư viện \\
+\hline
+61 & Dạy học Tập đọc ở tiểu học & 2001 & Lê Phương Nga & Giáo dục & 815312 & Thư viện \\
+\hline
+62 & Phương pháp dạy học tiếng Việt & 2000 & Lê Phương Nga & Giáo dục & 815312 & Thư viện \\
+\hline
+63 & Giáo trình Văn học Trẻ Em & 2011 & Lã Thị Bắc Lý & Đại học Sư phạm Hà Nội & 815119 & Thư viện \\
+\hline
+64 & Giáo trình văn học thiếu nhi Việt Nam & 2009 & Trần Đức Ngôn,\newline  Dương Thu Hương & Đại học Sư phạm Hà Nội & 815119 & Thư viện \\
+\hline
+65 & Đạo đức và phương pháp giáo dục đạo đức & 2007 & Nguyễn Hữu Hợp (chủ biên),\newline  Lưu Thu Thủy & Giáo dục \&\newline  Đại học Sư phạm & 815104 & Thư viện \\
+\hline
+66 & Đạo đức và phương pháp giáo dục đạo đức ở tiểu học & 2006 & Hà Nhật Thăng,\newline  Nguyễn Phương Lan & Giáo dục. & 815104 & Thư viện \\
+\hline
+67 & Giáo trình chuyên đề Giáo dục kĩ năng sống & 2017 & Nguyễn Thanh Bình & Đại học Sư phạm & 815302 & Thư viện \\
+\hline
+68 & Một số vấn đề lý luận về hoạt động giáo dục kĩ năng sống cho học sinh tiểu học & 2018 & Bùi Đức Tú,\newline  Trần Thị Thu Trâm & Lao động xã hội & 815302 & Thư viện \\
+\hline
+69 & Giáo trình Giáo dục hòa nhập & 2008 & Trần Thị Thiệp,\newline  Nguyễn Xuân Hải,\newline  Lê Thị Thúy Hằng & Giáo dục & 815086 & Giảng viên/ VP Khoa \\
+\hline
+70 & Giáo trình giáo dục tiểu học: Khóa đào tạo Cử nhân Sư phạm Giáo dục đặc biệt Chuyên ngành Chậm phát triển trí tuệ & 2003 & Nguyễn Thị Bích Hạnh,\newline  Lê Thị Thanh Chung & Tp. Hồ Chí Minh & 815086 & Thư viện \\
+\hline
+71 & Lí luận dạy học Tự nhiên -- Xã hội & 2023 & Nguyễn Minh Giang (chủ biên) & Đại học Sư phạm Tp HCM & 815411 & Thư viện \\
+\hline
+72 & Dạy học tích hợp phát triển năng lực học sinh (quyển 1) & 2016 & Đỗ Hương Trà & Đại học Sư phạm & 815326 & Thư viện \\
+\hline
+73 & Dạy học tích hợp phát triển năng lực học sinh (quyển 2) & 2018 & Trần Thị Thanh Thủy (chủ biên) & Đại học Sư phạm & 815326 & Thư viện \\
+\hline
+74 & Tích hợp giáo dục môi trường trong dạy học các môn học về Tự nhiên và Xã hội : Giáo trình chuyên đề đào tạo giáo viên tiểu học hệ Đại học Sư phạm & 2009 & Nguyễn Thị Thấn & Đại học Sư phạm & 815021 & Thư viện \\
+\hline
+75 & Giáo dục môi trường & 2005 & Lê Văn Trưởng,\newline  (chủ biên) & Hà Nội & 815021 & Thư viện \\
+\hline
+76 & Hướng dẫn dạy học môn Tin học và Công nghệ theo chương trình giáo dục phổ thông 2018 -- Phần Công nghệ & 2020 & Lê Huy Hoàng & Đại học Sư Phạm & 815507 & Thư viện \\
+\hline
+77 & Thủ công -- Kỹ thuật \& PPDH Thủ công -- Kỹ thuật & 2007 & Đào Quang Trung & Đại học Sư phạm & 815507 & \url{https://tailieu.vn/} \\
+\hline
+78 & Giáo dục giới tính & 1997 & Nguyễn Văn Lê,\newline  Nguyễn Thị Đoan & Đại học Quốc gia & 815408 & Thư viện \\
+\hline
+79 & Giáo dục giới tính cho học sinh Tiểu học & 2014 & Mã Ngọc Thanh & Văn hóa --\newline  Thông tin & 815408 & Thư viện \\
+\hline
+80 & Tự nhiên Xã hội và Phương pháp dạy học Tự nhiên Xã hội & 2016 & Lê Văn Trưởng (chủ biên) & Giáo dục & 815066 & Thư viện \\
+\hline
+81 & Giáo trình Sinh học & 2008 & Vũ Thị Thanh Bình (chủ biên),\newline  Đinh Quang Báo & Đại học Sư phạm & 815066 & Thư viện \\
+\hline
+82 & Tiến trình lịch sử Việt Nam, & 2000 & Nguyễn Quang Ngọc (Chủ biên) & Giáo dục & 815065 & Thư viện \\
+\hline
+83 & Giáo trình cơ sở tự nhiên và xã hội & 2000 & Nguyễn Thị Thấn (Chủ biên) & Đại học Sư Phạm & 815065 & GV \\
+\hline
+84 & Hướng dẫn tổ chức hoạt động trải nghiệm theo Chương trình giáo dục phổ thông mới & 2019 & Đinh Thị Kim Thoa (chủ biên) & Đại học Sư phạm & 815410 & Thư viện \\
+\hline
+85 & Hướng dẫn tổ chức hoạt động trải nghiệm cho học sinh tiểu học, & 2019 & Nguyễn Quốc Vương,\newline  Lê Xuân Quang & Đại học Sư phạm & 815410 & Thư viện \\
+\hline
+86 & Đánh giá kết quả học tập ở tiểu học & 2006 & Hoàng Thị Tuyết (chủ biên),\newline  Vũ Thị Phương Anh & Giáo dục & 815023 & Thư viện \\
+\hline
+87 & Đánh giá trong giáo dục tiểu học & 2018 & Phó Đức Hòa & Đại học Sư phạm & 815023 & Thư viện \\
+\hline
+88 & Giáo trình Sinh lí học trẻ em & 2007 & Tạ Thúy Lan (chủ biên),\newline  Trần Thị Loan & Đại học Sư phạm & 815022 & Thư viện \\
+\hline
+89 & Sinh lí học trẻ em & 2006 & Lê Thanh Vân & Đại học Sư phạm & 815022 & Thư viện \\
+\hline
+90 & Lí luận dạy học tiểu học & 2015 & Nguyễn Hữu Hợp & Đại học Sư phạm & 815405 & Thư viện \\
+\hline
+91 & Giáo dục học tiểu học 1 & 2008 & Đặng Vũ Hoạt,\newline  Phó Đức Hoà & Đại học Sư phạm & 815405 & Thư viện \\
+\hline
+92 & Giáo dục học tiểu học 2 & 2011 & Đặng Vũ Hoạt,\newline  Nguyễn Hữu Hợp & Đại học Sư phạm & 815405 & Thư viện \\
+\hline
+\end{longtable}
+\endgroup
+
+\needspace{5\baselineskip}
+\section{Danh mục các học phần thay thế}
+
+\begingroup
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|M{0.7cm}|M{1.4cm}|M{4.3cm}|M{0.9cm}|M{1.4cm}|M{4.9cm}|M{0.9cm}|}
+\hline
+\multirow{2}{*}{\textbf{TT}} & \multicolumn{3}{c|}{\textbf{Các HP chu kỳ 2020-2024}} & \multicolumn{3}{c|}{\textbf{Các HP thay thế}} \\
+\cline{2-7}
+ & \textbf{Mã HP} & \textbf{Tên HP} & \textbf{Số TC} & \textbf{Mã HP} & \textbf{Tên HP} & \textbf{Số TC} \\
+\hline
+\endfirsthead
+\hline
+\multirow{2}{*}{\textbf{TT}} & \multicolumn{3}{c|}{\textbf{Các HP chu kỳ 2020-2024}} & \multicolumn{3}{c|}{\textbf{Các HP thay thế}} \\
+\cline{2-7}
+ & \textbf{Mã HP} & \textbf{Tên HP} & \textbf{Số TC} & \textbf{Mã HP} & \textbf{Tên HP} & \textbf{Số TC} \\
+\hline
+\endhead
+1 & 865002 & Cơ sở văn hóa Việt Nam & 2 & 815502 & Giáo dục văn hóa trong môn Tiếng Việt ở Tiểu học & 2 \\
+\hline
+2 & 863001 & Tâm lí học đại cương & 2 & 815501 & Tâm lý học Tiểu học & 3 \\
+\hline
+3 & 863003 & Tâm lí học lứa tuổi tiểu học và tâm lí học sư phạm & 2 & 815501 & Tâm lý học Tiểu học & 3 \\
+\hline
+4 & 815113 & Cơ sở hình học ở tiểu học & 2 & 815503 & Cơ sở Đại số - Hình học ở Tiểu học & 3 \\
+\hline
+5 & 815112 & Cơ sở đại số ở tiểu học & 2 & 815503 & Cơ sở Đại số - Hình học ở Tiểu học & 3 \\
+\hline
+6 & 815020 & Tập hợp - Logic & 2 & 815020 & Cơ sở Toán Tiểu học 1 & 2 \\
+\hline
+7 & 815053 & Cấu trúc đại số & 2 & 815053 & Cơ sở Toán Tiểu học 2 & 2 \\
+\hline
+8 & 815054 & Số học & 3 & 815054 & Cơ sở Toán Tiểu học 3 & 3 \\
+\hline
+9 & 815401 & Tiếng Việt 2 & 4 & 815506 & Tiếng Việt 2 & 3 \\
+\hline
+10 & 815407 & Công nghệ và PPDH Công nghệ & 3 & 815507 & Công nghệ và Phương pháp dạy học Công nghệ & 2 \\
+\hline
+11 & 815327 & Rèn luyện nghiệp vụ sư phạm 1 & 2 & 815504 & Rèn luyện nghiệp vụ sư phạm & 3 \\
+\hline
+12 & 815328 & Rèn luyện nghiệp vụ sư phạm 2 & 2 & 815504 & Rèn luyện nghiệp vụ sư phạm & 3 \\
+\hline
+13 & 815329 & Rèn luyện nghiệp vụ sư phạm 3 & 2 & 815504 & Rèn luyện nghiệp vụ sư phạm & 3 \\
+\hline
+14 & 815117 & Lí luận về đổi mới PPDH Tiếng Việt ở tiểu học & 2 & 815510 & Phát triển năng lực dạy học môn Tiếng Việt ở Tiểu học & 2 \\
+\hline
+15 & 815118 & Lí luận về đổi mới PPDH toán ở tiểu học & 2 & 815511 & Phát triển năng lực dạy học môn Toán ở Tiểu học & 2 \\
+\hline
+16 & 815079 & Từ Hán Việt & 2 & 815409 & Dạy thành ngữ, tục ngữ cho học sinh Tiểu học & 2 \\
+\hline
+17 & 815320 & Giáo dục nghệ thuật 1 (Âm nhạc) & 3 & 815508 & Giáo dục nghệ thuật 1 (Âm nhạc) & 2 \\
+\hline
+18 & 815321 & Giáo dục nghệ thuật 2 (Mỹ thuật) & 3 & 815509 & Giáo dục nghệ thuật 2 (Mỹ thuật) & 2 \\
+\hline
+19 & 815311 & Dạy học truyện dân gian trong chương trình tiểu học & 2 & 815311 & Dạy học truyện dân gian cho học sinh Tiểu học & 2 \\
+\hline
+\end{longtable}
+\endgroup
+\section{Mô tả các học phần}
+
+\par\medskip\textbf{I. Khối kiến thức giáo dục đại cương}\par\nobreak\smallskip
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{1. 861301 -- Triết học Mác -- Lênin (3TC)}\par\nobreak\smallskip
+Học phần Triết học Mác-Lênin thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của các ngành đào tạo.
+
+Với vai trò là hạt nhân lý luận của thế giới quan, triết học làm rõ, giải quyết những vấn đề lý luận và thực tiễn chung nhất của nhân loại, làm cơ sở lý luận và phương pháp luận chung nhất của các ngành khoa học.
+
+Học phần có nội dung kiến thức cơ bản gồm: khái quát về triết học và vấn đề cơ bản của triết học, triết học Mác -- Lênin, sự ra đời, phát triển và vai trò của triết học Mác - Lênin trong đời sống xã hội; các phạm trù vật chất và ý thức, mối quan hệ biện chứng giữa vật chất và ý thức, phép biện chứng duy vật và lý luận nhận thức duy vật biện chứng; hình thái kinh tế - xã hội, giai cấp và dân tộc, nhà nước và cách mạng xã hội, ý thức xã hội và con người.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{2. 861302 -- Kinh tế chính trị Mác -- Lênin (2TC)}\par\nobreak\smallskip
+Học phần Kinh tế chính trị Mác -- Lênin thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của ngành đào tạo.
+
+Kinh tế chính trị Mác -- Lênin là một trong ba bộ phận cấu thành của chủ nghĩa Mác -- Lênin, góp phần hình thành cho sinh viên thế giới quan khoa học và nhân sinh quan cách mạng trong nhận thức và hoạt động thực tiễn.
+
+Học phần trang bị cho sinh viên những tri thức cơ bản, cốt lõi của Kinh tế chính trị Mác - Lênin về phương thức sản xuất tư bản chủ nghĩa và những vấn đề kinh tế chính trị điển hình của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, trong bối cảnh phát triển nền kinh tế thị trường đầy đủ, hiện đại và hội nhập của đất nước và thế giới ngày nay. Nội dung gồm 6 chương, trong đó chương 1 bàn về đối tượng, phương pháp và chức năng của kinh tế chính trị Mác -- Lênin. Từ chương 2 đến chương 6 bàn về những nội dung lý luận cốt lõi của kinh tế chính trị Mác -- Lênin trong bối cảnh mới. Cụ thể: Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường; Giá trị thặng dư trong nền kinh tế thị trường; Cạnh tranh và độc quyền trong nền kinh tế thị trường; Kinh tế thị trường định hướng xã hội chủ nghĩa và các quan hệ lợi ích kinh tế ở Việt Nam; Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{3. 861303 -- Chủ nghĩa xã hội khoa học (2TC)}\par\nobreak\smallskip
+Học phần Chủ nghĩa xã hội khoa học thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của tất cả các ngành đào tạo.
+
+Học phần Chủ nghĩa xã hội khoa học trang bị cho người học các kiến thức cơ bản về: Quá trình ra đời và phát triển của chủ nghĩa xã hội; lý luận về sứ mệnh lịch sử của giai cấp công nhân; về xã hội xã hội chủ nghĩa và thời kì quá độ lên chủ nghĩa xã hội; về nền dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa; về cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kì quá độ lên chủ nghĩa xã hội; về vấn đề dân tộc và tôn giáo trong tiến trình cách mạng xã hội chủ nghĩa; về vấn đề gia đình trong thời kì quá độ lên chủ nghĩa xã hội.
+
+Từ những kiến thức cơ bản đó, sinh viên có khả năng vận dụng vào việc xem xét, đánh giá những vấn đề chính trị - xã hội của đất nước và con đường đi lên chủ nghĩa xã hội ở Việt Nam; xây dựng và rèn luyện thái độ chính trị, tư tưởng đúng đắn, khách quan trong sự nghiệp xây dựng và phát triển đất nước Việt Nam trên con đường xã hội chủ nghĩa, hội nhập quốc tế hiện nay.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{4. 861304 -- Tư tưởng Hồ Chí Minh (2TC)}\par\nobreak\smallskip
+Học phần tư tưởng Hồ Chí Minh thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của tất cả các chuyên ngành đào tạo.
+
+Học phần gồm 6 chương, cung cấp cho sinh viên các kiến thức cơ bản về khái niệm, đối tượng, phương pháp nghiên cứu, ý nghĩa học tập môn học tư tưởng Hồ Chí Minh; cơ sở, quá trình hình thành và phát triển của tư tưởng Hồ Chí Minh; những tư tưởng cơ bản của Người về độc lập dân tộc và chủ nghĩa xã hội, xây dựng Đảng Cộng sản Việt Nam và Nhà nước của dân, do dân, vì dân, đại đoàn kết dân tộc và đoàn kết quốc tế, văn hóa, đạo đức, con người. Môn học còn rèn luyện khả năng tư duy, xây dựng phẩm chất đạo đức cách mạng, bản lĩnh chính trị và ý chí quyết tâm và hành động phấn đấu cho mục tiêu, lý tưởng cách mạng mà Hồ Chí Minh, Đảng Cộng sản Việt Nam và nhân dân đã lựa chọn.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{5. 861305 -- Lịch sử Đảng Cộng sản Việt Nam (2TC)}\par\nobreak\smallskip
+Học phần Lịch sử Đảng Cộng sản Việt Nam là môn học thuộc khối kiến thức giáo dục đại cương trong chương trình đào tạo trình độ đại học của tất cả các chuyên ngành đào tạo.
+
+Nghiên cứu học tập lịch sử Đảng Cộng sản Việt Nam nhằm nâng cao nhận thức về vị trí, vai trò của Đảng trong tiến trình các mạng Việt Nam, góp phần giáo dục tinh thần yêu nước, đạo đức, lối sống, trách nhiệm công dân.
+
+Nội dung chủ yếu của môn học cung cấp những hiểu biết cơ bản, có hệ thống về sự ra đời và phát triển của Đảng Cộng sản Việt Nam, về quá trình Đảng lãnh đạo cách mạng Việt Nam từ đấu tranh giành độc lập, thống nhất đất nước đến xây dựng, phát triển đất nước trên các lĩnh vực an ninh quốc phòng, đối ngoại, kinh tế, chính trị, văn hóa- xã hội. Tìm hiểu, nghiên cứu việc xây dựng, hoạch định chủ trương đường lối cách mạng cho đến việc tổ chức thực hiện đường lối, từ đó rút ra những bài học kinh nghiệm để chỉ đạo thực tiễn. Đồng thời, giúp người học hình thành những kỹ năng cơ bản trong việc phân tích, đánh giá trên cơ sở những sự kiện, hiện tượng và bài học kinh nghiệm trong quá trình lãnh đạo cách mạng của Đảng Cộng sản Việt Nam.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{6. 865006 -- Pháp luật đại cương (2TC)}\par\nobreak\smallskip
+Giới thiệu những vấn đề cơ bản về nhà nước: nguồn gốc nhà nước, chức năng, bản chất; về Nhà nước cộng hoà XHCN Việt Nam, bộ máy Nhà nước CHXHCN Việt Nam.
+
+Nghiên cứu những nội dung cơ bản về pháp luật như nguồn gốc, bản chất, chức năng, hình thức pháp luật và hệ thống pháp luật Việt Nam, vi phạm pháp luật và trách nhiệm pháp lý.
+
+Trang bị một số kiến thức về các ngành luật cơ bản trong hệ thống pháp luật Việt Nam như: Luật Hiến pháp, Luật Hình sự, Luật Hành chính, Luật Dân sự, Luật Thương mại, Luật Lao động, Luật Hôn nhân và Gia đình, Luật Tố tụng hình sự, Luật Tố tụng hành chính và Luật Tố tụng dân sự và về pháp luật phòng chống tham nhũng.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{7. 866401 -- Tiếng Anh 1 (3TC)}\par\nobreak\smallskip
+Học phần Tiếng Anh 1 là học phần bắt buộc thuộc nhóm môn chung cấp độ 1, được giảng dạy cho sinh viên hệ đại học chính quy đang học tại các khoa trong nhà trường (ngoại trừ sinh viên ngành Ngôn ngữ Anh, Sư phạm Tiếng Anh, Quốc tế học, Công nghệ thông tin CLC). Học phần được thiết kế theo định hướng giúp sinh viên nâng cao trình độ tiếng Anh từ sơ cấp lên tiền trung cấp (từ Bậc 2 đến cận Bậc 3 theo khung NLNN 6 bậc dùng cho VN). Học phần trang bị cho sinh viên những kiến thức cơ bản về ngôn ngữ tiếng Anh liên quan đến các chủ đề thông thường trong giao tiếp và những kiến thức về văn hóa các nước nói tiếng Anh. Học phần hướng dẫn và rèn luyện sinh viên các kỹ năng sử dụng tiếng Anh gồm kỹ năng nghe, nói, đọc, viết và những thủ thuật giải quyết các bài tập về kỹ năng sử dụng tiếng Anh trong các bài thi đánh giá năng lực tiếng Anh.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{8. 866402 -- Tiếng Anh 2 (3TC)}\par\nobreak\smallskip
+Học phần Tiếng Anh 2 là học phần bắt buộc thuộc nhóm môn chung cấp độ 1, được giảng dạy cho sinh viên hệ đại học chính quy đang học tại các khoa trong nhà trường (ngoại trừ sinh viên ngành Ngôn ngữ Anh, Sư phạm Tiếng Anh, Quốc tế học, Công nghệ thông tin CLC). Học phần được thiết kế nhằm tiếp tục giúp sinh viên đạt trình độ tiếng Anh tiền trung cấp (cận Bậc 3 theo khung NLNN 6 bậc dùng cho VN). Học phần trang bị cho sinh viên những kiến thức cơ bản về ngôn ngữ tiếng Anh liên quan đến các chủ đề giao tiếp đa dạng và những kiến thức về văn hóa, xã hội các nước nói tiếng Anh. Học phần hướng dẫn và rèn luyện sinh viên các kỹ năng sử dụng tiếng Anh gồm kỹ năng nghe, nói, đọc, viết và những thủ thuật giải quyết các bài tập về kỹ năng sử dụng tiếng Anh trong các bài thi đánh giá năng lực tiếng Anh.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{9. 866403 -- Tiếng Anh 3 (3TC)}\par\nobreak\smallskip
+Học phần Tiếng Anh 3 là học phần bắt buộc thuộc nhóm môn chung cấp độ 1, được giảng dạy cho sinh viên hệ đại học chính quy đang học tại các khoa trong nhà trường (ngoại trừ sinh viên ngành Ngôn ngữ Anh, Sư phạm Tiếng Anh, Quốc tế học, Công nghệ thông tin CLC). Học phần được thiết kế theo định hướng giúp sinh viên đạt trình độ tiếng Anh trung cấp (Bậc 3 theo khung NLNN 6 bậc dùng cho VN). Học phần trang bị cho sinh viên những kiến thức về ngôn ngữ tiếng Anh ở bậc trung cấp và những kiến thức về văn hóa các nước nói tiếng Anh. Học phần hướng dẫn và rèn luyện sinh viên các kỹ năng sử dụng tiếng Anh gồm kỹ năng nghe, nói, đọc, viết và những thủ thuật giải quyết các bài tập về kỹ năng sử dụng tiếng Anh trong các bài thi đánh giá năng lực tiếng Anh. Sau khi kết thúc học phần này, sinh viên có thể tiếp tục giai đoạn chuẩn bị cho các kỳ thi đánh giá năng lực tiếng Anh tương đương bậc 3 theo quy định.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{10. 862101 -- Giáo dục thể chất 1 (1TC)}\par\nobreak\smallskip
+Chạy cự ly trung bình (Nam: 1.500m; Nữ: 800m) là nội dung bắt buộc thuộc chương trình Giáo dục thể chất 1 dành cho sinh viên chính qui tại Trường Đại học Sài Gòn. Ở nội dung này, sinh viên được trang bị các kiến thức về môn Điền kinh, được hướng dẫn thực hành kỹ thuật và phương pháp chạy cự ly trung bình. Từ đó, sinh viên tập luyện và thi kết thúc học phần.
+
+Ngoài ra, sinh viên được hướng dẫn các bài tập bổ trợ nhằm rèn luyện các tố chất thể lực chung, thể lực chuyên môn. Giới thiệu về các hoạt động Thể dục Thể thao trong học đường, chấn thương Thể thao, vệ sinh học Thể dục Thể thao, an toàn trong tập luyện và thi đấu Thể dục Thể thao.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{11. 862406 -- Giáo dục quốc phòng an ninh I (3TC)}\par\nobreak\smallskip
+Học phần I: Đường lối quốc phòng và an ninh của Đảng Cộng sản Việt Nam nhằm trang bị cho sinh viên những quan điểm cơ bản của chủ nghĩa Mác -- Lênin, tư tưởng Hồ Chí Minh về chiến tranh, quân đội và bảo vệ Tổ quốc; quán triệt quan điểm của Đảng về xây dựng nền Quốc phòng toàn dân -- an ninh nhân dân; xây dựng lực lượng vũ trang nhân dân; tiến hành chiến tranh nhân dân bảo vệ Tổ quốc Việt Nam XHCN. Những hiểu biết về lịch sử nghệ thuật đánh giặc của ông cha ta và nghệ thuật quân sự Việt Nam từ khi có Đảng, các nội dung về xây dựng và bảo vệ chủ quyền biển đảo; xây dựng phong trào toàn dân bảo vệ an ninh Tổ quốc và những vấn đề cơ bản về an ninh quốc gia, trật tự an toàn xã hội.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{12. 862407 -- Giáo dục quốc phòng an ninh II (2TC)}\par\nobreak\smallskip
+Học phần II: Công tác quốc phòng và an ninh giúp cho sinh viên nhận thức được âm mưu thủ đoạn của các thế lực thù địch đối với cách mạng Việt Nam trong chiến lược ``Diễn biến hòa bình'', bạo loạn lật đổ; đấu tranh phòng chống địch lợi dụng vấn đề dân tộc và tôn giáo chống phá cách mạng Việt Nam. Trang bị cho sinh viên kiến thức cơ bản về phòng chống vi phạm pháp luật về bảo vệ môi trường; về bảo đảm trật tự an toàn giao thông, về tội phạm xâm hại danh dự, nhân phẩm người khác; về vi phạm pháp luật trên không gian mạng và các mối đe dọa an ninh phi truyền thống ở Việt Nam.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{13. 862408 -- Giáo dục quốc phòng an ninh III (2TC)}\par\nobreak\smallskip
+Học phần III: Quân sự chung nhằm trang bị cho sinh viên kiến thức chung về quân sự: chế độ sinh hoạt, học tập công tác ngày tuần; các chế độ nề nếp chính quy, bố trí trật tự nội vụ trong doanh trại; điều lệnh đội ngũ từng người có súng; đội ngũ đơn vị; sử dụng bản đồ địa hình quân sự; phòng chống địch tiến công bằng vũ khí công nghệ cao; ba môn quân sự phối hợp; hiểu biết chung về các quân, binh chủng trong quân đội nhân dân Việt Nam.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{14. 862409 -- Giáo dục quốc phòng an ninh IV (4TC)}\par\nobreak\smallskip
+Học phần IV: Kỹ thuật chiến đấu bộ binh và chiến thuật nhằm trang bị cho sinh viên hiểu biết và sử dụng được một số loại phương tiện, vũ khí thông thường; có kiến thức về chiến thuật bộ binh; biết cách sử dụng một số loại lựu đạn và làm nhiệm vụ canh gác (cảnh giới).
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{15. BOBA11 -- Bóng bàn 1 (1TC)}\par\nobreak\smallskip
+Môn học giúp sinh viên nắm kiến thức cơ bản về lịch sử hình thành và phát triển môn Bóng bàn; sinh viên được làm quen với cách cầm vợt, cảm giác bóng; hướng dẫn thực hành kỹ thuật cơ bản: Líp bóng, gò bóng, giao bóng xoáy lên và xoáy xuống nhằm có kỹ năng Bóng bàn cơ bản; nắm được luật Bóng bàn và biết thi đấu. Từ đó, góp phần cải thiện các kỹ năng và năng lực thể chất, rèn luyện sức khỏe và đem lại niềm vui cho sinh viên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{16. BODA11 -- Bóng đá 1 (1TC)}\par\nobreak\smallskip
+Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất, chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+
+Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn bóng đá như: luật thi đấu, kỹ thuật, chiến thuật cơ bản của bóng đá.
+
+Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{17. BOCHI11 -- Bóng chuyền 1 (1TC)}\par\nobreak\smallskip
+Sinh viên được trang bị kiến thức về bóng chuyền : lịch sử hình thành và phát triển; thực hành kĩ năng ở mức độ cơ bản : chuyền bóng, đệm bóng, phát bóng. Thông qua các buổi tập, sinh viên nắm được một số điều luật thi đấu cơ bản (điều 1,2,3,4 ) và chương (chương 4, 6, 7) , tránh được một số lỗi cơ bản.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{18. BORO11 -- Bóng rổ 1 (1TC)}\par\nobreak\smallskip
+- Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất Trường Đại học Sài Gòn, là một môn thể thao đồng đội mang tính đối kháng trực tiếp, có tính tổ chức, kỷ luật cao.
+
+- Học phần này giúp sinh viên chuẩn bị đầy đủ thể lực, có thêm kiến thức, kỹ năng cơ bản của môn Bóng rổ. Thông qua học phần giúp sinh viên có thể hiểu được tác dụng môn Bóng rổ qua đó tập luyện và nâng cao sức khỏe phục vụ cho học tập hàng ngày.
+
+- Sinh viên được trang bị các kỹ thuật như: Tại chỗ ném rổ 1 tay trên cao, kỹ thuật dẫn bóng 2 bước lên rổ, ném rổ một tay trên vai, chuyền bắt bóng, dẫn bóng, ném rổ, các bước di chuyển không bóng của môn Bóng rổ, tại chỗ chuyền và bắt bóng bằng 2 tay trước ngực.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{19. CALO11 -- Cầu lông 1 (1TC)}\par\nobreak\smallskip
+Học phần Cầu lông 1 (CALO11) nằm trong phần tự chọn của môn học Giáo dục thể chất. Học phần này trang bị cho sinh viên kiến thức: Lịch sử ra đời và phát triển môn Cầu lông, tác dụng của việc tập luyện và thi đấu môn Cầu lông, một số điều luật thi đấu Cầu lông, phương pháp, nguyên tắc tập luyện kỹ thuật Cầu lông. Trang bị cho sinh viên kỹ năng: Kỹ thuật giao cầu thuận tay, giao cầu trái tay, đánh cầu bên phải, trái thấp tay, đánh cầu cao sâu thuận tay, đập cầu, chiến thuật cơ bản của môn Cầu lông trong tập luyện và thi đấu. Học phần này là tiền đề để giảng dạy và học tập học phần Cầu lông 2 (CALO12).
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{20. BOBA12 -- Bóng bàn 2 (1TC)}\par\nobreak\smallskip
+Môn học giúp cho người học có kiến thức về kỹ thuật và luật thi đấu nhằm có kỹ năng Bóng bàn về kỹ thuật vụt bóng, gò bóng, bạt bóng, có sự hiểu biết chính xác về luật thi đấu Bóng bàn. Ngoài ra, môn học còn nhằm góp phần rèn luyện thân thể, tăng cường thể chất cho sinh viên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{21. BODA12 -- Bóng đá 2 (1TC)}\par\nobreak\smallskip
+- Bóng đá là môn học trong học phần tự chọn của chương trình Giáo dục thể chất, chương trình học bắt buộc đối với sinh viên, mang tính điều kiện đủ khi xét tốt nghiệp.
+
+- Bóng đá là một môn thể thao đối kháng mang tính tập thể, có tính tổ chức, kỷ luật cao. Môn học trang bị cho người học kiến thức chung về môn Bóng đá như: Luật thi đấu, kỹ thuật, chiến thuật cơ bản của Bóng đá và Bóng đá Futsal (Bóng đá 5 \textit{người}).
+
+- Ngoài ra, môn học cũng đáp ứng cho người học khối lượng tập luyện đủ để duy trì và phát triển nền tảng thể lực bằng các bài tập bổ trợ thể lực, cũng như các bài tập mang tính chuyên môn sâu.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{22. BOCHI12 -- Bóng chuyền 2 (1TC)}\par\nobreak\smallskip
+Sinh viên được trang bị kiến thức lịch sử hình thành và phát triển môn bóng chuyền; thực hành nâng cao các kỹ năng : chuyền hai, đệm bóng từ khu sau, phát bóng điều chỉnh.Thông qua các buổi đấu tập, sinh viên nắm được một số hoạt động thi đấu cơ bản nhất, tránh được một số lỗi cơ bản.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{23. BORO12 -- Bóng rổ 2 (1TC)}\par\nobreak\smallskip
+- Bóng rổ là môn học trong học phần tự chọn của chương trình Giáo dục Thể chất Trường Đại học Sài Gòn, là một môn thể thao đồng đội mang tính đối kháng trực tiếp, có tính tổ chức, kỷ luật cao.
+
+- Học phần này giúp sinh viên chuẩn bị đầy đủ thể lực, có thêm kiến thức, kỹ năng cơ bản của môn Bóng rổ. Thông qua học phần giúp sinh viên có thể hiểu được những kỹ thuật cơ bản: Chuyền bắt bóng, dẫn bóng, ném rổ, kỹ thuật đột phá, khống chế bóng, cản phá, phòng thủ, các kỹ năng vận động của môn Bóng rổ, chiến thuật tấn công, phòng thủ.
+
+- Ngoài các kỹ thuật sinh viên hiểu được các điều luật thi đấu, phương pháp tổ chức thi đấu, trọng tài, khái quát nguồn gốc, tác dụng và phương pháp tập luyện môn Bóng rổ.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{24. CALO12 -- Cầu lông 2 (1TC)}\par\nobreak\smallskip
+Sau khi học xong học phần Cầu lông 2 (CALO12) sinh viên biết được phương pháp tổ chức thi đấu môn Cầu lông, một số luật thi đấu môn Cầu lông, ôn tập củng cố các kỹ thuật Cầu lông cơ bản, học mới các kỹ thuật Cầu lông nâng cao để sinh viên có điều kiện rèn luyện thân thể, duy trì, tăng cường thể lực nhằm học tập tốt và công tác tốt sau này.
+
+\par\medskip\textbf{II. Khối kiến thức giáo dục chuyên nghiệp}\par\nobreak\smallskip
+\textbf{Kiến thức cơ sở của ngành}\par\nobreak\smallskip
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{25. 815412 -- Phương pháp nghiên cứu khoa học ngành Giáo dục Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần có ý nghĩa lý luận và thực tiễn, góp phần phát triển nghiên cứu khoa học ngành Giáo dục Tiểu học. Học phần trang bị cho người học những tri thức cơ bản về phương pháp nghiên cứu khoa học nói chung và các vấn đề về nghiên cứu khoa học ngành Giáo dục Tiểu học nói riêng. Từ đó, giúp người học nắm vững các phương pháp nghiên cứu, chủ động lựa chọn đề tài và phương pháp nghiên cứu phù hợp với đối tượng, mục đích, yêu cầu và nhiệm vụ nghiên cứu khoa học. Học phần bao gồm những nội dung chính: khái lược về khoa học, phương pháp nghiên cứu khoa học và hoạt động nghiên cứu khoa học; các phương diện nghiên cứu ngành Giáo dục Tiểu học; ứng dụng phương pháp nghiên cứu khoa học giáo dục trong nghiên cứu khoa học ngành Giáo dục Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{26. 863005 -- Giáo dục học đại cương (2TC)}\par\nobreak\smallskip
+Giáo dục học là một môn khoa học nghiên cứu quá trình giáo dục con người. Cụ thể, Giáo dục học nghiên cứu bản chất, quy luật của hoạt động giáo dục, những con đường, cách thức giáo dục có hiệu quả để nâng cao chất lượng giáo dục và đào tạo con người đáp ứng yêu cầu của xã hội và thực tiễn giáo dục. Giáo dục học đại cương là học phần cung cấp những hiểu biết cơ bản nhất về giáo dục học.
+
+Đối với các ngành sư phạm - đào tạo giáo viên tương lai, học phần Giáo dục học đại cương là học phần cốt lõi, nền tảng. Thông qua học phần, người học lĩnh hội những tri thức cơ bản về hoạt động giáo dục, về hoạt động sư phạm của giáo viên, những yêu cầu về nhân cách của giáo viên... Trên cơ sở này, người học vận dụng nhằm nâng cao trách nhiệm nghề nghiệp, tác phong sư phạm và phát triển các năng lực sư phạm trong tương lai.
+
+Nội dung học phần gồm 5 chương đề cập đến những vấn đề chung của Giáo dục học bao gồm: Một số vấn đề chung (Giáo dục là một hiện tượng đặc trưng của xã hội loài người; Giáo dục học là một khoa học; Hệ thống các khoa học về giáo dục và mối quan hệ với khoa học khác; Giáo dục thế giới và định hướng phát triển giáo dục Việt Nam thế kỷ XXI); Giáo dục và sự phát triển nhân cách; Hệ thống giáo dục quốc dân Việt Nam; Mục tiêu và nguyên lí giáo dục; Nhà giáo và nhà trường
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{27. 815502 -- Giáo dục văn hóa trong dạy học Tiếng Việt ở trường Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức cơ sở ngành, là học phần bắt buộc góp phần hình thành ý thức tích hợp giáo dục văn hóa cho học sinh trong các hoạt động dạy học Tiếng Việt ở trường Tiểu học. Học phần bao gồm các nội dung: mối quan hệ giữa văn học và văn hóa; sự cần thiết và hiệu quả của việc truyền thụ văn hoá trong hoạt động dạy học Tiếng Việt ở Tiểu học; cách khai thác các giá trị văn hóa trong văn bản văn học thuộc sách Tiếng Việt Tiểu học; lồng ghép nội dung giáo dục văn hóa trong các hoạt động dạy học Tiếng Việt ở trường Tiểu học như dạy học Đọc, dạy học Kể, dạy học Viết.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{28. 815501 -- Tâm lí học Tiểu học (3TC)}\par\nobreak\smallskip
+Học phần cung cấp cho người học những kiến thức chung, kiến thức cơ bản về Tâm lý học đại cương, Tâm lý học lứa tuổi tiểu học, Tâm lý học sư phạm và Tư vấn tâm lý học đường. Qua đó, chuẩn bị cho người học những kiến thức, năng lực sư phạm và năng lực tự chủ, tự chịu trách nhiệm cần thiết cho việc tương tác với học sinh trong công tác dạy học và giáo dục.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{29. 863013 -- Công tác đội TNTP HCM (1TC)}\par\nobreak\smallskip
+Học phần trang bị cho sinh viên những kiến thức cơ bản mang tính lý luận và thực hành về Công tác Đội Thiếu niên Tiền phong Hồ Chí Minh, những kiến thức về đường lối quan điểm của Đảng và chính sách của nhà nước trong công tác bảo vệ, chăm sóc và giáo dục trẻ em, để vận dụng vào tổ chức các hoạt động Đội tại các trường phổ thông, tạo sự phong phú về nội dung, đa dạng về hình thức, đảm bảo tính định hướng chính trị xã hội trong công tác giáo dục.
+
+Nội dung học phần gồm 5 chương bao gồm: Những vấn đề chung về Công tác Đội TNTPHCM như mục đích, tính chất, nhiệm vụ của Thiếu niên Tiền Phong Hồ Chí Minh; Các nguyên tắc và phương pháp hoạt động của tổ chức Đội Thiếu niên Tiền Phong Hồ Chí Minh; Nội dung, hình thức Công tác Đội và Phụ trách Đội Thiếu niên Tiền Phong Hồ Chí Minh; Nghi thức và nghi lễ Đội; Kĩ năng truyền tin và đánh trống Đội; Kĩ năng thiết kế hoạt động Đội; Kĩ năng tổ chức trò chơi và múa hát tập thể cho Thiếu nhi.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{30. 815022 -- Sinh lí trẻ em lứa tuổi Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần này thuộc khối kiến thức cơ sở ngành trong chương trình đào tạo sinh viên ngành giáo dục Tiểu học trình độ đại học. Về mặt lý luận, học phần này là nền tảng để người học có thể tiếp thu các kiến thức của các học phần về tâm lý học, giáo dục học học và phương pháp dạy học. Về mặt thực tiễn học phần trang bị cho người học những hiểu biết về cấu tạo và hoạt động của các hệ cơ quan, các cơ quan có trong cơ thể người nói chung và những đặc điểm khác biệt ở cơ thể trẻ em, đặc biệt là lứa tuổi Tiểu học để có thể vận dụng vào giảng dạy, chăm sóc, giáo dục học sinh tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{31. 863011 -- Quản lí hành chính nhà nước và quản lý ngành Giáo dục -- Đào tạo (Tiểu học) (2TC)}\par\nobreak\smallskip
+Học phần Quản lý hành chính Nhà nước và quản lý ngành Giáo dục -- Đào tạo (Giáo dục Tiểu học) là một học phần quan trọng, có ý nghĩa thiết thực đối với sinh viên sư phạm. Nó được xem như một nội dung không thể thiếu trong chương trình đào tạo sinh viên ngành Sư phạm, giúp sinh viên nhận thức rõ về nhiệm vụ, chức trách của một viên chức ngành giáo dục, từ đó phấn đấu để trở thành nhà giáo giỏi trong tương lai. Học phần này sẽ cung cấp cho sinh viên sư phạm những kiến thức cơ bản về Nhà nước và quản lý hành chính Nhà nước; những nội dung cơ bản của Luật cán bộ, công chức, Luật viên chức, Luật giáo dục và Luật trẻ em; các đường lối, quan điểm của Đảng và Nhà nước về giáo dục và đào tạo; Điều lệ nhà trường và những quy chế, quy định của Bộ Giáo dục -- Đào tạo đối với giáo dục Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{32. 815059 -- Đại cương văn học Việt Nam (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức cơ sở ngành, trang bị cho người học những kiến thức cơ bản, toàn diện, có hệ thống về văn học Việt Nam từ văn học dân gian đến văn học viết. Học phần bao gồm các nội dung: khái niệm, đặc trưng của văn học dân gian; nội dung, nghệ thuật các thể loại văn học dân gian; các giai đoạn phát triển, thành tựu văn học viết Việt Nam và một số tác phẩm tiêu biểu trong chương trình Tiếng Việt ở Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{33. 815103 -- Ứng dụng xác suất thống kê ở trường Tiểu học (2TC)}\par\nobreak\smallskip
+Xác suất thống kê là một lĩnh vực quan trọng của toán học, nó có nhiều ứng dụng sâu sắc trong rất nhiều vấn đề của toán học và thực tiễn. Đặc biệt, các ứng dụng của xác suất thống kê có thể tìm thấy rất nhiều trong kinh tế, tài chính, giáo dục... Chương trình đào ngành Giáo dục Tiểu học khẳng định rằng sinh viên phải nắm vững những kiến thức cơ bản về xác suất, thống kê toán và những yếu tố thống kê ở tiểu học, biết vận dụng những kiến thức xác suất thống kê vào công tác nghiên cứu và quản lí giáo dục. Vì thế, việc giảng dạy những kiến thức cơ sở về xác suất thống kê cho sinh viên ngành Giáo dục Tiểu học là cần thiết để sinh viên đạt được các yêu cầu trên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{34. 815021 -- Giáo dục môi trường (2TC)}\par\nobreak\smallskip
+Học phần thuộc nhóm môn tự chọn của khối kiến thức cơ sở ngành. Học phần cung cấp cho sinh viên những kiến thức cơ bản về môi trường và giáo dục bảo vệ môi trường trong giáo dục tiểu học, bên cạnh đó rèn luyện những kỹ năng tổ chức các hoạt động giáo dục môi trường trong nhà trường tiểu học.
+
+Nội dung học phần gồm có 2 phần. Phần 1 là ``Những vấn đề cơ bản về môi trường'' bao gồm các nội dung: Các khái niệm chung về môi trường, mối quan hệ giữa con người và môi trường; Hệ sinh thái; Tài nguyên thiên nhiên. Phần 2 là ``Giáo dục bảo vệ môi trường'' bao gồm các nội dung như Giáo dục bảo vệ môi trường trong hệ thống giáo dục quốc dân; Giáo dục bảo vệ môi trường ở trường tiểu học. Vận dụng những kiến thức trên vào giáo dục môi trường ở trường tiểu học: Tổ chức hoạt động cần thiết cho giáo dục môi trường ở trường tiểu học, sử dụng công cụ đánh giá trong giáo dục môi trường cho học sinh tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{35. 815302 -- Giáo dục kĩ năng sống cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Những vấn đề cơ bản: kĩ năng sống, giáo dục kĩ năng sống, giáo dục kĩ năng sống cho học sinh tiểu học. Vận dụng những kiến thức trên vào giáo dục kĩ năng sống cho học sinh tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{36. 815086 -- Giáo dục hòa nhập cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Một số khái niệm có liên quan, những kiến thức cơ bản về một số dạng tật thường gặp và những kĩ năng cần có khi chăm sóc, giáo dục học sinh khuyết tật học hòa nhập ở trường tiểu học cũng như cách tư vấn cho phụ huynh của các em.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{37. 815322 -- Ứng dụng công nghệ thông tin trong dạy học ở Tiểu học (2TC)}\par\nobreak\smallskip
+Ứng dụng công nghệ thông tin trong dạy học ở Tiểu học là kỹ năng không thể thiếu đối với sinh viên khoa Giáo dục Tiểu học, sinh viên không chỉ thành thạo trong việc sử dụng các sản phẩm ứng dụng của công nghệ thông tin trong dạy học ở Tiểu học mà còn phải có khả năng tự tìm hiểu các phần mềm và ứng dụng mới trong dạy học ở Tiểu học. Chương trình đào tạo ngành Giáo dục Tiểu học khẳng định rằng sinh viên phải nắm vững những kiến thức và kĩ năng sử dụng các phương tiện dạy học hiện đại trong dạy học ở Tiểu học, thành thạo các kĩ năng về ứng dụng công nghệ thông tin hỗ trợ dạy học ở Tiểu học một cách hiệu quả. Vì thế, việc giảng dạy những kiến thức và kỹ năng ứng dụng công nghệ thông tin trong dạy học ở Tiểu học là cần thiết để sinh viên đạt được các yêu cầu trên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{38. 815058 -- Lí luận văn học (2TC)}\par\nobreak\smallskip
+Lí luận văn học là học phần tự chọn thuộc khối kiến thức cơ sở của ngành. Học phần trang bị cho người học những kiến thức cơ bản, toàn diện, có hệ thống về lí luận văn học nhằm xây dựng nền tảng lí luận cho việc dạy học Văn học - Tiếng Việt ở trường Tiểu học. Học phần bao gồm các nội dung: những vấn đề chung về lí luận văn học; lí luận về tác phẩm văn học: đề tài, chủ đề, tư tưởng, nhân vật, cốt truyện, kết cấu, ngôn ngữ và thể loại văn học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{39. 815107 -- Phát triển ngôn ngữ cho học sinh Tiểu học trên bình diện trường từ vựng ngữ nghĩa (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức cơ sở ngành. Học phần giúp người học hệ thống hóa những kiến thức cơ bản và chuyên sâu về từ vựng và trường từ vựng ngữ nghĩa tiếng Việt, trang bị cho người học những cách thức ứng dụng các nguyên lí về trường từ vựng ngữ nghĩa vào dạy học tiếng Việt ở Tiểu học. Học phần bao gồm các nội dung: giản yếu về trường từ vựng; hiện tượng đồng nghĩa, từ đồng nghĩa trong tiếng Việt; dạy từ đồng nghĩa cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{40. 815305 -- Phát triển năng lực viết câu cho học sinh Tiểu học bằng phép cải biến (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức cơ sở ngành, giúp người học nắm được những kiến thức cơ bản về ngữ pháp tạo sinh và phép cải biến câu trong tiếp nhận và tạo lập ngôn bản ở Tiểu học, giúp người học nắm được các cách thức phát triển năng lực viết câu, mở rộng và thu hẹp cấu trúc câu bằng phép cải biến. Học phần bao gồm các nội dung: thực trạng năng lực viết câu của học sinh Tiểu học; những cách thức dạy học viết câu ở Tiểu học; phép cải biến câu; vận dụng các phép cải biến vào phát triển năng lực viết câu cho học sinh Tiểu học.
+
+\par\medskip\textbf{Kiến thức ngành}\par\nobreak\smallskip
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{41. 815020 -- Cơ sở Toán Tiểu học 1 (2TC)}\par\nobreak\smallskip
+Cơ sở Toán tiểu học 1 bao gồm các kiến thức về Tập hợp, Logic Toán. Cơ sở lý thuyết Tập hợp và Logic Toán là môn học đầu tiên cho học viên Sư phạm ngành Giáo dục Tiểu học, vì người học Toán cần phải hiểu thấu đáo các khái niệm, các định lý và các phép chứng minh, để từ đó vận dụng các quy tắc suy luận vào giảng dạy. Logic Toán học là sự suy luận có lý, là tư duy Logic, giúp học viên có khả năng lập luận Logic và làm việc độc lập.
+
+Các kiến thức về lý thuyết Tập hợp và Logic rất quan trọng, trong chương trình phổ thông, các kiến thức này được cung cấp từ lớp 1 đến lớp 12, từ đơn giản đến phức tạp và chuẩn xác dần. Trong chương trình đại học, chúng được mô tả theo hướng chuyên sâu, các định nghĩa được diễn giải chuẩn xác, rõ ràng, các mệnh đề và các định lý được chứng minh cụ thể và hoàn toàn không có tính áp đặt.
+
+Học phần Cơ sở Toán tiểu học 1 với giáo trình được viết nhằm phục vụ cho sinh viên ngành Giáo dục Tiểu học nên chỉ được trình bày ở mức độ tổng quát vừa phải để học viên nắm đủ các kiến thức suy luận, tư duy logic từ đó ứng dụng vào giảng dạy bậc Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{42. 815053 -- Cơ sở Toán Tiểu học 2 (2TC)}\par\nobreak\smallskip
+Cơ sở Toán tiểu học 2 bao gồm các kiến thức về Cấu trúc đại số. Cấu trúc đại số là một trong những lĩnh vực quan trọng trong toán học, nó có nhiều ứng dụng sâu sắc trong rất nhiều vấn đề của toán học và thực tiễn. Đặc biệt, làm cơ sở cho việc xây dựng và mở rộng các tập hợp số và dạy -- học toán ở tiểu học. Chương trình đào tạo ngành Giáo dục Tiểu học khẳng định rằng sinh viên phải nắm vững những kiến thức cơ bản về Phép toán hai ngôi và các tính chất; các cấu trúc cơ bản: nửa nhóm, nhóm, vành, trường. Vì thế, việc giảng dạy những kiến thức cơ sở về Cấu trúc đại số cho sinh viên ngành Giáo dục Tiểu học là cần thiết để sinh viên đạt được các yêu cầu trên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{43. 815054 -- Cơ sở Toán Tiểu học 3 (3TC)}\par\nobreak\smallskip
+Số học là môn học cần thiết cho học viên Sư phạm ngành Giáo dục Tiểu học, vì người học Toán cần phải hiểu thấu đáo các khái niệm về tập hợp số, các phép toán xây dựng trên tập hợp số.
+
+Các kiến thức về tập hợp tương đương về Bản số của một tập hợp cùng với các khái niệm về tập hữu hạn, tập vô hạn rồi từ đó xây dựng nên các khái niệm về tập số tự nhiên, tập số nguyên và cuối cùng là tập số hữu tỷ.
+
+Học phần Cơ sở Toán ở tiểu học 3 với giáo trình được viết nhằm phục vụ cho sinh viên ngành Giáo dục Tiểu học nên chỉ được trình bày ở mức độ tổng quát vừa phải để học viên nắm đủ các kiến thức suy luận, tư duy logic từ đó ứng dụng vào giảng dạy bậc Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{44. 815050 -- Tiếng Việt 1 (3TC)}\par\nobreak\smallskip
+\textit{Tiếng Việt 1} là học phần bắt buộc, thuộc khối kiến thức ngành. Học phần cung cấp những kiến thức cơ bản về lí thuyết ngôn ngữ và ngôn ngữ học; kiến thức cơ bản về ngữ âm tiếng Việt; kiến thức cơ bản về từ vựng tiếng Việt. Đây là một phần kiến thức quan trọng giúp người học giảng dạy tốt các phân môn và rèn các kĩ năng tiếng Việt tương ứng cho học sinh Tiểu học. Học phần bao gồm 3 phần chính: Những vấn đề về ngôn ngữ học đại cương; Ngữ âm học tiếng Việt hiện đại; Từ vựng học tiếng Việt.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{45. 815506 -- Tiếng Việt 2 (3TC)}\par\nobreak\smallskip
+\textit{Tiếng Việt 2} là học phần bắt buộc thuộc khối kiến thức ngành. Học phần bao gồm 3 phần: Ngữ pháp tiếng Việt; Phong cách học tiếng Việt; Ngữ dụng học. Học phần trang bị cho sinh viên những kiến thức cơ bản và nâng cao về: Ngữ pháp tiếng Việt (từ loại, cụm từ, câu, đoạn văn, văn bản); Phong cách học tiếng Việt (các phong cách chức năng ngôn ngữ, các phương tiện và biện pháp tu từ); Ngữ dụng học (các nhân tố tham gia giao tiếp, hành động ngôn ngữ, lí thuyết hội thoại). Đây là một phần kiến thức quan trọng giúp người học giảng dạy tốt môn Tiếng Việt và rèn các kĩ năng tiếng Việt cho học sinh Tiểu học.
+\needspace{4\baselineskip}
+\par\medskip\textbf{46. 815119 -- Văn học thiếu nhi (3TC)}\par\nobreak\smallskip
+Học phần bắt buộc thuộc khối kiến thức ngành, trang bị cho người học những kiến thức chuyên sâu, có hệ thống về văn học thiếu nhi Việt Nam và văn học thiếu nhi nước ngoài trong chương trình Tiểu học, nhằm giúp người học có đầy đủ kiến thức, kĩ năng dạy học các văn bản văn học thiếu nhi lồng ghép trong các hoạt động dạy học Tiếng Việt ở Tiểu học. Học phần bao gồm các nội dung: 1. Văn học thiếu nhi Việt Nam với các thể loại văn học dân gian và các thể loại, tác giả, tác phẩm văn học viết tiêu biểu; 2. Văn học thiếu nhi nước ngoài với các tác giả, tác phẩm có trong chương trình Tiếng Việt ở Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{47. 815023 -- Kiểm tra đánh giá kết quả giáo dục ở Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần ``Kiểm tra đánh giá kết quả giáo dục ở Tiểu học'' thuộc khối kiến thức ngành trong chương trình đào tạo sinh viên ngành giáo dục Tiểu học trình độ đại học. Học phần này giúp sinh viên có được những kiến thức cơ bản về kiểm tra, đánh giá ở tiểu học; hiểu mục đích và chức năng cơ bản của kiểm tra đánh giá; so sánh sự giống và khác nhau giữa đánh giá theo tiếp cận năng lực với đánh giá truyền thống; có kĩ thuật xây dựng các loại câu hỏi, bài tập đánh giá kiến thức, kĩ năng theo 4 mức độ nhận thức; có kĩ thuật đánh giá thường xuyên bằng nhận xét. Bên cạnh đó, sinh viên biết xây dựng đề thi, đề kiểm tra một cách khoa học theo bảng ma trận kiến thức.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{48. 815065 -- Cơ sở Khoa học Xã hội (2TC)}\par\nobreak\smallskip
+Học phần này cung cấp cho sinh viên một cách hệ thống những kiến thức cơ bản về Địa lý đại cương, Địa lý các châu lục và Địa Lý Việt Nam. Những tri thức này sẽ giúp SV xác định và dạy tốt các bài dạy có nội dung địa lý trong môn Tự nhiên -- xã hội, Địa lý và Lịch sử ở trường tiểu học.
+
+Cung cấp các sự kiện, nhân vật lịch sử tiêu biểu, những bước phát triển chính của lịch sử Việt Nam từ thời nguyên thủy đến nay. Từ đó người học nắm vững và giảng dạy tốt nội dung lịch sử ở tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{49. 815066 -- Cơ sở Khoa học Tự nhiên (2TC)}\par\nobreak\smallskip
+Học phần này thuộc khối kiến thức ngành trong chương trình đào tạo sinh viên ngành giáo dục Tiểu học trình độ đại học. Nội dung học phần gồm có hai nội dung Sinh học và Khoa học. Trong phần Sinh học tìm hiểu về nấm, vi khuẩn, thực vật và động vật, cùng với những kiến thức về sức khỏe, bệnh và tai nạn thường gặp ở trẻ Tiểu học. Phần Khoa học tìm hiểu về các vật chất quen thuộc trong khí quyển, trái đất và các nguồn năng lượng con người đang sử dụng. Học phần giúp sinh viên có kiến thức cơ bản để dạy học các nội dung liên quan trong môn Tự nhiên và Xã hội, Khoa học và các hoạt động giáo dục cho học sinh tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{50. 815410 -- Hoạt động Trải nghiệm (2TC)}\par\nobreak\smallskip
+Hoạt động trải nghiệm là hoạt động giáo dục do nhà giáo dục định hướng, thiết kế và hướng dẫn thực hiện, tạo cơ hội cho học sinh tiếp cận thực tế, thể nghiệm các cảm xúc tích cực, khai thác những kinh nghiệm đã có và huy động tổng hợp kiến thức, kĩ năng của các môn học để thực hiện những nhiệm vụ được giao hoặc giải quyết những vấn đề của thực tiễn đời sống nhà trường, gia đình, xã hội phù hợp với lứa tuổi; thông qua đó, chuyển hoá những kinh nghiệm đã trải qua thành tri thức mới, hiểu biết mới, kĩ năng mới góp phần phát huy tiềm năng sáng tạo và khả năng thích ứng với cuộc sống, môi trường và nghề nghiệp tương lai.
+
+Hoạt động trải nghiệm sẽ hình thành, phát triển các phẩm chất chủ yếu, năng lực chung và các năng lực đặc thù cho học sinh; nội dung hoạt động được xây dựng dựa trên các mối quan hệ của cá nhân học sinh với bản thân, với xã hội, với tự nhiên và với nghề nghiệp
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{51. 815405 -- Tổ chức hoạt động dạy học và giáo dục ở trường Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần Tổ chức hoạt động Dạy học và Giáo dục ở trường Tiểu học cung cấp cho sinh viên:
+
+- Kiến thức cơ bản về quá trình dạy học và giáo dục ở trường tiểu học; tổ chức hoạt động dạy học và giáo dục ở tiểu học; giáo viên chủ nhiệm trong việc tổ chức thực hiện các hoạt động giáo dục ở trường Tiểu học.
+
+- Vận dụng những kiến thức trên vào việc tổ chức một hoạt động dạy học và giáo dục, sinh hoạt chủ nhiệm, vận dụng linh hoạt những phương pháp dạy học và giáo dục ở trường Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{52. 815108 -- Thực tế bộ môn (1TC)}\par\nobreak\smallskip
+Học phần bắt buộc thuộc khối kiến thức ngành. Sau khi hoàn thành học phần này, sinh viên nắm được hệ thống các vấn đề như: Vị trí địa lý, một số hoạt động sản xuất kinh tế, các tầng thảm động thực vật, biết và tìm hiểu các di tích lịch sử, văn hóa, nghệ thuật của các tỉnh thành đến thực tế.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{53. 815055 -- Phương pháp dạy học Toán 1 (2TC)}\par\nobreak\smallskip
+Học phần trang bị cho SV những hiểu biết đại cương về phương pháp dạy học toán ở Tiểu học như: mục tiêu; cấu trúc nội dung chương trình Toán Tiểu học; dạy học phát triển năng lực; năng lực toán học; hệ thống các phương pháp, kỹ thuật, phương tiện dạy học cho HSTH.
+
+Thông qua học phần, SV có thể phân tích chương trình và sách giáo khoa (SGK) toán Tiểu học, tìm hiểu bài học, phân tích tình huống dạy học và vận dụng hệ thống các PPDH vào việc soạn bài, tập giảng.
+
+Sau khi học xong học phần này SV có thể hiểu được cách thức tổ chức các hoạt động dạy học toán của GV Tiểu học và có thể học tiếp học phần Phương pháp dạy học Toán 2.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{54. 815315 -- Phương pháp dạy học Toán 2 (3TC)}\par\nobreak\smallskip
+- PPDH Toán 2 là một HP có vai trò quan trọng trong chương trình đào tạo giáo viên tiểu học.
+
+- HP trang bị cho SV những hiểu biết cơ bản về phương pháp dạy học các chủ đề: số và các phép tính, hình học và đo lường, một số yếu tố thống kê và xác suất. Đó là các tuyến kiến thức chính trong chương trình Toán cấp Tiểu học.
+
+- Thông qua HP, rèn luyện cho SV biết thiết kế bài dạy, thực hiện các hoạt động dạy học trên lớp, từ đó biết tổ chức hoạt động dạy học cho HS tiểu học theo các bài học thuộc chủ đề đang học.
+
+Sau khi học xong HP, SV có khả năng đứng lớp giảng dạy cho HS tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{55. 815057 -- Phương pháp dạy học Toán 3 (3TC)}\par\nobreak\smallskip
+Giải toán có lời văn là một bộ phận không thể thiếu trong dạy học Toán ở Tiểu học. Việc dạy học giải toán có lời văn ở Tiểu học nhằm các mục đích sau:
+
+- Giúp HS hình thành, củng cố, vận dụng kiến thức, kỹ năng về toán. Đồng thời qua giải toán GV dễ dàng phát huy ưu điểm hoặc phát hiện thiếu sót về kiến thức, kĩ năng của học sinh và giúp HS phát huy ưu điểm, khắc phục nhược điểm.
+
+- Giúp HS từng bước phát triển năng lực tư duy, rèn luyện phương pháp giải toán và kỹ năng suy luận, tập dượt khả năng quan sát, phán đoán, tìm tòi.
+
+- Qua giải toán, HS rèn những đặc tính và phong cách làm việc của người lao động mới như ý chí khắc phục khó khăn, thói quen xét đoán có căn cứ, tính cẩn thận, chu đáo, làm việc có kế hoạch, có kiểm tra. Từng bước hình thành và rèn luyện thói quen và khả năng suy nghĩ độc lập, linh hoạt, khắc phục cách suy nghĩ rập khuôn, máy móc, xây dựng lòng ham thích tìm tòi, sáng tạo theo những mức độ khác nhau, phát triển khả năng trình bày và diễn đạt.
+
+Bên cạnh đó, thông qua các đề toán, có thể giáo dục HS lòng yêu nước, tinh thần hội nhập quốc tế, giới thiệu cho các em thấy được nhiều mặt của thực tế đời sống phong phú, giáo dục ý thức bảo vệ môi trường, tiết kiệm năng lượng, phát triển dân số có kế hoạch... Ngoài ra ta có thể lồng ghép những nội dung giáo dục đạo đức cho HS.
+
+Vì thế, việc trang bị cho sinh viên Khoa Giáo dục Tiểu học những hiểu biết về dạy học giải toán có lời văn, biết giải và hướng dẫn cho HS tiểu học giải được các bài toán có lời văn theo các phương pháp giải toán đặc trưng ở Tiểu học thông qua học phần PPDH Toán 3 là rất cần thiết.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{56. 815095 -- Rèn kĩ năng sử dụng Tiếng Việt (2TC)}\par\nobreak\smallskip
+\textit{Rèn kĩ năng sử dụng tiếng Việt} là học phần thuộc khối kiến thức ngành. Học phần góp phần bồi dưỡng và nâng cao khả năng sử dụng tiếng Việt cho sinh viên ngành Giáo dục Tiểu học nhằm chuẩn bị tốt cho việc dạy môn Tiếng Việt ở trường Tiểu học sau khi tốt nghiệp. Học phần bao gồm các nội dung chính: rèn luyện kĩ năng đọc; rèn luyện kĩ năng nói và nghe; rèn kĩ năng viết.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{57. 815403 -- Phương pháp dạy học Tiếng Việt 1 (3TC)}\par\nobreak\smallskip
+Học phần \textit{Phương pháp dạy học Tiếng Việt 1} thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên những hiểu biết về phương pháp và phương pháp dạy học môn Tiếng Việt, phương pháp dạy học Vần và phương pháp dạy học Đọc. Từ đó, giúp sinh viên có năng lực dạy học thông qua xây dựng kế hoạch dạy học, tổ chức dạy học và kiểm tra đánh giá môn Tiếng Việt. Học phần bao gồm các nội dung: Lí luận về phương pháp dạy học Tiếng Việt ở Tiểu học; Phương pháp dạy học Vần; Phương pháp dạy học Đọc.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{58. 815404 -- Phương pháp dạy học Tiếng Việt 2 (4TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành, trang bị cho người học những kiến thức chuyên sâu, có hệ thống về quá trình dạy học tiếng Việt ở Tiểu học gồm các kĩ năng giao tiếp cơ bản như đọc, viết, nói và nghe thông qua các bài học: tập viết, chính tả, kể chuyện, luyện từ và câu và tập làm văn. Quá trình lĩnh hội các kiến thức này dẫn người học đến việc phân tích và suy nghĩ một cách hiệu quả các kiến thức mà họ có thể mang đến cho học sinh trong giờ học tiếng Việt. Đặc biệt, việc liên hệ những phân tích trên với kiến thức về các phương pháp dạy học để xây dựng kế hoạch dạy học, triển khai dạy học, quản lí lớp học và đánh giá kết quả học tập trong các nội dung nói trên là một trọng điểm của học phần này.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{59. 815411 -- Phương pháp dạy học Tự nhiên-Xã hội (3TC)}\par\nobreak\smallskip
+Học phần Phương pháp dạy học Tự nhiên -- Xã hội (bao gồm các môn Tự nhiên và xã hội lớp 1,2,3; Khoa học, Lịch sử và Địa lí lớp 4,5) là bộ phận quan trọng chương trình đào tạo ngành giáo dục tiểu học. Học phần giúp sinh viên nắm được nội dung chương trình các môn học cũng như sử dụng các hình thức tổ chức dạy học, phương pháp dạy học phù hợp và hiệu quả trong dạy học ở tiểu học.
+
+Học phần giúp sinh viên nêu và phân tích được đặc điểm, quan điểm xây dựng chương trình, mục tiêu và nội dung các môn Tự nhiên -- Xã hội.
+
+Học phần cũng giúp sinh viên vận dụng linh hoạt các hình thức tổ chức dạy học, sử dụng các phương pháp dạy học để phát triển phẩm chất và năng lực cho học sinh. Nêu được ý nghĩa của kiểm tra đánh giá và các phương pháp kiểm tra đánh giá trong quá trình dạy học các môn Tự nhiên -- Xã hội.
+
+Học phần giúp sinh viên nắm được vai trò, ý nghĩa của đồ dùng và thiết bị dạy học trong quá trình dạy học các môn Tự nhiên xã hội. Biết phân loại các thiết bị dạy học, qua đó tự làm được một số đồ dùng dạy học đơn giản phục vụ cho thực hành giảng dạy trên lớp.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{60. 815507 -- Công nghệ và Phương pháp dạy học Công nghệ (2TC)}\par\nobreak\smallskip
+Nằm trong nhóm các học phần thuộc kiến thức ngành. Học phần cung cấp cho người học những kiến thức có thể đáp ứng cho việc dạy học môn Công nghệ ở cấp tiểu học. Nội dung học phần gồm ba phần: những lý thuyết cơ bản về công nghệ và đời sống; thủ công, kỹ thuật và PPDH Công nghệ. Nhằm cung cấp cho sinh viên những kiến thức, kỹ năng cơ bản về công nghệ và đời sống; thủ công; kỹ thuật và phương pháp dạy học phân môn Công nghệ ở trường tiểu học. Bên cạnh đó việc thực hiện các sản phẩm thủ công, kĩ thuật, thiết kế kế hoạch dạy học và tổ chức dạy học môn Công nghệ sẽ rèn luyện cho sinh viên sự khéo léo, kiên nhẫn và kĩ năng cần thiết phục vụ cho hoạt động dạy học môn Công nghệ nói riêng và các các hoạt động khác nói chung tại trường tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{61. 815104 -- Đạo đức và Phương pháp giáo dục Đạo đức (3TC)}\par\nobreak\smallskip
+Môn Đạo đức ở cấp tiểu học, giúp học sinh hình thành, phát triển ý thức và hành vi của người công dân. Thông qua các bài học đạo đức góp phần bồi dưỡng cho học sinh những phẩm chất chủ yếu và năng lực cốt lõi của người công dân, đặc biệt là tình cảm, niềm tin, nhận thức, cách ứng xử phù hợp với chuẩn mực đạo đức và quy định của pháp luật, có kĩ năng sống và bản lĩnh để học tập, làm việc, thực hiện trách nhiệm công dân.
+
+Sau khi học học phần này, sinh viên được cung cấp các kiến thức cơ bản về đạo đức và đạo đức học; Cơ sở lí luận của dạy học môn Đạo đức ở tiểu học; Hướng dẫn sử dụng các phương pháp, phương tiện và hình thức tổ chức dạy học môn Đạo đức; theo Chương trình giáo dục phổ thông mới và cách đánh giá học sinh tiểu học trong môn Đạo đức.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{62. 815504 -- Rèn luyện nghiệp vụ sư phạm (3TC)}\par\nobreak\smallskip
+Học phần Rèn luyện nghiệp vụ sư phạm thuộc khối kiến thức ngành, học phần giúp sinh viên có được những kĩ năng nghề nghiệp để dạy học các môn học ở tiểu học. Học phần bao gồm các nội dung: Rèn luyện nghiệp vụ sư phạm môn Tiếng Việt, Vận dụng phương pháp và kĩ thuật dạy học vào dạy học môn Toán, Thực hành dạy học và giáo dục.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{63. 863115 -- Thực tập sư phạm 1 (3TC)}\par\nobreak\smallskip
+Sinh viên sẽ được đến các trường tiểu học trong thời gian 4 tuần để bước đầu tìm hiểu về môi trường, đối tượng giáo dục, được xây dựng và thực hiện kế hoạch thực tập giáo dục và dạy học dưới sự hướng dẫn của các giáo viên tại trường tiểu học. Qua đó sinh viên sẽ vận dụng những tri thức và kỹ năng mà mình học được để thực hiện nhiệm vụ giáo dục và dạy học một cách độc lập, bên cạnh đó sinh viên còn rèn luyện được phẩm chất đạo đức, phong cách, lối sống phù hợp với nghề nghiệp.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{64. 863014 -- Thực tập sư phạm 2 (6TC)}\par\nobreak\smallskip
+Sinh viên sẽ được đến các trường tiểu học trong thời gian 8 tuần để tìm hiểu về môi trường, đối tượng giáo dục, được xây dựng và thực hiện kế hoạch thực tập giáo dục và dạy học dưới sự hướng dẫn của các giáo viên tại trường tiểu học. Qua đó sinh viên sẽ vận dụng những tri thức và kỹ năng mà mình học được để thực hiện nhiệm vụ giáo dục và dạy học một cách độc lập, bên cạnh đó sinh viên còn rèn luyện được phẩm chất đạo đức, phong cách, lối sống phù hợp với nghề nghiệp.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{65. 815599 -- Khóa luận tốt nghiệp (9TC)}\par\nobreak\smallskip
+Sinh viên làm khóa luận tốt nghiệp sẽ được nghiên cứu sâu hơn một nội dung nào đó trong lĩnh vực giáo dục tiểu học do chính bản thân sinh viên đề xuất và được giáo viên hướng dẫn đồng ý. Thông qua việc thực hiện khóa luận tốt nghiệp, sinh viên sẽ rèn luyện được khả năng tự học, làm quen với phương pháp nghiên cứu khoa học, qua đó phát triển kỹ năng tư duy, kỹ năng phân tích, tổng hợp, vận dụng... Khóa luận tốt nghiệp hoàn chỉnh sẽ là một sản phẩm khoa học nghiêm túc, có thể áp dụng vào thực tế công việc sau này của sinh viên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{66. 815115 -- Phát triển khả năng tư duy toán học cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Một trong những năng lực toán học mà người GV dạy Toán nào cũng cần phải hình thành và phát triển cho học sinh đó là năng lực tư duy toán học. Học phần ``Phát triển khả năng tư duy toán học cho học sinh tiểu học'' là học phần hướng tới mục tiêu đó.
+
+Học phần bao gồm các nội dung cơ bản:
+
+- Các phương pháp suy luận và tư duy trong giải toán
+
+- Các thao tác tư duy
+
+- Các loại hình tư duy.
+
+- Vận dụng các phương pháp suy luận và tư duy trong giải toán; thông qua các thao tác tư duy, các loại hình tư duy để đưa ra được các biện pháp phát triển tư duy cho học sinh trong quá trình dạy học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{67. 815503 -- Cơ sở Đại số - Hình học ở Tiểu học (3TC)}\par\nobreak\smallskip
+Đại số và Hình học là một trong những lĩnh vực quan trọng trong toán học, nó có nhiều ứng dụng sâu sắc trong rất nhiều vấn đề của toán học và thực tiễn. Đặc biệt, xác định được cơ sở nền tảng của một số khái niệm toán ở tiểu học, liên hệ và vận dụng vào việc giải các bài toán tiểu học có liên quan. Chương trình đào tạo ngành Giáo dục Tiểu học khẳng định rằng sinh viên phải nắm vững những kiến thức cơ bản về yếu tố đại số như Đa thức; Phương trình - hệ phương trình; bất đẳng thức - bất phương trình. Đối với yếu tố hình học, các khái niệm về điểm, đoạn thẳng, đường thẳng được giới thiệu giúp học sinh Tiểu học nắm được các kiến thức cơ bản về Hình học. Vì thế, việc giảng dạy những kiến thức cơ sở về đại số và hình học cho sinh viên ngành Giáo dục Tiểu học là cần thiết để sinh viên đạt được các yêu cầu trên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{68. 815406 -- Phát triển năng lực toán học cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Nhằm đáp ứng yêu cầu đổi mới dạy học theo định hướng phát triển phẩm chất và năng lực của học sinh, học phần \textit{Phát triển năng lực toán học cho học sinh tiểu học} được xây dựng và đưa vào chương trình đào tạo sinh viên ngành Giáo dục tiểu học.
+
+Để giúp sinh viên có thể vận dụng tốt vào thực tiễn dạy học, đáp ứng yêu cầu đổi mới dạy học Chương trình giáo dục phổ thông năm 2018, học phần đề cập đến các năng lực toán học, cách thiết kế và tổ chức các hoạt động để giúp học sinh phát triển được các năng lực toán học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{69. 815111 -- Phương pháp bồi dưỡng học sinh có năng khiếu Toán (2TC)}\par\nobreak\smallskip
+Học phần Phương pháp bồi dưỡng HS có năng khiếu Toán ở tiểu học nhằm giúp HS:
+
+- Củng cố vững chắc các kiến thức toán học cấp tiểu học, hướng dẫn HS biết cách phát hiện và giải quyết vấn đề theo con đường nhanh nhất, hợp lý nhất, làm cơ sở để học tốt môn Toán ở các cấp học sau.
+
+- Rèn cho HS kỹ năng tính toán, kỹ năng giải toán, đặc biệt là khả năng vận dụng một cách linh hoạt các kiến thức toán học đã học để giải quyết các vấn đề có tính phức tạp hơn.
+
+- Phát triển năng lực tư duy, đặc biệt là năng lực khái quát hóa, trừu tượng hóa, trí tưởng tượng không gian...Phát huy tính linh hoạt, độc lập và sáng tạo của trí tuệ HS.
+
+- Tạo niềm tin và hứng thú học tập cho HS.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{70. 815109 -- Thi pháp trong văn học thiếu nhi (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành, trang bị cho người học kiến thức cơ bản về thi pháp học nhằm tăng cường nền tảng lí thuyết cho việc cảm thụ, phân tích, giảng dạy tác phẩm văn học một cách sâu sắc, hiệu quả. Học phần gồm các nội dung: những vấn đề chung của thi pháp học, thi pháp văn học; các phạm trù cơ bản của thi pháp học; thi pháp của các thể loại văn học dân gian và thi pháp văn học viết dành cho thiếu nhi.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{71. 815110 -- Phương pháp bồi dưỡng học sinh có năng khiếu Tiếng Việt (2TC)}\par\nobreak\smallskip
+\textit{Phương pháp bồi dưỡng học sinh có năng khiếu tiếng Việt} thuộc khối kiến thức ngành. Học phần bao gồm các nội dung: tầm quan trọng của việc bồi dưỡng học sinh có năng khiếu tiếng Việt ở Tiểu học; cách phát hiện học sinh giỏi và học sinh có năng khiếu tiếng Việt ở Tiểu học và vấn đề bồi dưỡng học sinh giỏi, học sinh có năng khiếu tiếng Việt ở Tiểu học; hướng dẫn cách thiết kế bài tập, đề thi học sinh giỏi và lập đáp án, biểu điểm theo đúng yêu cầu đề thi học sinh giỏi môn Tiếng Việt ở Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{72. 815114 -- Vận dụng ngữ pháp văn bản vào dạy học Tập làm văn cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+\textit{Vận dụng ngữ pháp văn bản vào dạy học Tập làm văn cho học sinh Tiểu học} là phần tự chọn thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên những kiến thức cơ bản và nâng cao về ngữ pháp văn bản và ứng dụng kiến thức ngữ pháp văn bản vào việc luyện tập làm văn cho học sinh Tiểu học. Học phần bao gồm các nội dung: giản yếu về ngữ pháp văn bản; ứng dụng ngữ pháp văn bản vào dạy học tập làm văn ở Tiểu học; ứng dụng ngữ pháp văn bản vào việc xây dựng hệ thống bài tập rèn kĩ năng luyện viết bài văn, đoạn văn.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{73. 815087 -- Bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành, trang bị hệ thống kiến thức về cảm thụ văn học và bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học, giúp người học có ý thức tích hợp bồi dưỡng năng lực cảm thụ văn học trong các hoạt động dạy học Tiếng Việt ở Tiểu học. Học phần bao gồm các nội dung: khái quát về cảm thụ văn học và bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học; các phương pháp, biện pháp bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học; bồi dưỡng năng lực cảm thụ văn học cho học sinh Tiểu học trong các hoạt động dạy học Tiếng Việt như dạy học Đọc, dạy học Kể, dạy học Viết.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{74. 815510 -- Phát triển năng lực dạy học môn Tiếng Việt ở Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần \textit{Phát triển năng lực dạy học Tiếng Việt ở Tiểu học} thuộc khối kiến thức ngành. Học phần giới thiệu một số vấn đề lí thuyết về năng lực, phát triển năng lực, dạy học tiếp cận năng lực; phương pháp tổ chức dạy học phát triển năng lực; kiểm tra đánh giá trong giáo dục nói chung và giáo dục phổ thông nói riêng. Ngoài ra, học phần còn giới thiệu quy trình tổ chức dạy học một số chủ đề, cụ thể hoá việc vận dụng tiếp cận phát triển năng lực học sinh trong lựa chọn, triển khai phương pháp dạy học, kiểm tra đánh giá kết quả học tập của học sinh.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{75. 815079 -- Từ Hán Việt (2TC)}\par\nobreak\smallskip
+Từ Hán Việt là học phần tự chọn thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên những kiến thức cơ bản về từ Hán Việt -- lớp từ có số lượng rất lớn và quan trọng trong kho từ vựng tiếng Việt và giao tiếp. Sau khi hoàn tất học phần, sinh viên có khả năng ứng dụng những kiến thức về từ Hán Việt, nội dung và phương pháp dạy từ Hán Việt vào công tác dạy học tiếng Việt ở Tiểu học và nghiên cứu sau này. Học phần bao gồm các nội dung: khái niệm, quá trình hình thành và vai trò của từ Hán Việt trong hệ thống từ vựng tiếng Việt; đặc điểm cấu tạo và ngữ nghĩa của từ Hán Việt; giá trị của từ Hán Việt; dạy học từ Hán Việt cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{76. 815314 -- Dạy từ Hán Việt cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+\textit{Dạy từ Hán Việt cho học sinh Tiểu học} là học phần tự chọn thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên những kiến thức cơ bản về từ Hán Việt; nội dung, phương pháp dạy học từ Hán Việt ở Tiểu học nhằm hình thành năng lực phát hiện và giải quyết các vấn đề về từ Hán Việt và phương pháp dạy học từ Hán Việt. Học phần bao gồm các nội dung: cấu tạo từ Hán Việt và khả năng hoạt động của các yếu tố Hán Việt; ngữ nghĩa và sắc thái phong cách của từ Hán Việt; nhận diện và sử dụng từ Hán Việt; nội dung, chương trình dạy học từ Hán Việt ở Tiểu học; một số định hướng giảng dạy từ Hán Việt cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{77. 815409 -- Dạy thành ngữ, tục ngữ cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành, trang bị cho sinh viên những kiến thức cơ bản về thành ngữ, tục ngữ trong hệ thống ngôn ngữ tiếng Việt và hoạt động giao tiếp. Sau khi hoàn thành học phần, sinh viên có khả năng ứng dụng những nội dung kiến thức và phương pháp dạy học thành ngữ, tục ngữ tiếng Việt vào dạy học ở Tiểu học cũng như nghiên cứu khoa học giáo dục trong tương lai. Học phần bao gồm những nội dung: khái quát về thành ngữ và tục ngữ; đặc điểm nhận thức và tâm lí của học sinh Tiểu học trong việc tiếp nhận thành ngữ, tục ngữ; các hình thức và phương pháp dạy học thành ngữ, tục ngữ cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{78. 815408 -- Giáo dục giới tính cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc nhóm kiến thức ngành, bắt buộc. Học phần này giúp trang bị cho sinh viên những kiến thức cơ bản về giới tính, sức khỏe sinh sản tuổi vị thành niên, những vấn đề về giới tính và bình đẳng giới trong xã hội ngày nay. Bên cạnh đó hướng dẫn cho sinh viên biết cách thiết kế, tổ chức những hoạt động dạy học có tích hợp nội dung giáo dục giới tính trong trường tiểu học để vận dụng vào công tác giảng dạy sau này của các em. Nội dung của học phần đề cập đến những vấn đề lí thuyết như sinh lý sinh dục ở người; khái niệm về giới, giới tính; vai trò của giới, bình đẳng giới, phòng tránh xâm hại... và những hình thức, phương pháp giáo dục giới tính cho trẻ em lứa tuổi tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{79. 815326 -- Dạy học tích hợp trong các môn Tự nhiên xã hội (2TC)}\par\nobreak\smallskip
+Học phần dạy học tích hợp trong các môn Tự nhiên -- Xã hội là bộ phận quan trọng chương trình đào tạo ngành giáo dục tiểu học. Học phần giúp sinh viên nắm được quan điểm tích hợp trong xây dựng chương trình các môn Tự nhiên -- Xã hội trong dạy học ở tiểu học.
+
+Cung cấp cho người học những kiến thức về lí luận và thực tiễn trong dạy học tích hợp. Giúp người học biết vai trò, quy trình, các mô hình tích hợp và ý nghĩa sư phạm của dạy học tích hợp trong các môn Tự nhiên -- Xã hội và trong chương trình tiểu học
+
+Học phần giúp người học kết nối kiến thức, kỹ năng các môn Tự nhiên -- Xã hội. Thiết kế hoạch dạy học tích hợp quá trình dạy học các môn Tự nhiên và xã hội, Khoa học, Lịch sử và Địa lý ở trường tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{80. 815112 -- Cơ sở Đại số ở Tiểu học (2TC)}\par\nobreak\smallskip
+Đại số là một trong những lĩnh vực quan trọng trong toán học, nó có nhiều ứng dụng sâu sắc trong rất nhiều vấn đề của toán học và thực tiễn. Đặc biệt, xác định được cơ sở nền tảng của một số khái niệm toán ở tiểu học, liên hệ và vận dụng vào việc giải các bài toán tiểu học có liên quan. Chương trình đào tạo ngành Giáo dục Tiểu học khẳng định rằng sinh viên phải nắm vững những kiến thức cơ bản về Đa thức -- Phân thức hữu tỷ; Phương trình - hệ phương trình; bất đẳng thức - bất phương trình. Vì thế, việc giảng dạy những kiến thức cơ sở về đại số cho sinh viên ngành Giáo dục Tiểu học là cần thiết để sinh viên đạt được các yêu cầu trên.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{81. 815505 -- Giáo dục STEM ở Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần Giáo dục STEM ở Tiểu học là mô hình giáo dục hiện đại trang bị cho học sinh những kiến thức và kỹ năng có liên quan đến bốn lĩnh vực: Khoa học, Toán học, Kỹ thuật, Công nghệ. STEM giúp học sinh được tiếp cận sớm với nền giáo dục tiên tiến và học sinh sẽ được phát triển toàn diện về trí tuệ lẫn thể chất. Học phần được thiết kế linh hoạt, phù hợp với năng lực và sự quan tâm của từng nhóm học sinh, đồng thời khuyến khích sự tò mò và sáng tạo trong quá trình học tập. Hình thành và phát triển năng lực, phẩm chất cho học sinh. Kết nối trường học với cộng đồng. Góp phần trong việc thực hiện chương trình giáo dục phổ thông mới, đảm bảo giáo dục toàn diện.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{82. 815511 -- Phát triển năng lực dạy học môn Toán ở Tiểu học (2TC)}\par\nobreak\smallskip
+Nhằm đáp ứng yêu cầu đổi mới dạy học theo định hướng phát triển phẩm chất và năng lực của học sinh, thực hiện theo Chương trình giáo dục phổ thông 2018. Học phần Phát triển năng lực dạy học môn Toán ở tiểu học thể hiện những tư tưởng mới, cập nhật những đổi mới về phương pháp dạy học toán ở tiểu học để sinh viên tiếp cận.
+
+Thông qua đó sinh viên có thể vận dụng vào thực tiễn dạy học, biết vận dụng các phương pháp và kỹ thuật dạy học để thiết kế và tổ chức dạy học theo định hướng phát triển phẩm chất năng lực học sinh. Để sinh viên có cơ hội đáp ứng nhu cầu thực tế hiện nay, đồng thời phát triển năng lực dạy học môn Toán nói riêng năng lực giáo viên tiểu học nói chung.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{83. 815116 -- Ngôn ngữ của giáo viên trong tình huống giao tiếp ở trường Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên kiến thức về giao tiếp trong môi trường sư phạm, từ đó phát triển và hoàn thiện kĩ năng sử dụng ngôn ngữ để xử lí các tình huống giao tiếp trong các mối quan hệ ở trường Tiểu học đạt hiệu quả cao nhất. Học phần bao gồm các nội dung: giao tiếp và các nhân tố tham gia hoạt động giao tiếp; chiếu vật và chỉ xuất; hành vi ngôn ngữ; lí thuyết lập luận; lí thuyết hội thoại; ý nghĩa tường minh và hàm ẩn; giao tiếp trong trường Tiểu học; thực hành xử lí các tình huống giao tiếp trong trường Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{84. 815311 -- Dạy truyện dân gian cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+Học phần thuộc khối kiến thức ngành, trang bị cho người học những hiểu biết toàn diện, có hệ thống về truyện dân gian trong chương trình Tiểu học, thể hiện trong các bộ sách Tiếng Việt hiện hành. Từ đó, giúp người học có những định hướng tiếp cận, giảng dạy hiệu quả bộ phận văn bản này. Học phần bao gồm các nội dung: khái quát truyện dân gian trong sách Tiếng Việt Tiểu học; nguyên tắc, phương pháp dạy truyện dân gian cho học sinh Tiểu học; tích hợp dạy truyện dân gian trong các hoạt động dạy học Tiếng Việt ở Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{85. 815312 -- Ứng dụng sơ đồ tư duy vào dạy học Tập đọc cho học sinh Tiểu học (2TC)}\par\nobreak\smallskip
+\textit{Ứng dụng sơ đồ tư duy vào dạy học tập đọc cho học sinh Tiểu học} là học phần tự chọn thuộc khối kiến thức ngành. Học phần trang bị cho sinh viên kiến thức khái quát về sơ đồ tư duy và ứng dụng sơ đồ tư duy trong dạy học Tập đọc cho học sinh Tiểu học. Học phần bao gồm các nội dung: khái quát về sơ đồ tư duy; khái quát về phân môn Tập đọc; vận dụng sơ đồ tư duy vào dạy học Tập đọc cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{86. 815508 -- Giáo dục nghệ thuật 1 (Âm nhạc) (2TC)}\par\nobreak\smallskip
+Học phần cung cấp một số kiến thức về lý thuyết âm nhạc cơ bản cho cấp Tiểu học, giúp người học có nền tảng để tiếp tục học tập các nội dung kiến thức -- thực hành âm nhạc khác như: Ký -- Xướng âm, hát (thanh nhạc), học biểu diễn nhạc cụ... Đồng thời, sinh viên sẽ có khả năng nghiên cứu thêm các phương pháp dạy học âm nhạc cho học sinh Tiểu học.
+
+\needspace{4\baselineskip}
+\par\medskip\textbf{87. 815509 -- Giáo dục nghệ thuật 2 (Mĩ thuật) (2TC)}\par\nobreak\smallskip
+Học phần này trang bị cho sinh viên ngành Giáo dục Tiểu học một số kiến thức cơ bản và cần thiết về Mỹ Thuật, từ đó các em có khả năng hệ thống được các kiến thức chung về môn Mỹ Thuật ở Tiểu học.
+
+\par\vspace{1.0cm}
+\noindent\begin{minipage}{\linewidth}
+  \noindent
+  \begin{minipage}[t]{0.48\linewidth}\centering
+    \textbf{TRƯỞNG PHÒNG ĐÀO TẠO}\par
+    \vspace{1.8cm}
+    \textbf{TS. Nguyễn Thanh Tân}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}\centering
+    \textbf{TRƯỞNG KHOA}\par
+    \vspace{1.8cm}
+    \textbf{TS. Phạm Thị Thanh Tú}
+  \end{minipage}
+
+  \vspace{0.8cm}
+  \begin{center}
+    \textbf{DUYỆT}\\[2pt]
+    \textbf{HIỆU TRƯỞNG}\par
+    \vspace{1.8cm}
+    \textbf{PGS.TS. Phạm Hoàng Quân}
+  \end{center}
+\end{minipage}
+
+\end{document}

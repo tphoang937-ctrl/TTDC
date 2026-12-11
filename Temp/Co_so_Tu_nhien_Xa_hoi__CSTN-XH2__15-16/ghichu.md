@@ -1,17 +1,3 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH2__15-16
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 15-16.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (1 trang)
+# Ghi chú
+- trang_01 -> Đề 1, Câu 1-3, dòng Họ tên SV/Mã số SV (để trống). Chữ ở mép trái là tờ khác, không chép.
+- 'ĐỀ CHÍNH THỨC' -> ĐỀ PHỤC DỰNG. Soát lại: khớp. Không có \kiemtra.

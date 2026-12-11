@@ -1,17 +1,6 @@
-# Nhật ký LaTeX hoá: Cong_tac_doi__13_-_14
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 13 - 14.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:11 build OK (1 trang)
+# Cong_tac_doi__13_-_14
+- trang_01.jpg -> toàn bộ đề (1 trang). 
+- Bỏ chữ viết tay (MSSV, gạch chân, ghi chú tay), họ tên/MSSV để trống. Không có \kiemtra.
+- Chân trang/ "Hết" dựng gần giống bản gốc (ký hiệu trang trí thay bằng ~).
+## Soát lại
+- Đã so preview với ảnh gốc: khớp chữ, số, bố cục. Bản gốc "ĐỀ CHÍNH THỨC" (nếu có) đã thay bằng ĐỀ PHỤC DỰNG.

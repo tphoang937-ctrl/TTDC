@@ -1,0 +1,27 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{dethi}
+\usepackage{pifont}
+\pagestyle{empty}
+% khối thông tin SV: #1,#2 dòng 1 ; #3,#4 dòng 2 ; #5 ghi chú trên kẻ ngang
+\newcommand{\khoiA}[5]{\par\noindent
+  \begin{minipage}[t]{0.49\linewidth}#1\dotfill\par #3\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}#2\dotfill\par #4\dotfill\end{minipage}\par
+  \noindent\begin{minipage}[t]{0.49\linewidth}\textbf{Họ tên sinh viên:}\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}\textbf{Mã số sinh viên:}\dotfill\end{minipage}\par
+  #5\par\vspace{-2pt}\noindent\rule{\linewidth}{0.4pt}\par\medskip}
+\newcommand{\ghichuSV}[1]{\centerline{\bfseries\itshape #1}}
+\begin{document}
+\tieudetudo[0.42]{{\bfseries TRƯỜNG ĐẠI HỌC SÀI GÒN}\gachtieude[0.5] \medskip \phucdung\\[4pt] ĐỀ THI SỐ 2}{{\bfseries ĐỀ THI KẾT THÚC HỌC PHẦN}\\ {\bfseries Học phần: Công tác Đội TNTP Hồ Chí Minh}\\ {\bfseries Mã học phần: 863013}\\ {\itshape Thời gian làm bài: 60 phút, không kể thời gian phát đề}}
+\khoiA{Học kì: I}{Năm học: 2025 -- 2026}{Trình độ đào tạo: Đại học}{Hình thức đào tạo: Chính quy}{}
+\centerline{\itshape Sinh viên \textbf{KHÔNG} sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.}\par\medskip
+\noindent\textbf{Câu 1. (3,0 điểm)}\par
+\hspace{2em}Anh/Chị hãy:\par
+\hspace{2em}1. Trình bày mục đích và nhiệm vụ của tổ chức Đội Thiếu niên Tiền phong Hồ Chí Minh.\par
+\hspace{2em}2. Giải thích vì sao tổ chức Đội có tính chất chính trị? Lấy ví dụ chứng minh.\par\medskip
+\noindent\textbf{Câu 2. (7,0 điểm)}\par
+\hspace{2em}Anh/Chị hãy:\par
+\hspace{2em}1. Liệt kê phân loại các trò chơi được sử dụng trong công tác Đội.\par
+\hspace{2em}2. Thiết kế một trò chơi dành cho đội viên mà anh/chị tâm đắc để sử dụng trong công tác Đội tại trường phổ thông.\par
+\bigskip\centerline{\raisebox{-1pt}{\ding{167}}\ Hết \raisebox{-1pt}{\ding{167}}}
+
+\end{document}

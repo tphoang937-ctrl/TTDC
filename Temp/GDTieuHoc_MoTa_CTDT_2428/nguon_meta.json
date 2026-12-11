@@ -1,0 +1,572 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 80,
+  "trang_trong": [
+    2,
+    4
+  ],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "trang_01.jpg",
+      "ky_tu": 215,
+      "ky_tu_khong_trang": 165,
+      "trong": false
+    },
+    {
+      "trang": 2,
+      "file": "trang_02.jpg",
+      "ky_tu": 0,
+      "ky_tu_khong_trang": 0,
+      "trong": true
+    },
+    {
+      "trang": 3,
+      "file": "trang_03.jpg",
+      "ky_tu": 1119,
+      "ky_tu_khong_trang": 891,
+      "trong": false
+    },
+    {
+      "trang": 4,
+      "file": "trang_04.jpg",
+      "ky_tu": 0,
+      "ky_tu_khong_trang": 0,
+      "trong": true
+    },
+    {
+      "trang": 5,
+      "file": "trang_05.jpg",
+      "ky_tu": 2374,
+      "ky_tu_khong_trang": 1852,
+      "trong": false
+    },
+    {
+      "trang": 6,
+      "file": "trang_06.jpg",
+      "ky_tu": 1832,
+      "ky_tu_khong_trang": 1413,
+      "trong": false
+    },
+    {
+      "trang": 7,
+      "file": "trang_07.jpg",
+      "ky_tu": 1656,
+      "ky_tu_khong_trang": 1262,
+      "trong": false
+    },
+    {
+      "trang": 8,
+      "file": "trang_08.jpg",
+      "ky_tu": 1797,
+      "ky_tu_khong_trang": 1396,
+      "trong": false
+    },
+    {
+      "trang": 9,
+      "file": "trang_09.jpg",
+      "ky_tu": 1830,
+      "ky_tu_khong_trang": 1419,
+      "trong": false
+    },
+    {
+      "trang": 10,
+      "file": "trang_10.jpg",
+      "ky_tu": 2013,
+      "ky_tu_khong_trang": 1563,
+      "trong": false
+    },
+    {
+      "trang": 11,
+      "file": "trang_11.jpg",
+      "ky_tu": 1934,
+      "ky_tu_khong_trang": 1501,
+      "trong": false
+    },
+    {
+      "trang": 12,
+      "file": "trang_12.jpg",
+      "ky_tu": 1691,
+      "ky_tu_khong_trang": 1332,
+      "trong": false
+    },
+    {
+      "trang": 13,
+      "file": "trang_13.jpg",
+      "ky_tu": 1349,
+      "ky_tu_khong_trang": 1013,
+      "trong": false
+    },
+    {
+      "trang": 14,
+      "file": "trang_14.jpg",
+      "ky_tu": 1992,
+      "ky_tu_khong_trang": 1547,
+      "trong": false
+    },
+    {
+      "trang": 15,
+      "file": "trang_15.jpg",
+      "ky_tu": 2166,
+      "ky_tu_khong_trang": 1703,
+      "trong": false
+    },
+    {
+      "trang": 16,
+      "file": "trang_16.jpg",
+      "ky_tu": 2080,
+      "ky_tu_khong_trang": 1632,
+      "trong": false
+    },
+    {
+      "trang": 17,
+      "file": "trang_17.jpg",
+      "ky_tu": 2067,
+      "ky_tu_khong_trang": 1592,
+      "trong": false
+    },
+    {
+      "trang": 18,
+      "file": "trang_18.jpg",
+      "ky_tu": 1720,
+      "ky_tu_khong_trang": 1287,
+      "trong": false
+    },
+    {
+      "trang": 19,
+      "file": "trang_19.jpg",
+      "ky_tu": 2179,
+      "ky_tu_khong_trang": 1702,
+      "trong": false
+    },
+    {
+      "trang": 20,
+      "file": "trang_20.jpg",
+      "ky_tu": 1905,
+      "ky_tu_khong_trang": 1460,
+      "trong": false
+    },
+    {
+      "trang": 21,
+      "file": "trang_21.jpg",
+      "ky_tu": 2391,
+      "ky_tu_khong_trang": 1828,
+      "trong": false
+    },
+    {
+      "trang": 22,
+      "file": "trang_22.jpg",
+      "ky_tu": 2477,
+      "ky_tu_khong_trang": 1898,
+      "trong": false
+    },
+    {
+      "trang": 23,
+      "file": "trang_23.jpg",
+      "ky_tu": 2541,
+      "ky_tu_khong_trang": 1940,
+      "trong": false
+    },
+    {
+      "trang": 24,
+      "file": "trang_24.jpg",
+      "ky_tu": 2412,
+      "ky_tu_khong_trang": 1866,
+      "trong": false
+    },
+    {
+      "trang": 25,
+      "file": "trang_25.jpg",
+      "ky_tu": 2901,
+      "ky_tu_khong_trang": 2221,
+      "trong": false
+    },
+    {
+      "trang": 26,
+      "file": "trang_26.jpg",
+      "ky_tu": 2855,
+      "ky_tu_khong_trang": 2170,
+      "trong": false
+    },
+    {
+      "trang": 27,
+      "file": "trang_27.jpg",
+      "ky_tu": 1531,
+      "ky_tu_khong_trang": 1171,
+      "trong": false
+    },
+    {
+      "trang": 28,
+      "file": "trang_28.jpg",
+      "ky_tu": 1134,
+      "ky_tu_khong_trang": 852,
+      "trong": false
+    },
+    {
+      "trang": 29,
+      "file": "trang_29.jpg",
+      "ky_tu": 1580,
+      "ky_tu_khong_trang": 1133,
+      "trong": false
+    },
+    {
+      "trang": 30,
+      "file": "trang_30.jpg",
+      "ky_tu": 1177,
+      "ky_tu_khong_trang": 871,
+      "trong": false
+    },
+    {
+      "trang": 31,
+      "file": "trang_31.jpg",
+      "ky_tu": 1725,
+      "ky_tu_khong_trang": 1275,
+      "trong": false
+    },
+    {
+      "trang": 32,
+      "file": "trang_32.jpg",
+      "ky_tu": 1569,
+      "ky_tu_khong_trang": 1160,
+      "trong": false
+    },
+    {
+      "trang": 33,
+      "file": "trang_33.jpg",
+      "ky_tu": 1365,
+      "ky_tu_khong_trang": 1004,
+      "trong": false
+    },
+    {
+      "trang": 34,
+      "file": "trang_34.jpg",
+      "ky_tu": 1646,
+      "ky_tu_khong_trang": 1254,
+      "trong": false
+    },
+    {
+      "trang": 35,
+      "file": "trang_35.jpg",
+      "ky_tu": 1733,
+      "ky_tu_khong_trang": 1331,
+      "trong": false
+    },
+    {
+      "trang": 36,
+      "file": "trang_36.jpg",
+      "ky_tu": 1530,
+      "ky_tu_khong_trang": 1157,
+      "trong": false
+    },
+    {
+      "trang": 37,
+      "file": "trang_37.jpg",
+      "ky_tu": 1355,
+      "ky_tu_khong_trang": 1012,
+      "trong": false
+    },
+    {
+      "trang": 38,
+      "file": "trang_38.jpg",
+      "ky_tu": 1335,
+      "ky_tu_khong_trang": 1019,
+      "trong": false
+    },
+    {
+      "trang": 39,
+      "file": "trang_39.jpg",
+      "ky_tu": 1679,
+      "ky_tu_khong_trang": 1263,
+      "trong": false
+    },
+    {
+      "trang": 40,
+      "file": "trang_40.jpg",
+      "ky_tu": 1729,
+      "ky_tu_khong_trang": 1333,
+      "trong": false
+    },
+    {
+      "trang": 41,
+      "file": "trang_41.jpg",
+      "ky_tu": 1467,
+      "ky_tu_khong_trang": 1136,
+      "trong": false
+    },
+    {
+      "trang": 42,
+      "file": "trang_42.jpg",
+      "ky_tu": 1532,
+      "ky_tu_khong_trang": 1187,
+      "trong": false
+    },
+    {
+      "trang": 43,
+      "file": "trang_43.jpg",
+      "ky_tu": 1633,
+      "ky_tu_khong_trang": 1245,
+      "trong": false
+    },
+    {
+      "trang": 44,
+      "file": "trang_44.jpg",
+      "ky_tu": 1457,
+      "ky_tu_khong_trang": 1097,
+      "trong": false
+    },
+    {
+      "trang": 45,
+      "file": "trang_45.jpg",
+      "ky_tu": 1605,
+      "ky_tu_khong_trang": 1228,
+      "trong": false
+    },
+    {
+      "trang": 46,
+      "file": "trang_46.jpg",
+      "ky_tu": 1628,
+      "ky_tu_khong_trang": 1220,
+      "trong": false
+    },
+    {
+      "trang": 47,
+      "file": "trang_47.jpg",
+      "ky_tu": 1531,
+      "ky_tu_khong_trang": 1154,
+      "trong": false
+    },
+    {
+      "trang": 48,
+      "file": "trang_48.jpg",
+      "ky_tu": 1726,
+      "ky_tu_khong_trang": 1289,
+      "trong": false
+    },
+    {
+      "trang": 49,
+      "file": "trang_49.jpg",
+      "ky_tu": 1754,
+      "ky_tu_khong_trang": 1301,
+      "trong": false
+    },
+    {
+      "trang": 50,
+      "file": "trang_50.jpg",
+      "ky_tu": 1618,
+      "ky_tu_khong_trang": 1220,
+      "trong": false
+    },
+    {
+      "trang": 51,
+      "file": "trang_51.jpg",
+      "ky_tu": 1733,
+      "ky_tu_khong_trang": 1312,
+      "trong": false
+    },
+    {
+      "trang": 52,
+      "file": "trang_52.jpg",
+      "ky_tu": 1457,
+      "ky_tu_khong_trang": 1073,
+      "trong": false
+    },
+    {
+      "trang": 53,
+      "file": "trang_53.jpg",
+      "ky_tu": 1621,
+      "ky_tu_khong_trang": 1239,
+      "trong": false
+    },
+    {
+      "trang": 54,
+      "file": "trang_54.jpg",
+      "ky_tu": 2457,
+      "ky_tu_khong_trang": 1894,
+      "trong": false
+    },
+    {
+      "trang": 55,
+      "file": "trang_55.jpg",
+      "ky_tu": 2317,
+      "ky_tu_khong_trang": 1798,
+      "trong": false
+    },
+    {
+      "trang": 56,
+      "file": "trang_56.jpg",
+      "ky_tu": 2240,
+      "ky_tu_khong_trang": 1749,
+      "trong": false
+    },
+    {
+      "trang": 57,
+      "file": "trang_57.jpg",
+      "ky_tu": 2317,
+      "ky_tu_khong_trang": 1803,
+      "trong": false
+    },
+    {
+      "trang": 58,
+      "file": "trang_58.jpg",
+      "ky_tu": 2248,
+      "ky_tu_khong_trang": 1744,
+      "trong": false
+    },
+    {
+      "trang": 59,
+      "file": "trang_59.jpg",
+      "ky_tu": 1969,
+      "ky_tu_khong_trang": 1518,
+      "trong": false
+    },
+    {
+      "trang": 60,
+      "file": "trang_60.jpg",
+      "ky_tu": 2038,
+      "ky_tu_khong_trang": 1579,
+      "trong": false
+    },
+    {
+      "trang": 61,
+      "file": "trang_61.jpg",
+      "ky_tu": 2070,
+      "ky_tu_khong_trang": 1618,
+      "trong": false
+    },
+    {
+      "trang": 62,
+      "file": "trang_62.jpg",
+      "ky_tu": 2226,
+      "ky_tu_khong_trang": 1727,
+      "trong": false
+    },
+    {
+      "trang": 63,
+      "file": "trang_63.jpg",
+      "ky_tu": 2389,
+      "ky_tu_khong_trang": 1855,
+      "trong": false
+    },
+    {
+      "trang": 64,
+      "file": "trang_64.jpg",
+      "ky_tu": 2211,
+      "ky_tu_khong_trang": 1726,
+      "trong": false
+    },
+    {
+      "trang": 65,
+      "file": "trang_65.jpg",
+      "ky_tu": 2229,
+      "ky_tu_khong_trang": 1727,
+      "trong": false
+    },
+    {
+      "trang": 66,
+      "file": "trang_66.jpg",
+      "ky_tu": 2186,
+      "ky_tu_khong_trang": 1691,
+      "trong": false
+    },
+    {
+      "trang": 67,
+      "file": "trang_67.jpg",
+      "ky_tu": 2284,
+      "ky_tu_khong_trang": 1768,
+      "trong": false
+    },
+    {
+      "trang": 68,
+      "file": "trang_68.jpg",
+      "ky_tu": 2353,
+      "ky_tu_khong_trang": 1825,
+      "trong": false
+    },
+    {
+      "trang": 69,
+      "file": "trang_69.jpg",
+      "ky_tu": 2078,
+      "ky_tu_khong_trang": 1616,
+      "trong": false
+    },
+    {
+      "trang": 70,
+      "file": "trang_70.jpg",
+      "ky_tu": 2189,
+      "ky_tu_khong_trang": 1694,
+      "trong": false
+    },
+    {
+      "trang": 71,
+      "file": "trang_71.jpg",
+      "ky_tu": 2344,
+      "ky_tu_khong_trang": 1827,
+      "trong": false
+    },
+    {
+      "trang": 72,
+      "file": "trang_72.jpg",
+      "ky_tu": 2275,
+      "ky_tu_khong_trang": 1762,
+      "trong": false
+    },
+    {
+      "trang": 73,
+      "file": "trang_73.jpg",
+      "ky_tu": 2244,
+      "ky_tu_khong_trang": 1734,
+      "trong": false
+    },
+    {
+      "trang": 74,
+      "file": "trang_74.jpg",
+      "ky_tu": 1987,
+      "ky_tu_khong_trang": 1538,
+      "trong": false
+    },
+    {
+      "trang": 75,
+      "file": "trang_75.jpg",
+      "ky_tu": 2059,
+      "ky_tu_khong_trang": 1599,
+      "trong": false
+    },
+    {
+      "trang": 76,
+      "file": "trang_76.jpg",
+      "ky_tu": 2293,
+      "ky_tu_khong_trang": 1777,
+      "trong": false
+    },
+    {
+      "trang": 77,
+      "file": "trang_77.jpg",
+      "ky_tu": 2501,
+      "ky_tu_khong_trang": 1943,
+      "trong": false
+    },
+    {
+      "trang": 78,
+      "file": "trang_78.jpg",
+      "ky_tu": 2289,
+      "ky_tu_khong_trang": 1776,
+      "trong": false
+    },
+    {
+      "trang": 79,
+      "file": "trang_79.jpg",
+      "ky_tu": 2237,
+      "ky_tu_khong_trang": 1750,
+      "trong": false
+    },
+    {
+      "trang": 80,
+      "file": "trang_80.jpg",
+      "ky_tu": 1113,
+      "ky_tu_khong_trang": 852,
+      "trong": false
+    }
+  ],
+  "nguon": "/Users/hqthai/Documents/TTDC/Input/GDTieuHoc_MoTa_CTDT_2428.pdf",
+  "ten": "GDTieuHoc_MoTa_CTDT_2428"
+}

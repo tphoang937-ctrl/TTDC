@@ -1,17 +1,2 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH1__14-15
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 14-15.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:11 build OK (1 trang)
+Ảnh chụp lệch, lề phải có chữ trang khác (bỏ). Giữ lỗi gốc: hai câu đều đánh số Câu 2. Bỏ ĐỀ CHÍNH THỨC, dùng ĐỀ PHỤC DỰNG. Soát: đã so preview.
+2026-12-11 22:12 build OK (1 trang)

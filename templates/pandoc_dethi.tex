@@ -1,0 +1,48 @@
+% !TEX program = xelatex
+% ---------------------------------------------------------------------
+%  Tài liệu: $if(ten)$$ten$$else$DeThi$endif$ (sinh tự động từ Markdown)
+% ---------------------------------------------------------------------
+\documentclass[12pt,a4paper]{article}
+$if(lmodern)$
+\usepackage[lmodern]{dethi}
+$else$
+\usepackage{dethi}
+$endif$
+\usepackage{longtable,calc,array}
+\newcounter{none}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+$if(header-includes)$
+$for(header-includes)$
+$header-includes$
+$endfor$
+$endif$
+
+$if(made)$\made{$made$}$else$\made{}$endif$
+$if(mon)$\mon{$mon$}$else$\mon{}$endif$
+$if(chantrang)$\chantrang{$chantrang$}$endif$
+
+\begin{document}
+
+$if(tieudetrai)$
+\tieudetudo[$if(tiletrai)$$tiletrai$$else$0.40$endif$]{$tieudetrai$}{$tieudephai$}
+$else$
+$if(truong)$
+\tieude{$truong$}{\phucdung}{$if(kithi)$$kithi$$endif$}{$if(mon_tieude)$$mon_tieude$$else$$if(mon)$Môn: $mon$$endif$$endif$}{$if(thoigian)$$thoigian$$endif$}
+$endif$
+$endif$
+$if(khoisv)$
+\khoisv{$khoisv.hk$}{$khoisv.namhoc$}{$khoisv.trinhdo$}{$khoisv.hinhthuc$}
+$else$
+$if(hoten)$
+\hoten
+$endif$
+$endif$
+
+$body$
+
+$if(ketde)$
+$ketde$
+$endif$
+
+\end{document}

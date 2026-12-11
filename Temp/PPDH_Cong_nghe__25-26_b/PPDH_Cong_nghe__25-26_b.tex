@@ -1,0 +1,40 @@
+% !TEX program = xelatex
+% ---------------------------------------------------------------------
+%  Đề: PPDH_Cong_nghe__25-26_b
+%  Nguồn: ảnh chụp trong Temp/PPDH_Cong_nghe__25-26_b/anh/  (bản gốc: Input/PPDH_Cong_nghe__25-26_b/)
+%  Biên dịch: scripts/build.sh PPDH_Cong_nghe__25-26_b
+%  Bật lời giải/đáp án: đổi dòng \usepackage{dethi} thành \usepackage[loigiai]{dethi}
+% ---------------------------------------------------------------------
+\documentclass[12pt,a4paper]{article}
+\usepackage{dethi}
+
+\made{}          % Mã đề, vd \made{101}; để trống nếu không có
+\mon{}           % Môn, vd \mon{Toán 12}
+
+\begin{document}
+
+\tieude{SỞ GIÁO DỤC VÀ ĐÀO TẠO ...}{\phucdung}%
+       {KỲ THI ...}{Môn: ...}{Thời gian làm bài: ... phút, không kể thời gian phát đề}
+\hoten
+
+% ===== VÍ DỤ CẤU TRÚC — xoá và thay bằng nội dung đề thật =====
+\phan{PHẦN I.}{Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\cau Tập xác định của hàm số $y=\log_2(x-1)$ là
+\choice{$\R$}{\dung $(1;+\infty)$}{$[1;+\infty)$}{$(-\infty;1)$}
+\begin{loigiai}
+Điều kiện $x-1>0\Leftrightarrow x>1$.
+\end{loigiai}
+
+\phan{PHẦN II.}{Câu trắc nghiệm đúng sai. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\datlaicau
+\cau Cho hàm số $f(x)=x^3-3x$.
+\dungsai{\dung $f'(x)=3x^2-3$.}{Hàm số đồng biến trên $(-1;1)$.}{\dung $f(2)=2$.}{Giá trị cực đại bằng $-2$.}
+
+\phan{PHẦN III.}{Câu trắc nghiệm trả lời ngắn.}
+\datlaicau
+\cau Tính $\displaystyle\int_0^1 2x\dx$.
+\traloi{1}
+
+\hetde
+\end{document}

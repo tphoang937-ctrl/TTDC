@@ -1,17 +1,5 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH2__16_-_17
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 16 - 17.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (1 trang)
+# Ghi chú
+- trang_01 -> Câu 1-3. Ảnh có 2 tờ: tờ trên (Âm nhạc 815105, cắt dở) là đề khác, không chép; chỉ chép tờ dưới (Cơ sở TNXH 2, Đề số 1).
+- Bỏ gạch chân viết tay chữ 'hình'. 'ĐỀ CHÍNH THỨC' -> ĐỀ PHỤC DỰNG.
+- Soát lại: khớp. Không có \kiemtra.
+2026-12-11 22:11 build OK (1 trang)

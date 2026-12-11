@@ -1,0 +1,18 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 1,
+  "trang_trong": [],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "17 - 18.jpeg",
+      "ky_tu": 712,
+      "ky_tu_khong_trang": 550,
+      "trong": false
+    }
+  ],
+  "ten": "Duong_loi_CM_cua_DCSVN__17_-_18",
+  "nguon": [
+    "/Users/hqthai/Documents/TTDC/Input/Đường lối CM của ĐCSVN/17 - 18.jpeg"
+  ]
+}

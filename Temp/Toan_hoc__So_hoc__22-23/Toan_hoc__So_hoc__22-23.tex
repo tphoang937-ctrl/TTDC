@@ -1,0 +1,33 @@
+% !TEX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[lmodern]{dethi}
+\fancypagestyle{plain}{\fancyhf{}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\small Cán bộ coi thi không giải thích gì thêm.}\fancyfoot[R]{\thepage/\pageref*{LastPage}}
+\newcommand{\chia}{\mathrel{\vdots}}
+\newcommand{\cauB}[2]{\par\smallskip\noindent\textbf{Câu #1. (#2)}}
+\begin{document}
+\tieudetudo[0.45]{{\bfseries TRƯỜNG ĐẠI HỌC SÀI GÒN}\gachtieude[0.4]\ ĐỀ THI SỐ 1\\[4pt]\phucdung}%
+{{\bfseries ĐỀ THI KẾT THÚC HỌC PHẦN}\\{\bfseries Học phần: SỐ HỌC}\\{\bfseries Mã học phần: 815054}\\{\itshape Thời gian: 60 phút, không kể thời gian phát đề}}
+\bigskip
+\noindent\begin{minipage}[t]{0.55\linewidth}Học kỳ: I\par Trình độ đào tạo: Đại học\par\textbf{Họ và tên sinh viên:}\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}Năm học: 2022 -- 2023\par Hình thức đào tạo: Chính qui\par\textbf{Mã số sinh viên:}\end{minipage}\par
+\vspace{4pt}\noindent\rule{\linewidth}{0.4pt}\par\bigskip
+\centerline{Sinh viên \textbf{KHÔNG} sử dụng tài liệu}
+
+\cauB{1}{2 điểm}\par
+(1.a). Thực hiện các phép tính, có đặt tính: $132_5\times 23_5+3421_5$\par
+(1.b). Tìm cơ số $g$ biết $46_g+53_g=132_g$
+\cauB{2}{3 điểm} Cho biết tích của 5 số nguyên liên tiếp chia hết cho 5.\par
+(2.a). Lấy mọi $a,b\in\mathbb Z$. Chứng minh rằng $(a^5-a)\chia 5$.\par
+(2.b). Sử dụng kết quả câu (2.a) nêu trên để chứng minh
+\[ab(a^2+b^2)(a^2-b^2)\chia 5\]
+\cauB{3}{2 điểm} Tìm $a,b\in\mathbb N^*$ thỏa mãn
+\[\left\{\begin{array}{l}[a,b]=(700,1800)\\ ab=500\end{array}\right.\]
+\cauB{4}{3 điểm}\par
+Trên vành số nguyên $\mathbb Z$ cho $a,b,c$ thỏa mãn:
+\[\left\{\begin{array}{l}a\leqslant b\leqslant c\\ b=aq_1+r_1\\ c=aq_2+r_2\end{array}\right.\]
+với $\;0<r_1,r_2<|a|$. Chứng minh rằng $(a,b,c)=(a,r_1,r_2)$
+
+\bigskip\centerline{\textsc{Hết}}
+\end{document}

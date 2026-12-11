@@ -1,0 +1,21 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 1,
+  "trang_trong": [
+    1
+  ],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "22-23.HEIC",
+      "ky_tu": 0,
+      "ky_tu_khong_trang": 0,
+      "trong": true,
+      "loi": "Error during processing."
+    }
+  ],
+  "ten": "Van_hoc__Van_hoc_Dai_cuong__22-23",
+  "nguon": [
+    "/Users/hqthai/Documents/TTDC/Input/Văn học/Văn học Đại cương/22-23.HEIC"
+  ]
+}

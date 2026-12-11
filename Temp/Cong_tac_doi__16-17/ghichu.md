@@ -1,18 +1,2 @@
-# Nhật ký LaTeX hoá: Cong_tac_doi__16-17
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 16-17 .1.jpg, 16-17 .2.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (2 trang)
-2026-12-11 22:11 build OK (2 trang)
+Ảnh 1 -> tiêu đề, Câu 1, Câu 2 (đầu); ảnh 2 -> Câu 2 (cuối), Câu 3. Khối morse (Câu 2) cắt từ ảnh (hinh/morse1, morse2), không gõ lại; có chữ viết tay mờ lẫn trong ảnh cắt trang 2 (không xoá được). Nhãn ĐỀ CHÍNH THỨC thay bằng ĐỀ PHỤC DỰNG. Không có chỗ \kiemtra. Soát: đã so preview.
+2026-12-11 22:12 build OK (2 trang)

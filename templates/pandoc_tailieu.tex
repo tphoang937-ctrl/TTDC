@@ -1,0 +1,109 @@
+% !TEX program = xelatex
+% ---------------------------------------------------------------------
+%  Tài liệu: $if(ten)$$ten$$else$TaiLieu$endif$ (sinh tự động từ Markdown)
+% ---------------------------------------------------------------------
+\documentclass[12pt,a4paper]{article}
+$if(lmodern)$
+\usepackage[lmodern]{dethi}
+$else$
+\usepackage{dethi}
+$endif$
+
+\geometry{a4paper,top=2.0cm,bottom=2.0cm,left=2.5cm,right=1.8cm}
+\usepackage{longtable,calc,colortbl,pdflscape,setspace,titlesec,tocloft}
+\newcounter{none}
+\usepackage[hidelinks,bookmarksnumbered=true,unicode]{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+
+% Chân trang: đánh số trang góc dưới phải
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[R]{\thepage}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+  \fancyfoot[R]{\thepage}%
+}
+
+% Định dạng Mục lục
+\addto\captionsvietnamese{\renewcommand{\contentsname}{MỤC LỤC}}
+\renewcommand{\cfttoctitlefont}{\hspace*{\fill}\bfseries\large}
+\renewcommand{\cftaftertoctitle}{\hspace*{\fill}\par\medskip}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsecaftersnum}{.}
+\setlength{\cftsecnumwidth}{2.2em}
+\setlength{\cftbeforesecskip}{5pt}
+\setcounter{tocdepth}{1}
+
+% Định dạng tiêu đề mục
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{M}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{N}[1]{>{\raggedleft\arraybackslash}p{#1}}
+$if(header-includes)$
+$for(header-includes)$
+$header-includes$
+$endfor$
+$endif$
+
+\begin{document}
+
+$if(bia)$
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=1.8pt]
+    ([xshift=2.0cm,yshift=-1.6cm]current page.north west)
+    rectangle
+    ([xshift=-1.6cm,yshift=1.8cm]current page.south east);
+  \draw[line width=0.5pt]
+    ([xshift=2.12cm,yshift=-1.72cm]current page.north west)
+    rectangle
+    ([xshift=-1.72cm,yshift=1.92cm]current page.south east);
+\end{tikzpicture}
+
+\begin{center}
+  \vspace*{0.6cm}
+  {\fontsize{13}{18}\selectfont
+    $if(coquan)$$coquan$\\[3pt]$endif$
+    $if(truong)$\textbf{$truong$}\\[3pt]$endif$
+    $if(donvi)$\textbf{$donvi$}$endif$\par}
+
+  \vspace{5.0cm}
+  {\fontsize{18}{25}\selectfont
+    $for(tieude)$\textbf{$tieude$}$sep$\\[4pt]$endfor$\par}
+
+  \vspace{1.3cm}
+  {\fontsize{13}{20}\selectfont
+    $if(nganh)$\textbf{NGÀNH:} $nganh$\\[4pt]$endif$
+    $if(trinhdo)$\textbf{TRÌNH ĐỘ:} $trinhdo$\\[4pt]$endif$
+    $if(manganh)$\textbf{MÃ NGÀNH:} $manganh$$endif$\par}
+
+  \vfill
+  {\fontsize{13}{18}\selectfont
+    $if(thoigian)$\textbf{$thoigian$}$endif$\par}
+  \vspace*{0.8cm}
+\end{center}
+\clearpage
+$endif$
+
+$if(mucluc)$
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+$endif$
+
+\setlength{\parindent}{1.0cm}
+\setlength{\parskip}{3pt}
+\linespread{1.15}\selectfont
+
+$body$
+
+\end{document}

@@ -1,17 +1,5 @@
-# Nhật ký LaTeX hoá: GD_moi_truong__20-21
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 20-21.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:11 build OK (1 trang)
+# GD_moi_truong__20-21
+Ảnh trang_01 -> toàn bộ đề (1 trang). Không có \kiemtra.
+Ghi chú: Chân trang gốc bị cắt mép ảnh, chỉ thấy 'Cán bộ coi thi không giải thích gì thêm...'; dùng \chantrang (có Trang 1/1, chưa rõ bản gốc có số trang)
+Ký hiệu trang trí quanh chữ Hết thay bằng ~. Bỏ chữ viết tay/gạch chân/khoanh tròn.
+Soát lại: đã đối chiếu preview với ảnh, sửa chữ Hết bị dính dòng và độ dài dotfill.

@@ -1,0 +1,230 @@
+% =====================================================================
+%  dethi.sty — Gói định dạng đề thi tiếng Việt (XeLaTeX)
+%  Dùng cho pipeline: ảnh chụp đề cũ  ->  LaTeX  ->  PDF
+% =====================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{dethi}[2026/12/11 De thi tieng Viet]
+
+% ---------- Tuỳ chọn gói ----------
+\newif\ifdt@loigiai \dt@loigiaifalse
+\DeclareOption{loigiai}{\dt@loigiaitrue}   % \usepackage[loigiai]{dethi} -> hiện lời giải + đáp án
+\newif\ifdt@lm \dt@lmfalse
+\DeclareOption{lmodern}{\dt@lmtrue}        % font Latin Modern (khi đề gốc soạn bằng LaTeX mặc định)
+\ProcessOptions\relax
+
+% ---------- Font & ngôn ngữ ----------
+\RequirePackage{iftex}
+\ifXeTeX\else\ifLuaTeX\else
+  \PackageError{dethi}{Hay bien dich bang XeLaTeX (scripts/build.sh)}{}
+\fi\fi
+\RequirePackage{amsmath,amssymb,amsthm,mathtools}
+\RequirePackage{fontspec}
+\ifdt@lm\setmainfont{lmroman10}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+    ItalicFont=*-italic,BoldItalicFont=*-bolditalic]\else\setmainfont{Times New Roman}\fi
+\newfontfamily\spssfont{Arial}   % font cho bảng kết quả xuất từ SPSS/Excel
+\RequirePackage[vietnamese]{babel}
+
+% ---------- Trang ----------
+\RequirePackage[a4paper,top=1.5cm,bottom=1.8cm,left=1.8cm,right=1.5cm]{geometry}
+\RequirePackage{fancyhdr,lastpage}
+\RequirePackage{xcolor,graphicx,tabularx,booktabs,array,multicol,multirow,enumitem}
+\RequirePackage{needspace,cancel,ulem,wrapfig,makecell}
+\normalem
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\linespread{1.08}
+
+% ---------- Hình vẽ, bảng biến thiên, hoá, vật lý ----------
+\RequirePackage{tikz,pgfplots,tkz-euclide,tkz-tab}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,patterns,angles,quotes,intersections,positioning,decorations.markings}
+\RequirePackage{esvect}            % \vv{AB}
+\RequirePackage[version=4]{mhchem} % \ce{H2SO4}
+\RequirePackage{chemfig}
+\RequirePackage{siunitx}
+\sisetup{output-decimal-marker={,},group-separator={.}}
+
+% Đồ thị/hình lấy trực tiếp từ ảnh gốc (đã cắt vào thư mục hinh/)
+\graphicspath{{hinh/}{./}}
+
+% ---------- Thông tin đề (dùng cho chân trang) ----------
+\newcommand{\dt@made}{}
+\newcommand{\dt@mon}{}
+\newcommand{\made}[1]{\renewcommand{\dt@made}{#1}}
+\newcommand{\mon}[1]{\renewcommand{\dt@mon}{#1}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\itshape Trang \thepage/\pageref*{LastPage}%
+  \ifx\dt@made\empty\else\ -- Mã đề \dt@made\fi}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\small\itshape Trang \thepage/\pageref*{LastPage}%
+  \ifx\dt@made\empty\else\ -- Mã đề \dt@made\fi}}
+
+% ---------- Tiêu đề kiểu đề thi Việt Nam ----------
+% \tieude{Cơ quan (Sở/Trường)}{Đơn vị con / ĐỀ CHÍNH THỨC}{Tên kì thi}{Môn ...}{Thời gian ...}
+\newcommand{\tieude}[5]{%
+  \noindent
+  \begin{minipage}[t]{0.40\linewidth}\centering
+    {\bfseries #1}\\[1pt]
+    {\bfseries #2}\\[-4pt]
+    \rule{0.4\linewidth}{0.4pt}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.58\linewidth}\centering
+    {\bfseries #3}\\[1pt]
+    {\bfseries #4}\\[1pt]
+    {\itshape #5}\\[-4pt]
+    \rule{0.4\linewidth}{0.4pt}
+  \end{minipage}\par\medskip
+  \ifx\dt@made\empty\else
+    \hfill\fbox{\bfseries Mã đề thi: \dt@made}\par\smallskip
+  \fi}
+% Dòng ghi họ tên / số báo danh
+\newcommand{\hoten}{\par\noindent Họ và tên thí sinh:\dotfill\ Số báo danh:\dotfill\par\medskip}
+% Hộp "ĐỀ PHỤC DỰNG": đề tái tạo từ ảnh luôn mang nhãn này, KHÔNG dùng "ĐỀ CHÍNH THỨC".
+\newcommand{\phucdung}[1][ĐỀ PHỤC DỰNG]{\fbox{\bfseries #1}}
+\let\chinhthuc\phucdung   % tương thích ngược: \chinhthuc cũng in "ĐỀ PHỤC DỰNG"
+
+% Tiêu đề tự do 2 cột khi mẫu \tieude không khớp bản gốc:
+% \tieudetudo[tỉ lệ cột trái]{nội dung trái}{nội dung phải}  (mỗi cột căn giữa, xuống dòng bằng \\)
+\NewDocumentCommand{\tieudetudo}{O{0.40}+m+m}{%
+  \noindent
+  \begin{minipage}[t]{#1\linewidth}\centering #2\end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr0.98\linewidth-#1\linewidth\relax}\centering #3\end{minipage}\par\medskip}
+% Gạch ngắn giữa dòng trong tiêu đề
+\newcommand{\gachtieude}[1][0.4]{\\[-6pt]\rule{#1\linewidth}{0.4pt}\\[2pt]}
+
+% Khối thông tin sinh viên (đề Đại học Sài Gòn): hai dòng thông tin + họ tên/MSSV + kẻ ngang.
+% \khoisv{1}{2023 -- 2024}{Đại học}{Chính quy}   (học kỳ, năm học, trình độ, hình thức; để chấm nếu trống)
+\newcommand{\khoisv}[4]{\par\noindent
+  \begin{minipage}[t]{0.49\linewidth}Học kỳ: #1\dotfill\par Trình độ đào tạo: #3\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}Năm học: #2\dotfill\par Hình thức đào tạo: #4\dotfill\end{minipage}\par
+  \noindent\begin{minipage}[t]{0.49\linewidth}\textbf{Họ tên sinh viên:}\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}\textbf{Mã số sinh viên:}\dotfill\end{minipage}\par
+  \vspace{-2pt}\noindent\rule{\linewidth}{0.4pt}\par\smallskip}
+
+% Chân trang kiểu "Cán bộ coi thi ...   Trang x/y" có kẻ ngang phía trên
+% \chantrang{Cán bộ coi thi không giải thích gì thêm.}
+\newcommand{\chantrang}[1]{%
+  \fancypagestyle{dtchan}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+    \renewcommand{\footrulewidth}{0.4pt}%
+    \fancyfoot[L]{#1}\fancyfoot[R]{Trang \thepage/\pageref*{LastPage}}}%
+  \pagestyle{dtchan}\thispagestyle{dtchan}%
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\footrulewidth}{0.4pt}%
+    \fancyfoot[L]{#1}\fancyfoot[R]{Trang \thepage/\pageref*{LastPage}}}}
+
+% ---------- Bảng kết quả kiểu SPSS ----------
+% \begin{spss}{Tiêu đề bảng}  ...tabular/tabularx...  \end{spss}
+% Font Arial, cỡ nhỏ, căn giữa. Chú thích dưới bảng: \spssnote{a. ...}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% Bảng + tiêu đề + chú thích được giữ trọn một khối (không bị ngắt trang).
+\NewDocumentEnvironment{spss}{m}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\spssfont\small
+  \renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{4pt}%
+  \renewcommand{\cellalign}{cc}\renewcommand{\theadfont}{\spssfont\small}%
+  \ifx\relax#1\relax\else{\large\bfseries #1}\par\smallskip\fi}%
+  {\end{minipage}\par\medskip}
+\newcommand{\spssnote}[1]{{\spssfont\small #1}\par}
+
+% ---------- Phần, câu ----------
+% \phan{PHẦN I.}{Câu trắc nghiệm nhiều phương án lựa chọn. ...}
+\newcommand{\phan}[2]{\par\needspace{3\baselineskip}\medskip
+  \noindent{\bfseries #1} #2\par\smallskip}
+
+\newcounter{cau}
+% \cau          -> Câu 1.
+% \cau[1 điểm]  -> Câu 1. (1 điểm)
+% \datlaicau    -> đánh số lại từ 1 (khi sang phần mới)
+\NewDocumentCommand{\cau}{o}{\par\needspace{2\baselineskip}\smallskip
+  \refstepcounter{cau}%
+  \noindent{\bfseries\color{dtblue}Câu \thecau.}%
+  \IfValueT{#1}{ \textbf{(#1)}}\ \ignorespaces}
+\newcommand{\datlaicau}{\setcounter{cau}{0}}
+\definecolor{dtblue}{RGB}{0,0,0}   % đổi thành màu khác nếu muốn tô số câu
+
+% Ý nhỏ trong câu tự luận: a) b) c)
+\newenvironment{ynho}[1][]{\begin{enumerate}[label=\alph*),leftmargin=2em,itemsep=1pt,topsep=2pt,#1]}{\end{enumerate}}
+
+% ---------- Đáp án đúng ----------
+% Đặt \dung trước phương án đúng: \choice{\dung $2$}{$3$}{$4$}{$5$}
+\newif\ifdt@dung
+\newcommand{\dung}{\global\dt@dungtrue}
+\newcommand{\dt@label}[1]{%
+  \ifdt@loigiai\ifdt@dung\textcolor{red}{\bfseries\underline{#1.}}\else\textbf{#1.}\fi
+  \else\textbf{#1.}\fi}
+
+% ---------- Trắc nghiệm 4 phương án: tự chọn 1/2/4 cột ----------
+\newlength{\dt@w}\newlength{\dt@maxw}
+\newcommand{\dt@measure}[1]{\settowidth{\dt@w}{\textbf{A.}\ #1}%
+  \ifdim\dt@w>\dt@maxw\global\setlength{\dt@maxw}{\dt@w}\fi}
+\newcommand{\dt@opt}[2]{\global\dt@dungfalse\setbox0\hbox{#2}% đánh giá \dung trước
+  \dt@label{#1}\ #2}
+\newcommand{\dt@cell}[3]{\parbox[t]{#1}{\hangindent=1.4em\hangafter=1\dt@opt{#2}{#3}}}
+
+\newcommand{\choice}[4]{\par\global\setlength{\dt@maxw}{0pt}%
+  \dt@measure{#1}\dt@measure{#2}\dt@measure{#3}\dt@measure{#4}%
+  \ifdim\dt@maxw<0.235\linewidth \choiceIV{#1}{#2}{#3}{#4}%
+  \else\ifdim\dt@maxw<0.47\linewidth \choiceII{#1}{#2}{#3}{#4}%
+  \else \choiceI{#1}{#2}{#3}{#4}\fi\fi}
+% Ép bố cục thủ công khi cần
+\newcommand{\choiceIV}[4]{\par\noindent\hspace*{1em}%
+  \dt@cell{0.24\linewidth}{A}{#1}\dt@cell{0.24\linewidth}{B}{#2}%
+  \dt@cell{0.24\linewidth}{C}{#3}\dt@cell{0.24\linewidth}{D}{#4}\par}
+\newcommand{\choiceII}[4]{\par\noindent\hspace*{1em}%
+  \dt@cell{0.48\linewidth}{A}{#1}\dt@cell{0.48\linewidth}{B}{#2}\par
+  \noindent\hspace*{1em}%
+  \dt@cell{0.48\linewidth}{C}{#3}\dt@cell{0.48\linewidth}{D}{#4}\par}
+\newcommand{\choiceI}[4]{\par
+  \noindent\hspace*{1em}\dt@cell{0.95\linewidth}{A}{#1}\par
+  \noindent\hspace*{1em}\dt@cell{0.95\linewidth}{B}{#2}\par
+  \noindent\hspace*{1em}\dt@cell{0.95\linewidth}{C}{#3}\par
+  \noindent\hspace*{1em}\dt@cell{0.95\linewidth}{D}{#4}\par}
+
+% ---------- Đúng / Sai (Phần II, chương trình 2018) ----------
+% \dungsai{\dung mệnh đề a}{mệnh đề b}{\dung mệnh đề c}{mệnh đề d}
+\newcommand{\dt@ds}[2]{\item[\textbf{#1)}]\global\dt@dungfalse\setbox0\hbox{#2}%
+  #2\ifdt@loigiai\hfill\textcolor{red}{\bfseries\ifdt@dung Đúng\else Sai\fi}\fi}
+\newcommand{\dungsai}[4]{\begin{itemize}[leftmargin=2.5em,itemsep=1pt,topsep=2pt]
+  \dt@ds{a}{#1}\dt@ds{b}{#2}\dt@ds{c}{#3}\dt@ds{d}{#4}\end{itemize}}
+
+% ---------- Trả lời ngắn (Phần III) ----------
+% \traloi{3,25}  -> in đáp số khi bật [loigiai]
+\newcommand{\traloi}[1]{\ifdt@loigiai\par\hfill\textcolor{red}{\bfseries Đáp số: #1}\par\fi}
+
+% ---------- Lời giải ----------
+\NewDocumentEnvironment{loigiai}{+b}{%
+  \ifdt@loigiai\par\smallskip
+    \noindent\fcolorbox{gray!60}{gray!6}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{%
+      \textbf{Lời giải.} #1}}\par\smallskip
+  \fi}{}
+
+% ---------- Đánh dấu chỗ chưa chắc khi đọc ảnh ----------
+% \kiemtra{nội dung}: tô vàng để người dùng soát lại so với bản gốc
+\newcommand{\kiemtra}[1]{\colorbox{yellow!60}{#1}}
+
+% ---------- Kết thúc đề ----------
+\newcommand{\hetde}{\par\bigskip\centerline{\bfseries ------------- HẾT -------------}
+  \par\smallskip\centerline{\itshape\small Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.}}
+% Kiểu "❧ Hết ❧" (hoa văn hai bên chữ Hết), dùng khi bản gốc có hoa văn
+\RequirePackage{pifont}
+\newcommand{\hetdeco}{\par\medskip\centerline{{\large\ding{167}}\ \ Hết\ \ {\large\ding{167}}}\par}
+% Kiểu "*** Hết ***"
+\newcommand{\hetsao}{\par\medskip\centerline{$\star\star\star$\ \textbf{Hết}\ $\star\star\star$}\par}
+
+% ---------- Ký hiệu hay dùng ----------
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\renewcommand{\le}{\leqslant}
+\renewcommand{\ge}{\geqslant}
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\geq}{\geqslant}
+\newcommand{\heva}[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+\newcommand{\hoac}[1]{\left[\begin{aligned}#1\end{aligned}\right.}
+\newcommand{\dx}{\,\mathrm{d}x}
+\newcommand{\dt}{\,\mathrm{d}t}
+
+\endinput

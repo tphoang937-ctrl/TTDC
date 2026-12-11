@@ -1,0 +1,18 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 1,
+  "trang_trong": [],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "15-16.jpg",
+      "ky_tu": 778,
+      "ky_tu_khong_trang": 611,
+      "trong": false
+    }
+  ],
+  "ten": "Duong_loi_CM_cua_DCSVN__15-16",
+  "nguon": [
+    "/Users/hqthai/Documents/TTDC/Input/Đường lối CM của ĐCSVN/15-16.jpg"
+  ]
+}

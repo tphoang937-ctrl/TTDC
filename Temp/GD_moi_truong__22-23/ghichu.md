@@ -1,17 +1,5 @@
-# Nhật ký LaTeX hoá: GD_moi_truong__22-23
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 22-23.JPG
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:11 build OK (1 trang)
+# GD_moi_truong__22-23
+Ảnh trang_01 -> toàn bộ đề (1 trang). Không có \kiemtra.
+Ghi chú: 
+Ký hiệu trang trí quanh chữ Hết thay bằng ~. Bỏ chữ viết tay/gạch chân/khoanh tròn.
+Soát lại: đã đối chiếu preview với ảnh, sửa chữ Hết bị dính dòng và độ dài dotfill.

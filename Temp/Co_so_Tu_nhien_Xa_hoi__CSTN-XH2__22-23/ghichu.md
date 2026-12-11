@@ -1,17 +1,4 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH2__22-23
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 22-23.heif
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
+# Ghi chú
+- trang_01 (HEIF, đã xoay 270) -> Câu 1 (a-e), 2, 3. Ảnh bị cắt mép trên (tên trường), chữ 'TRƯỜNG ĐẠI HỌC SÀI GÒN' suy từ đề cùng loạt. Chữ ký viết tay sau Câu 2 không chép. Ảnh có thể thiếu phần cuối (không thấy 'Hết').
+- Ý Câu 1 a-e giữ dòng chấm (1)-(5). Soát lại: khớp. Không có \kiemtra.
 2026-12-11 22:11 build OK (1 trang)

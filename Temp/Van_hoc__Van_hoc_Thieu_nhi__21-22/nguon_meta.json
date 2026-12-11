@@ -1,0 +1,18 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 1,
+  "trang_trong": [],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "21-22.jpg",
+      "ky_tu": 708,
+      "ky_tu_khong_trang": 576,
+      "trong": false
+    }
+  ],
+  "ten": "Van_hoc__Van_hoc_Thieu_nhi__21-22",
+  "nguon": [
+    "/Users/hqthai/Documents/TTDC/Input/Văn học/Văn học Thiếu nhi/21-22.jpg"
+  ]
+}

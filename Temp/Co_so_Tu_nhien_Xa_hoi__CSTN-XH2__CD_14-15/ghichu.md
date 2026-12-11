@@ -1,17 +1,5 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH2__CD_14-15
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: CĐ 14-15.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (1 trang)
+trang_01 -> toàn bộ đề (1 trang).
+Bỏ qua chữ viết tay/chữ ký; thay "ĐỀ CHÍNH THỨC" bằng ĐỀ PHỤC DỰNG (nếu có).
+Soát lại: đã so preview với ảnh, khớp.
+Chưa chắc: dấu ornament "Hết" thay bằng chữ Hết thường.
+Ảnh bị cắt mép phải: chữ "lượng" (câu 1) bọc kiemtra; footer 22-23 không thấy nên không dựng.

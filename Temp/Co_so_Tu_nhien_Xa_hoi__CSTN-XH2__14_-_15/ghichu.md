@@ -1,17 +1,4 @@
-# Nhật ký LaTeX hoá: Co_so_Tu_nhien_Xa_hoi__CSTN-XH2__14_-_15
-
-- Ngày tạo: 2026-12-11
-- Ảnh nguồn: 14 - 15.jpg
-
-## Ánh xạ trang ảnh -> câu
-
-| Ảnh | Nội dung |
-|-----|----------|
-
-## Chỗ chưa chắc chắn (đã đánh dấu \kiemtra{} trong .tex)
-
-## Hình vẽ
-<!-- vẽ lại TikZ / cắt từ ảnh (hinh/...) -->
-
-## Lịch sử biên dịch
-2026-12-11 22:10 build OK (1 trang)
+# Ghi chú
+- trang_01 -> Đề 1, Câu 1-3. Ảnh có mảnh đề khác ở mép trên (câu về Hồ Chí Minh, '---Hết---') thuộc tờ khác, không chép.
+- Bỏ gạch chân viết tay ở Câu 2, 3. 'ĐỀ CHÍNH THỨC' -> ĐỀ PHỤC DỰNG.
+- Soát lại: khớp. Không có \kiemtra.

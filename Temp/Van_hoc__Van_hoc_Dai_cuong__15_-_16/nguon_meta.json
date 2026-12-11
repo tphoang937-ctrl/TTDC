@@ -1,0 +1,18 @@
+{
+  "backend": "markitdown-ocr-tesseract",
+  "so_trang": 1,
+  "trang_trong": [],
+  "trang": [
+    {
+      "trang": 1,
+      "file": "15 - 16.jpg",
+      "ky_tu": 139,
+      "ky_tu_khong_trang": 104,
+      "trong": false
+    }
+  ],
+  "ten": "Van_hoc__Van_hoc_Dai_cuong__15_-_16",
+  "nguon": [
+    "/Users/hqthai/Documents/TTDC/Input/Văn học/Văn học Đại cương/15 - 16.jpg"
+  ]
+}

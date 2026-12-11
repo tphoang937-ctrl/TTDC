@@ -1,11 +1,11 @@
 # TTDC — Chuyển đề thi cũ (ảnh chụp) sang LaTeX
 
 ```
-Input/<ten>/       ảnh chụp đề gốc (JPG, PNG, HEIC, PDF scan...)
-Temp/<ten>/        quá trình: ảnh chuẩn hoá, <ten>.tex, hình cắt, log build, ảnh xem trước, ghichu.md
-Output/<ten>/      kết quả: <ten>.pdf, <ten>.tex, dethi.sty, hinh/, <ten>_loigiai.pdf (nếu có)
-templates/         dethi.sty (định dạng chung) + de.tex (khung đề)
-scripts/           moi.sh, build.sh, catanh.sh, xoay.sh
+Input/<ten>/       ảnh chụp đề gốc (JPG, PNG, HEIC, PDF scan...) hoặc tài liệu (DOCX, XLSX, PPTX)
+Temp/<ten>/        quá trình: ảnh chuẩn hoá, nguon.md (nháp), <ten>.md (Markdown chuẩn), <ten>.tex, hình cắt, log build, ảnh xem trước, ghichu.md
+Output/<ten>/      kết quả: <ten>.pdf, <ten>.tex, <ten>.md (nếu có), dethi.sty, hinh/, <ten>_loigiai.pdf (nếu có)
+templates/         dethi.sty, de.tex, de.md, md2tex.lua, pandoc_dethi.tex, pandoc_tailieu.tex
+scripts/           cai_markitdown.sh, moi.sh, trichxuat.sh, md2tex.sh, build.sh, catanh.sh, xoay.sh
 ```
 
 ## Cách dùng (với Claude Code)
@@ -13,14 +13,16 @@ scripts/           moi.sh, build.sh, catanh.sh, xoay.sh
 1. Chép ảnh vào `Input/<ten>/`, ví dụ `Input/Toan12_HK1_2023/IMG_01.jpg ...`
    (hoặc kéo thả ảnh thẳng vào khung chat).
 2. Nhắn: **"LaTeX hoá đề Toan12_HK1_2023"** (hoặc `/latex-hoa Toan12_HK1_2023`).
-3. Claude sẽ: chuẩn hoá ảnh → đọc và gõ lại đề → biên dịch → so bản dựng với ảnh gốc → báo các chỗ cần soát
-   (tô vàng trong PDF).
+3. Claude sẽ: chuẩn hoá ảnh + trích xuất nháp (`nguon.md`) → Markdown hoá chuẩn (`<ten>.md`) → dựng LaTeX (`md2tex.sh`) & biên dịch → so bản dựng với ảnh gốc → báo các chỗ cần soát (tô vàng trong PDF).
 
 ## Chạy tay
 
 ```bash
-scripts/moi.sh   Toan12_HK1_2023                # tạo Temp/Toan12_HK1_2023 từ Input/
-scripts/build.sh Toan12_HK1_2023 [--loigiai]    # biên dịch -> Output/
+scripts/cai_markitdown.sh                               # cài MarkItDown + markitdown-ocr từ GitHub vào .venv/
+scripts/moi.sh   Toan12_HK1_2023                       # tạo Temp/Toan12_HK1_2023 + nguon.md + <ten>.md
+scripts/trichxuat.sh Toan12_HK1_2023                    # trích xuất lại nguon.md (MarkItDown / Tesseract / --llm-model)
+scripts/md2tex.sh Toan12_HK1_2023                       # dựng <ten>.tex từ <ten>.md (Pandoc + md2tex.lua)
+scripts/build.sh Toan12_HK1_2023 [--from-md] [--loigiai]  # biên dịch -> Output/ (--from-md tự chạy md2tex.sh)
 scripts/catanh.sh Toan12_HK1_2023 trang_02.jpg 120 800 900 600 hinh_cau5   # cắt hình
 scripts/xoay.sh  Toan12_HK1_2023 trang_01.jpg 90                           # xoay ảnh
 ```

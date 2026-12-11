@@ -8,7 +8,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INP = ROOT / "Input"
-IMG = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp", ".tif", ".tiff", ".pdf"}
+IMG = {
+    ".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp", ".tif", ".tiff", ".pdf",
+    ".docx", ".xlsx", ".xls", ".pptx", ".html", ".htm",
+}
 
 def slug(s):
     s = s.replace("đ", "d").replace("Đ", "D")
