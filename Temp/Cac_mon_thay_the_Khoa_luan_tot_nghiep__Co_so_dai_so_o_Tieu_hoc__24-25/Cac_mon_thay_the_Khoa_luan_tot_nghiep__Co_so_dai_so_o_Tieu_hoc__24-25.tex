@@ -1,0 +1,31 @@
+% !TEX program = xelatex
+\documentclass[12pt,a4paper]{article}
+\usepackage{dethi}
+\newcommand{\fillc}{\hfill}
+\newcommand{\hang}[4]{\noindent\makebox[0.50\linewidth][l]{#1\fillc}\hspace{0.02\linewidth}\makebox[0.48\linewidth][l]{#2\fillc}\par}
+\newcommand{\cx}[2]{\par\bigskip\noindent{\bfseries Câu #1. (#2)}\par\smallskip}
+\newcommand{\td}[1]{\hspace*{2em}#1}
+\pagestyle{empty}
+\begin{document}
+\tieudetudo[0.34]{{\bfseries TRƯỜNG ĐẠI HỌC SÀI GÒN}\gachtieude[0.4]\medskip ĐỀ THI SỐ 2\\[4pt]\phucdung}%
+ {{\bfseries ĐỀ THI KẾT THÚC HỌC PHẦN}\\ {\bfseries Học phần: Cơ sở đại số ở Tiểu học}\\ {\bfseries Mã học phần: 815112}\\ {\itshape Thời gian: 60 phút, không kể thời gian phát đề}}
+\hang{Học kỳ: II}{Năm học: 2024 – 2025}{}{}
+\hang{Trình độ đào tạo: Đại học}{Hình thức đào tạo: Chính qui}{}{}
+\hang{\textbf{Họ và tên sinh viên:}}{\textbf{Mã số sinh viên:}}{}{}
+
+\noindent\rule{\linewidth}{0.5pt}\par\smallskip
+\centerline{Sinh viên \textbf{KHÔNG} sử dụng tài liệu.}
+\noindent{\bfseries Câu 1. (2 điểm)}\par
+Trên vành đa thức $\Z[x]$, hãy biểu diễn đa thức $f(x)$ thành tổng các lũy thừa giảm dần của đa thức $g(x)$, biết rằng $f(x)=3x^2+10x+13$ và $g(x)=x+2$.\par
+\noindent{\bfseries Câu 2. (3 điểm)}\par
+Cho đa thức $f(x)\in\R[x]$. Chứng minh rằng với mọi $\alpha,\beta\in\R$ sao cho $\alpha\ne\beta$ thì dư của phép chia $f(x)$ cho $(x-\alpha)(x-\beta)$ là:
+\[\frac{f(\alpha)-f(\beta)}{\alpha-\beta}x+\frac{\beta f(\alpha)-\alpha f(\beta)}{\beta-\alpha}\]
+\noindent{\bfseries Câu 3. (2 điểm)}\par
+Hãy tìm các hệ số $a,b$ để đa thức $f(x)=x^3+ax^2+bx+5\in\Z[x]$ chia hết cho $x+1$ và nếu chia cho $x-2$ thì có dư là 9.\par
+\noindent{\bfseries Câu 4. (3 điểm)}\par
+Giải hệ phương trình tuyến tính sau đây bằng phương pháp Gauss:
+\[\left\{\begin{array}{@{}r@{\,+\,}r@{\,+\,}r@{\,=\,}l}2x_1&x_2&x_3&1\\ x_1&2x_2&x_3&1\\ x_1&x_2&2x_3&1\end{array}\right.\]
+\bigskip\centerline{HẾT}
+
+\vfill\noindent\rule{\linewidth}{0.4pt}\\ \small Cán bộ coi thi không giải thích gì thêm.
+\end{document}

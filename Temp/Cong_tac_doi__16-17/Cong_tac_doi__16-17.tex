@@ -1,0 +1,29 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{dethi}
+\usepackage{pifont}
+\pagestyle{empty}
+% khối thông tin SV: #1,#2 dòng 1 ; #3,#4 dòng 2 ; #5 ghi chú trên kẻ ngang
+\newcommand{\khoiA}[5]{\par\noindent
+  \begin{minipage}[t]{0.49\linewidth}#1\dotfill\par #3\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}#2\dotfill\par #4\dotfill\end{minipage}\par
+  \noindent\begin{minipage}[t]{0.49\linewidth}\textbf{Họ tên sinh viên:}\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}\textbf{Mã số sinh viên:}\dotfill\end{minipage}\par
+  #5\par\vspace{-2pt}\noindent\rule{\linewidth}{0.4pt}\par\medskip}
+\newcommand{\ghichuSV}[1]{\centerline{\bfseries\itshape #1}}
+\begin{document}
+\tieudetudo[0.42]{{\bfseries TRƯỜNG ĐẠI HỌC SÀI GÒN}\gachtieude[0.5] \medskip \phucdung}{{\bfseries ĐỀ THI KẾT THÚC HỌC PHẦN}\\ {\bfseries Môn: Công tác đội TNTP HCM}\\ {\bfseries\itshape Thời gian làm bài: 60 phút, không kể thời gian phát đề}}
+\khoiA{Ngày thi: 26/5/2017\hfill Học kỳ: 2}{Năm học: 2016 -- 2017}{Trình độ đào tạo: Đại học, cao đẳng}{Hình thức đào tạo: Chính quy}{\ghichuSV{Sinh viên không được sử dụng tài liệu -- Cán bộ coi thi không giải thích gì thêm.}}
+\bigskip
+\noindent\textbf{Câu 1 : (3 điểm)}\par\smallskip
+\hspace{2em}Anh/Chị hãy nêu tên các nguyên tắc công tác Đội thiếu niên tiền phong Hồ Chí Minh.\par\medskip
+\noindent\textbf{Câu 2 : (5 điểm)}\par\smallskip
+\hspace{2em}Anh/Chị hãy dịch bản tin morse ra bản tin hoàn chỉnh.\par\smallskip
+\centerline{\includegraphics[width=\linewidth]{morse1.jpg}}
+\newpage
+\centerline{\includegraphics[width=\linewidth]{morse2.jpg}}\par\bigskip
+\noindent\textbf{Câu 3 : (2 điểm)}\par\smallskip
+\hspace{2em}Anh/Chị hãy dịch bản tin dưới đây ra tín hiệu morse.\par\smallskip
+\hspace{2em}“Các biểu trưng Nghi thức Đội thể hiện sự thống nhất về tổ chức suy nghĩ và hành động của đội viên”.\par
+\bigskip\bigskip\centerline{--- Hết ---}
+
+\end{document}

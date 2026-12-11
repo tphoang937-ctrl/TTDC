@@ -95,6 +95,15 @@
 % Gạch ngắn giữa dòng trong tiêu đề
 \newcommand{\gachtieude}[1][0.4]{\\[-6pt]\rule{#1\linewidth}{0.4pt}\\[2pt]}
 
+% Khối thông tin sinh viên (đề Đại học Sài Gòn): hai dòng thông tin + họ tên/MSSV + kẻ ngang.
+% \khoisv{1}{2023 -- 2024}{Đại học}{Chính quy}   (học kỳ, năm học, trình độ, hình thức; để chấm nếu trống)
+\newcommand{\khoisv}[4]{\par\noindent
+  \begin{minipage}[t]{0.49\linewidth}Học kỳ: #1\dotfill\par Trình độ đào tạo: #3\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}Năm học: #2\dotfill\par Hình thức đào tạo: #4\dotfill\end{minipage}\par
+  \noindent\begin{minipage}[t]{0.49\linewidth}\textbf{Họ tên sinh viên:}\dotfill\end{minipage}\hfill
+  \begin{minipage}[t]{0.49\linewidth}\textbf{Mã số sinh viên:}\dotfill\end{minipage}\par
+  \vspace{-2pt}\noindent\rule{\linewidth}{0.4pt}\par\smallskip}
+
 % Chân trang kiểu "Cán bộ coi thi ...   Trang x/y" có kẻ ngang phía trên
 % \chantrang{Cán bộ coi thi không giải thích gì thêm.}
 \newcommand{\chantrang}[1]{%

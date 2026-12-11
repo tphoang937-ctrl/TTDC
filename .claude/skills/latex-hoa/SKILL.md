@@ -33,6 +33,11 @@ Output/<ten>/        <ten>.pdf, <ten>.tex, dethi.sty, hinh/, (<ten>_loigiai.pdf)
    - Tiêu đề: `\tieude{Sở/Trường}{\phucdung}{Kì thi}{Môn}{Thời gian}`, `\made{..}`, `\hoten`.
      Bản gốc bố cục khác → `\tieudetudo[tỉ lệ]{cột trái}{cột phải}` (dùng `\gachtieude` cho gạch ngắn),
      rồi tự dựng các dòng Học kỳ / Năm học / Họ tên bằng minipage cho giống bản gốc.
+   - Khối "Học kỳ / Năm học / Trình độ / Hình thức / Họ tên SV / MSSV + kẻ ngang": `\khoisv{HK}{Năm học}{Trình độ}{Hình thức}`.
+   - Scratchpad dùng chung giữa các agent: mọi file tạm phải đặt tên có `<ten>` của đề (vd `gen_<ten>.py`) để khỏi bị ghi đè.
+   - `\kiemtra{..}` là hộp không xuống dòng: chỉ bọc cụm ngắn (1–3 từ), không bọc cả câu.
+   - `\gachtieude` đã tự kết thúc dòng (`\\[2pt]`): không thêm `\\` ngay sau nó, nếu không lỗi "no line here to end".
+   - Dòng kết đề theo đúng bản gốc ("Hết", "--- Hết ---", "***Hết***"...): tự dựng bằng `\centerline{..}` nếu `\hetsao`/`\hetde` không khớp.
    - Chân trang kiểu "Cán bộ coi thi... — Trang x/y": `\chantrang{nội dung trái}`. Kết thúc "⋆⋆⋆ Hết ⋆⋆⋆": `\hetsao`.
    - Font: đề gốc trông như soạn bằng LaTeX (Computer Modern) → `\usepackage[lmodern]{dethi}`; còn lại để Times.
    - Bảng kết quả SPSS/Excel: `\begin{spss}{Tiêu đề}` + tabular/tabularx (cột `C`/`R`/`L`), tiêu đề nhiều dòng
@@ -57,7 +62,8 @@ Output/<ten>/        <ten>.pdf, <ten>.tex, dethi.sty, hinh/, (<ten>_loigiai.pdf)
    Chỗ mờ/không đọc chắc → viết phương án hợp lý nhất bọc trong `\kiemtra{...}` (tô vàng) và liệt kê trong `ghichu.md`.
 6. **Biên dịch**: `scripts/build.sh <ten>` (thêm `--loigiai` nếu đề có đáp án/lời giải).
    Lỗi → đọc trích log in ra, sửa, build lại.
-7. **Soát lại** (bắt buộc, ít nhất 1 vòng): Read các `Temp/<ten>/preview/trang-*.png` và so **từng câu, từng ô bảng**
+7. **Soát lại** (bắt buộc, ít nhất 1 vòng, **mở preview của TỪNG đề, không bỏ đề nào**; chỉ build không lỗi chưa tính là đã soát;
+   sau vòng soát phải sửa mọi chỗ lệch tìm được rồi build lại): Read các `Temp/<ten>/preview/trang-*.png` và so **từng câu, từng ô bảng**
    với ảnh gốc:
    - Chữ: đọc lại từng câu dẫn với ảnh — không bỏ/thêm/đảo cụm từ, không sai chính tả do đọc nhầm.
    - Số: so từng con số (dấu chấm thập phân kiểu SPSS ".640", chữ số dễ nhầm 0/8, 3/5, 4/9).
