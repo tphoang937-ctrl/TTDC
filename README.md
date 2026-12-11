@@ -1,0 +1,42 @@
+# TTDC — Chuyển đề thi cũ (ảnh chụp) sang LaTeX
+
+```
+Input/<ten>/       ảnh chụp đề gốc (JPG, PNG, HEIC, PDF scan...)
+Temp/<ten>/        quá trình: ảnh chuẩn hoá, <ten>.tex, hình cắt, log build, ảnh xem trước, ghichu.md
+Output/<ten>/      kết quả: <ten>.pdf, <ten>.tex, dethi.sty, hinh/, <ten>_loigiai.pdf (nếu có)
+templates/         dethi.sty (định dạng chung) + de.tex (khung đề)
+scripts/           moi.sh, build.sh, catanh.sh, xoay.sh
+```
+
+## Cách dùng (với Claude Code)
+
+1. Chép ảnh vào `Input/<ten>/`, ví dụ `Input/Toan12_HK1_2023/IMG_01.jpg ...`
+   (hoặc kéo thả ảnh thẳng vào khung chat).
+2. Nhắn: **"LaTeX hoá đề Toan12_HK1_2023"** (hoặc `/latex-hoa Toan12_HK1_2023`).
+3. Claude sẽ: chuẩn hoá ảnh → đọc và gõ lại đề → biên dịch → so bản dựng với ảnh gốc → báo các chỗ cần soát
+   (tô vàng trong PDF).
+
+## Chạy tay
+
+```bash
+scripts/moi.sh   Toan12_HK1_2023                # tạo Temp/Toan12_HK1_2023 từ Input/
+scripts/build.sh Toan12_HK1_2023 [--loigiai]    # biên dịch -> Output/
+scripts/catanh.sh Toan12_HK1_2023 trang_02.jpg 120 800 900 600 hinh_cau5   # cắt hình
+scripts/xoay.sh  Toan12_HK1_2023 trang_01.jpg 90                           # xoay ảnh
+```
+
+## Macro chính (`templates/dethi.sty`)
+
+| Macro | Ý nghĩa |
+|---|---|
+| `\tieude{Sở}{Trường/\chinhthuc}{Kì thi}{Môn}{Thời gian}` | Tiêu đề 2 cột |
+| `\made{101}`, `\hoten` | Mã đề, dòng họ tên/SBD |
+| `\phan{PHẦN I.}{...}`, `\datlaicau` | Phần đề, đánh số lại câu |
+| `\cau`, `\cau[1 điểm]` | Câu hỏi |
+| `\choice{A}{B}{C}{D}` | Trắc nghiệm, tự xếp 1/2/4 cột |
+| `\dungsai{a}{b}{c}{d}` | Đúng/Sai |
+| `\traloi{..}` | Đáp số trả lời ngắn |
+| `\dung` | Đánh dấu phương án/mệnh đề đúng |
+| `\begin{loigiai}..\end{loigiai}` | Lời giải (chỉ hiện khi `--loigiai`) |
+| `\kiemtra{..}` | Tô vàng chỗ đọc ảnh chưa chắc |
+| `\hetde` | Dòng "HẾT" |
