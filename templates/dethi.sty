@@ -8,6 +8,8 @@
 % ---------- Tuỳ chọn gói ----------
 \newif\ifdt@loigiai \dt@loigiaifalse
 \DeclareOption{loigiai}{\dt@loigiaitrue}   % \usepackage[loigiai]{dethi} -> hiện lời giải + đáp án
+\newif\ifdt@lm \dt@lmfalse
+\DeclareOption{lmodern}{\dt@lmtrue}        % font Latin Modern (khi đề gốc soạn bằng LaTeX mặc định)
 \ProcessOptions\relax
 
 % ---------- Font & ngôn ngữ ----------
@@ -17,14 +19,16 @@
 \fi\fi
 \RequirePackage{amsmath,amssymb,amsthm,mathtools}
 \RequirePackage{fontspec}
-\setmainfont{Times New Roman}
+\ifdt@lm\setmainfont{lmroman10}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+    ItalicFont=*-italic,BoldItalicFont=*-bolditalic]\else\setmainfont{Times New Roman}\fi
+\newfontfamily\spssfont{Arial}   % font cho bảng kết quả xuất từ SPSS/Excel
 \RequirePackage[vietnamese]{babel}
 
 % ---------- Trang ----------
 \RequirePackage[a4paper,top=1.5cm,bottom=1.8cm,left=1.8cm,right=1.5cm]{geometry}
 \RequirePackage{fancyhdr,lastpage}
 \RequirePackage{xcolor,graphicx,tabularx,booktabs,array,multicol,multirow,enumitem}
-\RequirePackage{needspace,cancel,ulem,wrapfig}
+\RequirePackage{needspace,cancel,ulem,wrapfig,makecell}
 \normalem
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2pt}
@@ -78,8 +82,42 @@
   \fi}
 % Dòng ghi họ tên / số báo danh
 \newcommand{\hoten}{\par\noindent Họ và tên thí sinh:\dotfill\ Số báo danh:\dotfill\par\medskip}
-% Hộp "ĐỀ CHÍNH THỨC"
-\newcommand{\chinhthuc}[1][ĐỀ CHÍNH THỨC]{\fbox{\bfseries #1}}
+% Hộp "ĐỀ PHỤC DỰNG": đề tái tạo từ ảnh luôn mang nhãn này, KHÔNG dùng "ĐỀ CHÍNH THỨC".
+\newcommand{\phucdung}[1][ĐỀ PHỤC DỰNG]{\fbox{\bfseries #1}}
+\let\chinhthuc\phucdung   % tương thích ngược: \chinhthuc cũng in "ĐỀ PHỤC DỰNG"
+
+% Tiêu đề tự do 2 cột khi mẫu \tieude không khớp bản gốc:
+% \tieudetudo[tỉ lệ cột trái]{nội dung trái}{nội dung phải}  (mỗi cột căn giữa, xuống dòng bằng \\)
+\NewDocumentCommand{\tieudetudo}{O{0.40}+m+m}{%
+  \noindent
+  \begin{minipage}[t]{#1\linewidth}\centering #2\end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr0.98\linewidth-#1\linewidth\relax}\centering #3\end{minipage}\par\medskip}
+% Gạch ngắn giữa dòng trong tiêu đề
+\newcommand{\gachtieude}[1][0.4]{\\[-6pt]\rule{#1\linewidth}{0.4pt}\\[2pt]}
+
+% Chân trang kiểu "Cán bộ coi thi ...   Trang x/y" có kẻ ngang phía trên
+% \chantrang{Cán bộ coi thi không giải thích gì thêm.}
+\newcommand{\chantrang}[1]{%
+  \fancypagestyle{dtchan}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+    \renewcommand{\footrulewidth}{0.4pt}%
+    \fancyfoot[L]{#1}\fancyfoot[R]{Trang \thepage/\pageref*{LastPage}}}%
+  \pagestyle{dtchan}\thispagestyle{dtchan}%
+  \fancypagestyle{plain}{\fancyhf{}\renewcommand{\footrulewidth}{0.4pt}%
+    \fancyfoot[L]{#1}\fancyfoot[R]{Trang \thepage/\pageref*{LastPage}}}}
+
+% ---------- Bảng kết quả kiểu SPSS ----------
+% \begin{spss}{Tiêu đề bảng}  ...tabular/tabularx...  \end{spss}
+% Font Arial, cỡ nhỏ, căn giữa. Chú thích dưới bảng: \spssnote{a. ...}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% Bảng + tiêu đề + chú thích được giữ trọn một khối (không bị ngắt trang).
+\NewDocumentEnvironment{spss}{m}{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\spssfont\small
+  \renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{4pt}%
+  \renewcommand{\cellalign}{cc}\renewcommand{\theadfont}{\spssfont\small}%
+  \ifx\relax#1\relax\else{\large\bfseries #1}\par\smallskip\fi}%
+  {\end{minipage}\par\medskip}
+\newcommand{\spssnote}[1]{{\spssfont\small #1}\par}
 
 % ---------- Phần, câu ----------
 % \phan{PHẦN I.}{Câu trắc nghiệm nhiều phương án lựa chọn. ...}
@@ -160,6 +198,8 @@
 % ---------- Kết thúc đề ----------
 \newcommand{\hetde}{\par\bigskip\centerline{\bfseries ------------- HẾT -------------}
   \par\smallskip\centerline{\itshape\small Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.}}
+% Kiểu "*** Hết ***"
+\newcommand{\hetsao}{\par\medskip\centerline{$\star\star\star$\ \textbf{Hết}\ $\star\star\star$}\par}
 
 % ---------- Ký hiệu hay dùng ----------
 \newcommand{\R}{\mathbb{R}}

@@ -28,7 +28,20 @@ Output/<ten>/        <ten>.pdf, <ten>.tex, dethi.sty, hinh/, (<ten>_loigiai.pdf)
    Ảnh bị xoay/ngược → `scripts/xoay.sh <ten> trang_XX.jpg 90|180|270` rồi đọc lại.
    Ghi bảng ánh xạ trang → câu vào `ghichu.md`.
 4. **Gõ lại** vào `Temp/<ten>/<ten>.tex` (đã có sẵn khung từ `templates/de.tex`), dùng macro của `dethi.sty`:
-   - Tiêu đề: `\tieude{Sở/Trường}{\chinhthuc hoặc đơn vị}{Kì thi}{Môn}{Thời gian}`, `\made{..}`, `\hoten`.
+   - **Nhãn bắt buộc**: đề tái tạo luôn có hộp `\phucdung` ("ĐỀ PHỤC DỰNG") ở cột trái tiêu đề,
+     không bao giờ ghi "ĐỀ CHÍNH THỨC" (kể cả khi bản gốc có — thay bằng `\phucdung`).
+   - Tiêu đề: `\tieude{Sở/Trường}{\phucdung}{Kì thi}{Môn}{Thời gian}`, `\made{..}`, `\hoten`.
+     Bản gốc bố cục khác → `\tieudetudo[tỉ lệ]{cột trái}{cột phải}` (dùng `\gachtieude` cho gạch ngắn),
+     rồi tự dựng các dòng Học kỳ / Năm học / Họ tên bằng minipage cho giống bản gốc.
+   - Chân trang kiểu "Cán bộ coi thi... — Trang x/y": `\chantrang{nội dung trái}`. Kết thúc "⋆⋆⋆ Hết ⋆⋆⋆": `\hetsao`.
+   - Font: đề gốc trông như soạn bằng LaTeX (Computer Modern) → `\usepackage[lmodern]{dethi}`; còn lại để Times.
+   - Bảng kết quả SPSS/Excel: `\begin{spss}{Tiêu đề}` + tabular/tabularx (cột `C`/`R`/`L`), tiêu đề nhiều dòng
+     bằng `\thead{..\\..}`, gộp ô bằng `\multicolumn`/`\multirow`, kẻ ngang `\cmidrule` đúng như bản gốc,
+     chú thích `\spssnote{a. ...}`. Dựng lại **đúng cấu trúc** bảng gốc (header nhiều tầng, nhãn hàng
+     nhóm, vị trí từng ô), không tự gộp hay tách bảng. Khối spss không bị ngắt trang.
+   - Kí hiệu ý a/b/c theo bản gốc: `\begin{ynho}[label=\textbf{\alph*.}]` cho "a.", mặc định là "a)".
+     Ý in nghiêng trong bản gốc thì cũng in nghiêng.
+   - Không chép thông tin cá nhân viết tay (họ tên, MSSV, SBD của thí sinh) — để dòng chấm trống.
    - Phần: `\phan{PHẦN I.}{lời dẫn}`; đánh số lại câu: `\datlaicau`.
    - Câu: `\cau` hoặc `\cau[1,0 điểm]`. Ý nhỏ tự luận: `\begin{ynho}\item ...\end{ynho}`.
    - Trắc nghiệm: `\choice{A}{B}{C}{D}` (tự xếp 1/2/4 cột; ép bằng `\choiceI/\choiceII/\choiceIV`).
@@ -44,8 +57,13 @@ Output/<ten>/        <ten>.pdf, <ten>.tex, dethi.sty, hinh/, (<ten>_loigiai.pdf)
    Chỗ mờ/không đọc chắc → viết phương án hợp lý nhất bọc trong `\kiemtra{...}` (tô vàng) và liệt kê trong `ghichu.md`.
 6. **Biên dịch**: `scripts/build.sh <ten>` (thêm `--loigiai` nếu đề có đáp án/lời giải).
    Lỗi → đọc trích log in ra, sửa, build lại.
-7. **Soát lại**: Read các `Temp/<ten>/preview/trang-*.png` và so với ảnh gốc — thiếu câu, sai số, hình lệch, tràn lề.
-   Sửa và build lại đến khi khớp.
+7. **Soát lại** (bắt buộc, ít nhất 1 vòng): Read các `Temp/<ten>/preview/trang-*.png` và so **từng câu, từng ô bảng**
+   với ảnh gốc:
+   - Chữ: đọc lại từng câu dẫn với ảnh — không bỏ/thêm/đảo cụm từ, không sai chính tả do đọc nhầm.
+   - Số: so từng con số (dấu chấm thập phân kiểu SPSS ".640", chữ số dễ nhầm 0/8, 3/5, 4/9).
+   - Bảng: số cột, header nhiều tầng, giá trị nằm đúng hàng (ảnh nghiêng dễ làm lệch hàng).
+   - Bố cục: tiêu đề, chân trang, tiêu đề bảng không bị tách khỏi bảng, không tràn lề.
+   Ghi các lỗi đã sửa vào `ghichu.md` (mục "Soát lại"). Sửa và build lại đến khi khớp.
 8. **Báo cáo** ngắn cho người dùng: số câu, đường dẫn `Output/<ten>/<ten>.pdf`, danh sách chỗ `\kiemtra` cần soát.
 
 ## Nhiều đề một lúc

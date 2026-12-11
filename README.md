@@ -39,4 +39,9 @@ scripts/xoay.sh  Toan12_HK1_2023 trang_01.jpg 90                           # xoa
 | `\dung` | Đánh dấu phương án/mệnh đề đúng |
 | `\begin{loigiai}..\end{loigiai}` | Lời giải (chỉ hiện khi `--loigiai`) |
 | `\kiemtra{..}` | Tô vàng chỗ đọc ảnh chưa chắc |
-| `\hetde` | Dòng "HẾT" |
+| `\hetde`, `\hetsao` | Dòng "HẾT" / "⋆⋆⋆ Hết ⋆⋆⋆" |
+| `\phucdung` | Hộp "ĐỀ PHỤC DỰNG" (bắt buộc trên mọi đề tái tạo; `\chinhthuc` cũng in nhãn này) |
+| `\tieudetudo[0.4]{trái}{phải}`, `\gachtieude` | Tiêu đề 2 cột tự do |
+| `\chantrang{Cán bộ coi thi ...}` | Chân trang: chữ bên trái, "Trang x/y" bên phải, có kẻ ngang |
+| `\begin{spss}{Tiêu đề}..\end{spss}`, `\spssnote{..}` | Bảng kết quả kiểu SPSS (Arial, không ngắt trang) |
+| `\usepackage[lmodern]{dethi}` | Dùng font Latin Modern khi đề gốc soạn bằng LaTeX |
